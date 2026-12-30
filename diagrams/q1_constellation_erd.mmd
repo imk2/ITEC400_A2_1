@@ -1,0 +1,108 @@
+erDiagram
+    DIM_DATE {
+        int date_sk PK "Smart SK YYYYMMDD (-1 Unknown)"
+        date full_date "Calendar Date"
+        smallint day "1..31"
+        smallint month "1..12"
+        varchar month_name "January..December"
+        smallint quarter "1..4"
+        smallint year "2023..2027"
+        boolean is_weekend "UAE Sat/Sun Weekend"
+    }
+
+    DIM_DEALER {
+        int dealer_sk PK "IDENTITY (-1 Unknown)"
+        varchar dealer_bk UK "Canonical Branch Code"
+        varchar branch_name "SCD-1 Branch Name"
+        varchar city "Hierarchy Level 2"
+        varchar region "Hierarchy Level 3"
+        varchar country "UAE"
+    }
+
+    DIM_VEHICLE {
+        int vehicle_sk PK "IDENTITY (-1 Unknown)"
+        varchar vin_model_bk UK "Model Trim Code"
+        varchar make "Manufacturer"
+        varchar model "Vehicle Model"
+        varchar trim "Specification Trim"
+        varchar category "SUV/Sedan/Crossover/Pickup/Coupe"
+        varchar fuel_type "Petrol/Hybrid/Electric/Diesel"
+        numeric engine_liters "Converted from CC (/1000)"
+        int warranty_yrs "Warranty Coverage Years"
+    }
+
+    DIM_CUSTOMER {
+        int customer_sk PK "IDENTITY (-1 Unknown)"
+        varchar customer_bk "Customer Business Key"
+        varchar customer_name "Full Name"
+        varchar city "SCD-2 Tracked City"
+        varchar age_band "Age Group"
+        varchar segment "Retail/Fleet/VIP/Gov"
+        varchar loyalty_tier "SCD-2 Tracked Tier"
+        date effective_from "Version Start Date"
+        date effective_to "Version End Date (9999-12-31)"
+        boolean is_current "Partial Unique Index Flag"
+    }
+
+    DIM_CHANNEL {
+        int channel_sk PK "IDENTITY (-1 Unknown)"
+        varchar channel_bk UK "Channel Code"
+        varchar sub_channel "Hierarchy Level 1"
+        varchar channel_type "Offline/Digital/B2B/Partner"
+    }
+
+    DIM_PROJECT {
+        int project_sk PK "IDENTITY (-1 Unknown)"
+        varchar project_id UK "PRJ-XXXX"
+        varchar project_name "Initiative Name"
+        varchar category "IT Domain Category"
+        varchar methodology "Agile/Hybrid/Waterfall/Kanban"
+        varchar status "Completed / In Progress"
+    }
+
+    FACT_VEHICLE_SALES {
+        bigint sales_fact_sk PK "IDENTITY"
+        varchar invoice_no "Degenerate Invoice Key"
+        varchar vin "Degenerate Vehicle VIN"
+        int sale_date_sk FK "Conformed Date FK"
+        int dealer_sk FK "Conformed Dealer FK"
+        int vehicle_sk FK "Vehicle FK"
+        int customer_sk FK "Temporal SCD-2 Customer FK"
+        int channel_sk FK "Sales Channel FK"
+        int units_sold "Additive Measure"
+        numeric list_price_aed "Standardized AED"
+        numeric discount_aed "Nulls Imputed to 0"
+        numeric net_revenue_aed "Derived Net Revenue"
+        numeric cogs_aed "Cost of Goods Sold"
+        numeric gross_profit_aed "Net Revenue - COGS"
+        numeric vat_5pct_aed "5% UAE VAT"
+        numeric odometer_km "Converted from Miles"
+    }
+
+    FACT_IT_PROJECTS {
+        bigint project_fact_sk PK "IDENTITY"
+        int start_date_sk FK "Conformed Start Date FK"
+        int end_date_sk FK "Conformed End Date FK (-1 Active)"
+        int dealer_sk FK "Conformed Sponsor Dealer FK"
+        int project_sk FK "Unique 1:1 Project Grain FK"
+        numeric budget_aed "Approved Budget AED"
+        numeric actual_cost_aed "Actual Spend AED"
+        numeric cost_variance_aed "Actual - Budget"
+        int planned_days "Planned Duration"
+        int actual_days "Actual Duration (NULL Active)"
+        int schedule_slip_days "Actual - Planned Days"
+        int team_size "Headcount"
+        int change_requests "Scope Change Count"
+        int defects_count "Logged QA Defects"
+    }
+
+    DIM_DATE ||--o{ FACT_VEHICLE_SALES : "sale_date_sk"
+    DIM_DEALER ||--o{ FACT_VEHICLE_SALES : "dealer_sk (conformed)"
+    DIM_VEHICLE ||--o{ FACT_VEHICLE_SALES : "vehicle_sk"
+    DIM_CUSTOMER ||--o{ FACT_VEHICLE_SALES : "customer_sk (SCD-2 window)"
+    DIM_CHANNEL ||--o{ FACT_VEHICLE_SALES : "channel_sk"
+
+    DIM_DATE ||--o{ FACT_IT_PROJECTS : "start_date_sk"
+    DIM_DATE ||--o{ FACT_IT_PROJECTS : "end_date_sk"
+    DIM_DEALER ||--o{ FACT_IT_PROJECTS : "dealer_sk (conformed)"
+    DIM_PROJECT ||--|| FACT_IT_PROJECTS : "project_sk"
