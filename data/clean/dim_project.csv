@@ -1,0 +1,522 @@
+project_sk,project_id,project_name,category,methodology,status
+-1,UNKNOWN,Unknown Project,Unknown,Unknown,Unknown
+1,PRJ-0001,Telematics Sync #001,BI & Analytics,Agile Scrum,Completed
+2,PRJ-0002,PartsSupply Gateway #002,BI & Analytics,Kanban,Completed
+3,PRJ-0003,EVCharging Rollout #003,Legacy DMS Replacement,Waterfall,Completed
+4,PRJ-0004,SmartDealer Analytics #004,Connected Car IoT,Hybrid,Completed
+5,PRJ-0005,EDW Upgrade #005,Mobile App Feature,Hybrid,Completed
+6,PRJ-0006,SmartDealer Automation #006,Mobile App Feature,Agile Scrum,Completed
+7,PRJ-0007,FleetPortal Upgrade #007,BI & Analytics,Agile Scrum,Completed
+8,PRJ-0008,Showroom Connector #008,Legacy DMS Replacement,Agile Scrum,Completed
+9,PRJ-0009,WarrantyHub Integration #009,BI & Analytics,Kanban,Completed
+10,PRJ-0010,ServiceBay Rollout #010,Portal Enhancement,Waterfall,Completed
+11,PRJ-0011,FinanceAPI Gateway #011,CRM Integration,Waterfall,Completed
+12,PRJ-0012,SmartDealer Analytics #012,BI & Analytics,Agile Scrum,Completed
+13,PRJ-0013,OmniChannel Sync #013,Cloud Security,Agile Scrum,Completed
+14,PRJ-0014,EVCharging Automation #014,Showroom Kiosk,Kanban,Completed
+15,PRJ-0015,EVCharging Automation #015,DMS API Gateway,Agile Scrum,Completed
+16,PRJ-0016,Showroom Upgrade #016,Portal Enhancement,Agile Scrum,Completed
+17,PRJ-0017,EDW Integration #017,Showroom Kiosk,Agile Scrum,Completed
+18,PRJ-0018,WarrantyHub Upgrade #018,ERP Core Migration,Waterfall,Completed
+19,PRJ-0019,PartsSupply Integration #019,Showroom Kiosk,Agile Scrum,Completed
+20,PRJ-0020,FinanceAPI Integration #020,Portal Enhancement,Agile Scrum,Completed
+21,PRJ-0021,FinanceAPI Phase II #021,Portal Enhancement,Agile Scrum,Completed
+22,PRJ-0022,ServiceBay Rollout #022,BI & Analytics,Agile Scrum,Completed
+23,PRJ-0023,PartsSupply Sync #023,Legacy DMS Replacement,Agile Scrum,Completed - Escalated
+24,PRJ-0024,ServiceBay Gateway #024,Showroom Kiosk,Agile Scrum,Completed
+25,PRJ-0025,Customer360 Upgrade #025,ERP Core Migration,Waterfall,Completed
+26,PRJ-0026,SmartDealer Gateway #026,Showroom Kiosk,Kanban,Completed
+27,PRJ-0027,SmartDealer Analytics #027,Showroom Kiosk,Hybrid,Completed
+28,PRJ-0028,PartsSupply Connector #028,Cloud Security,Kanban,Completed
+29,PRJ-0029,Customer360 Connector #029,Showroom Kiosk,Hybrid,Completed
+30,PRJ-0030,OmniChannel Phase II #030,Legacy DMS Replacement,Hybrid,Completed
+31,PRJ-0031,Customer360 Integration #031,Showroom Kiosk,Hybrid,Completed
+32,PRJ-0032,PartsSupply Connector #032,Showroom Kiosk,Agile Scrum,Completed
+33,PRJ-0033,WarrantyHub Upgrade #033,Connected Car IoT,Agile Scrum,Completed
+34,PRJ-0034,ServiceBay Modernization #034,Portal Enhancement,Waterfall,Completed
+35,PRJ-0035,Showroom Upgrade #035,BI & Analytics,Kanban,Completed
+36,PRJ-0036,FleetPortal Phase II #036,Cloud Security,Kanban,Completed
+37,PRJ-0037,Showroom Integration #037,Connected Car IoT,Agile Scrum,Completed
+38,PRJ-0038,PartsSupply Connector #038,Mobile App Feature,Agile Scrum,Completed
+39,PRJ-0039,FinanceAPI Upgrade #039,Mobile App Feature,Agile Scrum,Completed
+40,PRJ-0040,FinanceAPI Modernization #040,Showroom Kiosk,Kanban,Completed
+41,PRJ-0041,PartsSupply Integration #041,Connected Car IoT,Waterfall,Completed
+42,PRJ-0042,ServiceBay Automation #042,Showroom Kiosk,Agile Scrum,Completed
+43,PRJ-0043,Telematics Rollout #043,Connected Car IoT,Waterfall,Completed
+44,PRJ-0044,OmniChannel Phase II #044,CRM Integration,Hybrid,Completed
+45,PRJ-0045,Telematics Analytics #045,Cloud Security,Agile Scrum,Completed
+46,PRJ-0046,EVCharging Analytics #046,CRM Integration,Hybrid,Completed
+47,PRJ-0047,OmniChannel Integration #047,BI & Analytics,Kanban,Completed
+48,PRJ-0048,WarrantyHub Upgrade #048,Showroom Kiosk,Agile Scrum,Completed
+49,PRJ-0049,WarrantyHub Rollout #049,Cloud Security,Kanban,Completed
+50,PRJ-0050,WarrantyHub Modernization #050,Showroom Kiosk,Agile Scrum,Completed
+51,PRJ-0051,SmartDealer Phase II #051,Mobile App Feature,Kanban,Completed
+52,PRJ-0052,PartsSupply Sync #052,Enterprise Data Platform,Agile Scrum,Completed
+53,PRJ-0053,PartsSupply Phase II #053,Legacy DMS Replacement,Waterfall,Completed
+54,PRJ-0054,EDW Sync #054,BI & Analytics,Kanban,Completed
+55,PRJ-0055,Showroom Automation #055,Cloud Security,Hybrid,Completed
+56,PRJ-0056,SmartDealer Upgrade #056,Showroom Kiosk,Agile Scrum,Completed
+57,PRJ-0057,FleetPortal Modernization #057,Warehouse Automation,Waterfall,Completed
+58,PRJ-0058,EDW Rollout #058,DMS API Gateway,Hybrid,Completed
+59,PRJ-0059,Showroom Sync #059,DMS API Gateway,Hybrid,Completed
+60,PRJ-0060,FleetPortal Modernization #060,CRM Integration,Hybrid,Completed
+61,PRJ-0061,PartsSupply Sync #061,Warehouse Automation,Waterfall,Completed
+62,PRJ-0062,EDW Automation #062,Enterprise Data Platform,Hybrid,Completed
+63,PRJ-0063,Telematics Automation #063,CRM Integration,Agile Scrum,Completed
+64,PRJ-0064,Customer360 Upgrade #064,ERP Core Migration,Waterfall,Completed
+65,PRJ-0065,PartsSupply Upgrade #065,Portal Enhancement,Hybrid,Completed
+66,PRJ-0066,Showroom Analytics #066,Warehouse Automation,Hybrid,Completed - Escalated
+67,PRJ-0067,Telematics Integration #067,Warehouse Automation,Waterfall,Completed
+68,PRJ-0068,Customer360 Rollout #068,Showroom Kiosk,Agile Scrum,Completed
+69,PRJ-0069,OmniChannel Rollout #069,ERP Core Migration,Waterfall,Completed - Escalated
+70,PRJ-0070,EVCharging Connector #070,Mobile App Feature,Hybrid,Completed
+71,PRJ-0071,ServiceBay Upgrade #071,Mobile App Feature,Agile Scrum,Completed
+72,PRJ-0072,FinanceAPI Analytics #072,Enterprise Data Platform,Waterfall,Completed
+73,PRJ-0073,EDW Connector #073,Portal Enhancement,Agile Scrum,Completed
+74,PRJ-0074,Customer360 Analytics #074,Warehouse Automation,Agile Scrum,Completed
+75,PRJ-0075,EVCharging Connector #075,CRM Integration,Hybrid,Completed
+76,PRJ-0076,Showroom Automation #076,DMS API Gateway,Hybrid,Completed
+77,PRJ-0077,ServiceBay Connector #077,Mobile App Feature,Agile Scrum,Completed
+78,PRJ-0078,FinanceAPI Sync #078,Portal Enhancement,Waterfall,Completed
+79,PRJ-0079,PartsSupply Gateway #079,Enterprise Data Platform,Waterfall,Completed
+80,PRJ-0080,FinanceAPI Rollout #080,ERP Core Migration,Waterfall,Completed
+81,PRJ-0081,ServiceBay Modernization #081,Showroom Kiosk,Agile Scrum,Completed
+82,PRJ-0082,EVCharging Connector #082,Portal Enhancement,Hybrid,Completed
+83,PRJ-0083,PartsSupply Gateway #083,Cloud Security,Agile Scrum,Completed
+84,PRJ-0084,EVCharging Sync #084,ERP Core Migration,Agile Scrum,Completed
+85,PRJ-0085,OmniChannel Connector #085,BI & Analytics,Kanban,Completed
+86,PRJ-0086,OmniChannel Connector #086,Connected Car IoT,Hybrid,Completed
+87,PRJ-0087,EVCharging Rollout #087,Mobile App Feature,Kanban,Completed
+88,PRJ-0088,Telematics Automation #088,Portal Enhancement,Hybrid,Completed
+89,PRJ-0089,WarrantyHub Sync #089,Legacy DMS Replacement,Hybrid,Completed - Escalated
+90,PRJ-0090,PartsSupply Sync #090,BI & Analytics,Hybrid,Completed
+91,PRJ-0091,EVCharging Phase II #091,Cloud Security,Kanban,Completed
+92,PRJ-0092,EVCharging Integration #092,Mobile App Feature,Agile Scrum,Completed
+93,PRJ-0093,EDW Gateway #093,Mobile App Feature,Hybrid,Completed
+94,PRJ-0094,Customer360 Phase II #094,CRM Integration,Agile Scrum,Completed
+95,PRJ-0095,PartsSupply Gateway #095,Warehouse Automation,Waterfall,Completed
+96,PRJ-0096,WarrantyHub Sync #096,CRM Integration,Agile Scrum,Completed
+97,PRJ-0097,FinanceAPI Sync #097,Showroom Kiosk,Agile Scrum,Completed
+98,PRJ-0098,FleetPortal Gateway #098,Mobile App Feature,Kanban,Completed
+99,PRJ-0099,Customer360 Upgrade #099,BI & Analytics,Agile Scrum,Completed
+100,PRJ-0100,EDW Connector #100,Cloud Security,Kanban,Completed
+101,PRJ-0101,OmniChannel Gateway #101,DMS API Gateway,Hybrid,Completed
+102,PRJ-0102,OmniChannel Sync #102,Legacy DMS Replacement,Waterfall,Completed - Escalated
+103,PRJ-0103,EDW Connector #103,Enterprise Data Platform,Waterfall,Completed
+104,PRJ-0104,WarrantyHub Integration #104,BI & Analytics,Hybrid,Completed
+105,PRJ-0105,FinanceAPI Integration #105,Portal Enhancement,Agile Scrum,Completed
+106,PRJ-0106,EDW Upgrade #106,Mobile App Feature,Kanban,Completed
+107,PRJ-0107,FleetPortal Modernization #107,ERP Core Migration,Waterfall,Completed - Escalated
+108,PRJ-0108,Customer360 Upgrade #108,Connected Car IoT,Waterfall,Completed
+109,PRJ-0109,EDW Sync #109,Portal Enhancement,Hybrid,Completed
+110,PRJ-0110,WarrantyHub Automation #110,ERP Core Migration,Waterfall,Completed
+111,PRJ-0111,FleetPortal Gateway #111,Mobile App Feature,Kanban,Completed
+112,PRJ-0112,FleetPortal Modernization #112,Mobile App Feature,Kanban,Completed
+113,PRJ-0113,PartsSupply Rollout #113,Warehouse Automation,Waterfall,Completed
+114,PRJ-0114,FleetPortal Connector #114,Warehouse Automation,Waterfall,Completed
+115,PRJ-0115,ServiceBay Rollout #115,Connected Car IoT,Agile Scrum,Completed
+116,PRJ-0116,FinanceAPI Analytics #116,Connected Car IoT,Waterfall,Completed
+117,PRJ-0117,Showroom Automation #117,Cloud Security,Agile Scrum,Completed
+118,PRJ-0118,Telematics Analytics #118,Showroom Kiosk,Agile Scrum,Completed
+119,PRJ-0119,Showroom Automation #119,Portal Enhancement,Waterfall,Completed
+120,PRJ-0120,WarrantyHub Sync #120,Warehouse Automation,Hybrid,Completed - Escalated
+121,PRJ-0121,PartsSupply Sync #121,Showroom Kiosk,Kanban,Completed
+122,PRJ-0122,OmniChannel Connector #122,DMS API Gateway,Hybrid,Completed
+123,PRJ-0123,FleetPortal Integration #123,Enterprise Data Platform,Waterfall,Completed
+124,PRJ-0124,FinanceAPI Connector #124,Enterprise Data Platform,Waterfall,Completed
+125,PRJ-0125,WarrantyHub Gateway #125,CRM Integration,Hybrid,Completed
+126,PRJ-0126,FleetPortal Automation #126,Portal Enhancement,Hybrid,Completed
+127,PRJ-0127,FleetPortal Analytics #127,Connected Car IoT,Hybrid,Completed
+128,PRJ-0128,EDW Automation #128,Showroom Kiosk,Agile Scrum,Completed
+129,PRJ-0129,EDW Sync #129,Mobile App Feature,Agile Scrum,Completed
+130,PRJ-0130,FleetPortal Upgrade #130,BI & Analytics,Agile Scrum,Completed
+131,PRJ-0131,FleetPortal Integration #131,Showroom Kiosk,Kanban,Completed
+132,PRJ-0132,PartsSupply Automation #132,CRM Integration,Hybrid,Completed
+133,PRJ-0133,FinanceAPI Automation #133,Mobile App Feature,Kanban,Completed
+134,PRJ-0134,ServiceBay Upgrade #134,Portal Enhancement,Hybrid,Completed
+135,PRJ-0135,OmniChannel Phase II #135,CRM Integration,Hybrid,Completed
+136,PRJ-0136,Telematics Upgrade #136,CRM Integration,Hybrid,Completed
+137,PRJ-0137,WarrantyHub Modernization #137,Mobile App Feature,Hybrid,Completed
+138,PRJ-0138,OmniChannel Sync #138,DMS API Gateway,Agile Scrum,Completed
+139,PRJ-0139,Customer360 Gateway #139,Cloud Security,Agile Scrum,Completed
+140,PRJ-0140,FinanceAPI Modernization #140,Cloud Security,Kanban,Completed
+141,PRJ-0141,WarrantyHub Gateway #141,CRM Integration,Agile Scrum,Completed
+142,PRJ-0142,FleetPortal Sync #142,Mobile App Feature,Hybrid,Completed
+143,PRJ-0143,Customer360 Automation #143,BI & Analytics,Hybrid,Completed
+144,PRJ-0144,EVCharging Phase II #144,Showroom Kiosk,Agile Scrum,Completed
+145,PRJ-0145,ServiceBay Modernization #145,BI & Analytics,Agile Scrum,Completed
+146,PRJ-0146,EDW Analytics #146,Portal Enhancement,Agile Scrum,Completed
+147,PRJ-0147,FinanceAPI Automation #147,BI & Analytics,Kanban,Completed
+148,PRJ-0148,Customer360 Upgrade #148,Showroom Kiosk,Agile Scrum,Completed
+149,PRJ-0149,Showroom Upgrade #149,Portal Enhancement,Hybrid,Completed
+150,PRJ-0150,EVCharging Gateway #150,Warehouse Automation,Hybrid,Completed
+151,PRJ-0151,EDW Sync #151,Warehouse Automation,Hybrid,Completed
+152,PRJ-0152,PartsSupply Integration #152,Portal Enhancement,Agile Scrum,Completed
+153,PRJ-0153,Telematics Rollout #153,Portal Enhancement,Hybrid,Completed
+154,PRJ-0154,SmartDealer Modernization #154,Cloud Security,Agile Scrum,Completed
+155,PRJ-0155,FinanceAPI Automation #155,BI & Analytics,Agile Scrum,Completed
+156,PRJ-0156,FleetPortal Integration #156,BI & Analytics,Agile Scrum,Completed
+157,PRJ-0157,FinanceAPI Connector #157,Enterprise Data Platform,Hybrid,Completed
+158,PRJ-0158,FleetPortal Gateway #158,Connected Car IoT,Waterfall,Completed
+159,PRJ-0159,WarrantyHub Phase II #159,Portal Enhancement,Hybrid,Completed
+160,PRJ-0160,EVCharging Phase II #160,Legacy DMS Replacement,Waterfall,Completed
+161,PRJ-0161,EDW Sync #161,Mobile App Feature,Agile Scrum,Completed
+162,PRJ-0162,Customer360 Phase II #162,Cloud Security,Kanban,Completed
+163,PRJ-0163,EDW Integration #163,Portal Enhancement,Hybrid,Completed
+164,PRJ-0164,Telematics Phase II #164,BI & Analytics,Agile Scrum,Completed
+165,PRJ-0165,SmartDealer Connector #165,Mobile App Feature,Hybrid,Completed
+166,PRJ-0166,EDW Phase II #166,Cloud Security,Agile Scrum,Completed
+167,PRJ-0167,FleetPortal Rollout #167,Enterprise Data Platform,Waterfall,Completed
+168,PRJ-0168,PartsSupply Sync #168,Mobile App Feature,Kanban,Completed
+169,PRJ-0169,EVCharging Gateway #169,Portal Enhancement,Hybrid,Completed
+170,PRJ-0170,ServiceBay Gateway #170,Cloud Security,Agile Scrum,Completed
+171,PRJ-0171,PartsSupply Automation #171,Showroom Kiosk,Kanban,Completed
+172,PRJ-0172,FinanceAPI Integration #172,Legacy DMS Replacement,Waterfall,Completed
+173,PRJ-0173,Telematics Sync #173,Warehouse Automation,Hybrid,Completed
+174,PRJ-0174,FleetPortal Connector #174,Portal Enhancement,Hybrid,Completed
+175,PRJ-0175,WarrantyHub Modernization #175,Cloud Security,Kanban,Completed
+176,PRJ-0176,Customer360 Sync #176,DMS API Gateway,Hybrid,Completed
+177,PRJ-0177,Showroom Rollout #177,BI & Analytics,Agile Scrum,Completed
+178,PRJ-0178,PartsSupply Automation #178,Showroom Kiosk,Agile Scrum,Completed
+179,PRJ-0179,OmniChannel Connector #179,DMS API Gateway,Agile Scrum,Completed
+180,PRJ-0180,Showroom Upgrade #180,Cloud Security,Agile Scrum,Completed
+181,PRJ-0181,EDW Automation #181,Mobile App Feature,Agile Scrum,Completed
+182,PRJ-0182,PartsSupply Analytics #182,Cloud Security,Agile Scrum,Completed
+183,PRJ-0183,Telematics Automation #183,Cloud Security,Kanban,Completed
+184,PRJ-0184,FinanceAPI Sync #184,Showroom Kiosk,Hybrid,Completed
+185,PRJ-0185,WarrantyHub Rollout #185,DMS API Gateway,Hybrid,Completed
+186,PRJ-0186,EDW Gateway #186,Mobile App Feature,Agile Scrum,Completed
+187,PRJ-0187,Showroom Rollout #187,ERP Core Migration,Hybrid,Completed
+188,PRJ-0188,FinanceAPI Upgrade #188,Cloud Security,Agile Scrum,Completed
+189,PRJ-0189,ServiceBay Automation #189,BI & Analytics,Agile Scrum,Completed
+190,PRJ-0190,Telematics Connector #190,BI & Analytics,Agile Scrum,Completed
+191,PRJ-0191,Telematics Integration #191,Cloud Security,Hybrid,Completed
+192,PRJ-0192,PartsSupply Sync #192,Portal Enhancement,Waterfall,Completed
+193,PRJ-0193,WarrantyHub Integration #193,Connected Car IoT,Hybrid,Completed
+194,PRJ-0194,Telematics Rollout #194,ERP Core Migration,Waterfall,Completed
+195,PRJ-0195,OmniChannel Sync #195,Mobile App Feature,Kanban,Completed
+196,PRJ-0196,EDW Phase II #196,BI & Analytics,Kanban,Completed
+197,PRJ-0197,FleetPortal Sync #197,CRM Integration,Hybrid,Completed
+198,PRJ-0198,SmartDealer Phase II #198,Showroom Kiosk,Agile Scrum,Completed
+199,PRJ-0199,WarrantyHub Integration #199,Legacy DMS Replacement,Waterfall,Completed
+200,PRJ-0200,SmartDealer Connector #200,Cloud Security,Agile Scrum,Completed
+201,PRJ-0201,FleetPortal Gateway #201,Showroom Kiosk,Agile Scrum,Completed
+202,PRJ-0202,EDW Automation #202,Enterprise Data Platform,Hybrid,Completed
+203,PRJ-0203,SmartDealer Connector #203,CRM Integration,Hybrid,Completed
+204,PRJ-0204,Telematics Connector #204,Cloud Security,Agile Scrum,Completed
+205,PRJ-0205,Customer360 Analytics #205,Connected Car IoT,Agile Scrum,Completed
+206,PRJ-0206,WarrantyHub Analytics #206,DMS API Gateway,Agile Scrum,Completed
+207,PRJ-0207,SmartDealer Gateway #207,Mobile App Feature,Hybrid,Completed
+208,PRJ-0208,EVCharging Rollout #208,DMS API Gateway,Hybrid,Completed
+209,PRJ-0209,Showroom Modernization #209,Cloud Security,Agile Scrum,Completed
+210,PRJ-0210,Telematics Analytics #210,Warehouse Automation,Agile Scrum,Completed
+211,PRJ-0211,WarrantyHub Automation #211,Connected Car IoT,Hybrid,Completed
+212,PRJ-0212,EVCharging Upgrade #212,Portal Enhancement,Hybrid,Completed
+213,PRJ-0213,FinanceAPI Analytics #213,Connected Car IoT,Hybrid,Completed
+214,PRJ-0214,Customer360 Phase II #214,Legacy DMS Replacement,Waterfall,Completed
+215,PRJ-0215,EVCharging Integration #215,BI & Analytics,Agile Scrum,Completed
+216,PRJ-0216,EDW Modernization #216,Showroom Kiosk,Kanban,Completed
+217,PRJ-0217,ServiceBay Phase II #217,Cloud Security,Kanban,Completed
+218,PRJ-0218,FleetPortal Analytics #218,Showroom Kiosk,Kanban,Completed
+219,PRJ-0219,ServiceBay Connector #219,Portal Enhancement,Agile Scrum,Completed
+220,PRJ-0220,Showroom Rollout #220,Connected Car IoT,Hybrid,Completed
+221,PRJ-0221,PartsSupply Connector #221,BI & Analytics,Agile Scrum,Completed
+222,PRJ-0222,Telematics Sync #222,Portal Enhancement,Waterfall,Completed
+223,PRJ-0223,SmartDealer Phase II #223,BI & Analytics,Agile Scrum,Completed
+224,PRJ-0224,ServiceBay Connector #224,Enterprise Data Platform,Waterfall,Completed
+225,PRJ-0225,WarrantyHub Upgrade #225,Legacy DMS Replacement,Waterfall,Completed
+226,PRJ-0226,EDW Connector #226,Showroom Kiosk,Agile Scrum,Completed
+227,PRJ-0227,FleetPortal Automation #227,Enterprise Data Platform,Hybrid,Completed
+228,PRJ-0228,EDW Connector #228,DMS API Gateway,Agile Scrum,Completed
+229,PRJ-0229,WarrantyHub Phase II #229,Enterprise Data Platform,Waterfall,Completed
+230,PRJ-0230,Customer360 Connector #230,Mobile App Feature,Hybrid,Completed
+231,PRJ-0231,EVCharging Analytics #231,Mobile App Feature,Hybrid,Completed
+232,PRJ-0232,Telematics Analytics #232,Cloud Security,Kanban,Completed
+233,PRJ-0233,ServiceBay Integration #233,Mobile App Feature,Kanban,Completed
+234,PRJ-0234,ServiceBay Phase II #234,Portal Enhancement,Agile Scrum,Completed
+235,PRJ-0235,Showroom Modernization #235,BI & Analytics,Hybrid,Completed
+236,PRJ-0236,OmniChannel Gateway #236,Legacy DMS Replacement,Waterfall,Completed
+237,PRJ-0237,FleetPortal Gateway #237,Cloud Security,Agile Scrum,Completed
+238,PRJ-0238,FleetPortal Upgrade #238,BI & Analytics,Agile Scrum,Completed
+239,PRJ-0239,WarrantyHub Connector #239,Legacy DMS Replacement,Waterfall,Completed
+240,PRJ-0240,Showroom Analytics #240,Connected Car IoT,Hybrid,Completed
+241,PRJ-0241,Telematics Phase II #241,ERP Core Migration,Waterfall,Completed
+242,PRJ-0242,WarrantyHub Phase II #242,Connected Car IoT,Agile Scrum,Completed
+243,PRJ-0243,WarrantyHub Integration #243,Cloud Security,Kanban,Completed
+244,PRJ-0244,Customer360 Phase II #244,Cloud Security,Hybrid,Completed
+245,PRJ-0245,EVCharging Automation #245,CRM Integration,Waterfall,Completed
+246,PRJ-0246,WarrantyHub Phase II #246,ERP Core Migration,Waterfall,Completed - Escalated
+247,PRJ-0247,FleetPortal Integration #247,Enterprise Data Platform,Waterfall,Completed
+248,PRJ-0248,Customer360 Gateway #248,Legacy DMS Replacement,Waterfall,Completed
+249,PRJ-0249,EVCharging Gateway #249,Portal Enhancement,Hybrid,Completed
+250,PRJ-0250,PartsSupply Gateway #250,DMS API Gateway,Agile Scrum,Completed
+251,PRJ-0251,EDW Upgrade #251,Showroom Kiosk,Agile Scrum,Completed
+252,PRJ-0252,Customer360 Integration #252,Mobile App Feature,Hybrid,Completed
+253,PRJ-0253,Customer360 Gateway #253,Cloud Security,Kanban,Completed
+254,PRJ-0254,PartsSupply Gateway #254,DMS API Gateway,Hybrid,Completed
+255,PRJ-0255,ServiceBay Connector #255,Mobile App Feature,Kanban,Completed
+256,PRJ-0256,OmniChannel Upgrade #256,Mobile App Feature,Agile Scrum,Completed
+257,PRJ-0257,OmniChannel Upgrade #257,Cloud Security,Agile Scrum,Completed
+258,PRJ-0258,Customer360 Rollout #258,Mobile App Feature,Agile Scrum,Completed
+259,PRJ-0259,FleetPortal Analytics #259,DMS API Gateway,Hybrid,Completed
+260,PRJ-0260,WarrantyHub Analytics #260,Portal Enhancement,Hybrid,Completed
+261,PRJ-0261,Customer360 Integration #261,Mobile App Feature,Agile Scrum,Completed
+262,PRJ-0262,WarrantyHub Sync #262,Showroom Kiosk,Agile Scrum,Completed
+263,PRJ-0263,Showroom Connector #263,CRM Integration,Hybrid,Completed
+264,PRJ-0264,FinanceAPI Gateway #264,DMS API Gateway,Hybrid,Completed
+265,PRJ-0265,Showroom Integration #265,BI & Analytics,Agile Scrum,Completed
+266,PRJ-0266,Showroom Upgrade #266,Warehouse Automation,Waterfall,Completed
+267,PRJ-0267,EVCharging Sync #267,Legacy DMS Replacement,Waterfall,Completed - Escalated
+268,PRJ-0268,Customer360 Analytics #268,Mobile App Feature,Agile Scrum,Completed
+269,PRJ-0269,FinanceAPI Phase II #269,Portal Enhancement,Agile Scrum,Completed
+270,PRJ-0270,OmniChannel Phase II #270,DMS API Gateway,Hybrid,Completed
+271,PRJ-0271,FleetPortal Gateway #271,BI & Analytics,Agile Scrum,Completed
+272,PRJ-0272,FleetPortal Gateway #272,ERP Core Migration,Waterfall,Completed
+273,PRJ-0273,EDW Phase II #273,Portal Enhancement,Waterfall,Completed
+274,PRJ-0274,PartsSupply Integration #274,Showroom Kiosk,Hybrid,Completed
+275,PRJ-0275,FinanceAPI Rollout #275,ERP Core Migration,Hybrid,Completed
+276,PRJ-0276,OmniChannel Integration #276,BI & Analytics,Agile Scrum,Completed
+277,PRJ-0277,WarrantyHub Analytics #277,Connected Car IoT,Waterfall,Completed
+278,PRJ-0278,SmartDealer Gateway #278,CRM Integration,Agile Scrum,Completed
+279,PRJ-0279,Telematics Sync #279,CRM Integration,Agile Scrum,Completed
+280,PRJ-0280,EDW Integration #280,Enterprise Data Platform,Hybrid,Completed - Escalated
+281,PRJ-0281,ServiceBay Rollout #281,BI & Analytics,Agile Scrum,Completed
+282,PRJ-0282,FinanceAPI Analytics #282,Portal Enhancement,Agile Scrum,Completed
+283,PRJ-0283,Customer360 Rollout #283,Mobile App Feature,Agile Scrum,Completed
+284,PRJ-0284,SmartDealer Integration #284,BI & Analytics,Agile Scrum,Completed
+285,PRJ-0285,FleetPortal Modernization #285,Showroom Kiosk,Kanban,Completed
+286,PRJ-0286,ServiceBay Integration #286,Enterprise Data Platform,Waterfall,Completed
+287,PRJ-0287,FleetPortal Modernization #287,ERP Core Migration,Waterfall,Completed
+288,PRJ-0288,SmartDealer Rollout #288,Warehouse Automation,Waterfall,Completed
+289,PRJ-0289,Telematics Rollout #289,DMS API Gateway,Hybrid,Completed
+290,PRJ-0290,WarrantyHub Integration #290,Warehouse Automation,Waterfall,Completed
+291,PRJ-0291,SmartDealer Modernization #291,CRM Integration,Agile Scrum,Completed
+292,PRJ-0292,WarrantyHub Connector #292,Portal Enhancement,Waterfall,Completed
+293,PRJ-0293,SmartDealer Automation #293,Mobile App Feature,Agile Scrum,Completed
+294,PRJ-0294,SmartDealer Rollout #294,Showroom Kiosk,Agile Scrum,Completed
+295,PRJ-0295,EDW Gateway #295,BI & Analytics,Agile Scrum,Completed
+296,PRJ-0296,OmniChannel Sync #296,Enterprise Data Platform,Hybrid,Completed - Escalated
+297,PRJ-0297,EDW Analytics #297,CRM Integration,Waterfall,Completed
+298,PRJ-0298,Showroom Sync #298,Showroom Kiosk,Kanban,Completed
+299,PRJ-0299,EDW Sync #299,Mobile App Feature,Hybrid,Completed
+300,PRJ-0300,ServiceBay Automation #300,Portal Enhancement,Waterfall,Completed
+301,PRJ-0301,Customer360 Phase II #301,Warehouse Automation,Waterfall,Completed
+302,PRJ-0302,Telematics Sync #302,Connected Car IoT,Hybrid,Completed
+303,PRJ-0303,Telematics Upgrade #303,DMS API Gateway,Hybrid,Completed
+304,PRJ-0304,WarrantyHub Automation #304,CRM Integration,Waterfall,Completed
+305,PRJ-0305,EDW Integration #305,ERP Core Migration,Waterfall,Completed
+306,PRJ-0306,Customer360 Gateway #306,BI & Analytics,Agile Scrum,Completed
+307,PRJ-0307,EDW Integration #307,Portal Enhancement,Hybrid,Completed
+308,PRJ-0308,Telematics Modernization #308,Cloud Security,Kanban,Completed
+309,PRJ-0309,FleetPortal Sync #309,Legacy DMS Replacement,Hybrid,Completed
+310,PRJ-0310,Telematics Phase II #310,Warehouse Automation,Waterfall,Completed
+311,PRJ-0311,PartsSupply Gateway #311,Portal Enhancement,Hybrid,Completed
+312,PRJ-0312,PartsSupply Connector #312,DMS API Gateway,Agile Scrum,Completed
+313,PRJ-0313,Telematics Gateway #313,Connected Car IoT,Hybrid,Completed
+314,PRJ-0314,Customer360 Upgrade #314,Enterprise Data Platform,Waterfall,Completed
+315,PRJ-0315,EVCharging Modernization #315,CRM Integration,Agile Scrum,Completed
+316,PRJ-0316,Telematics Integration #316,Warehouse Automation,Waterfall,Completed
+317,PRJ-0317,OmniChannel Upgrade #317,Portal Enhancement,Hybrid,Completed
+318,PRJ-0318,EDW Connector #318,Mobile App Feature,Agile Scrum,Completed
+319,PRJ-0319,SmartDealer Modernization #319,Portal Enhancement,Agile Scrum,Completed
+320,PRJ-0320,Showroom Integration #320,Connected Car IoT,Hybrid,Completed
+321,PRJ-0321,EDW Rollout #321,Enterprise Data Platform,Waterfall,Completed
+322,PRJ-0322,EDW Gateway #322,Enterprise Data Platform,Hybrid,Completed
+323,PRJ-0323,SmartDealer Sync #323,ERP Core Migration,Hybrid,Completed
+324,PRJ-0324,FinanceAPI Integration #324,Cloud Security,Agile Scrum,Completed
+325,PRJ-0325,OmniChannel Automation #325,Warehouse Automation,Waterfall,Completed
+326,PRJ-0326,EDW Automation #326,ERP Core Migration,Waterfall,Completed
+327,PRJ-0327,SmartDealer Upgrade #327,CRM Integration,Waterfall,Completed
+328,PRJ-0328,ServiceBay Connector #328,DMS API Gateway,Hybrid,Completed
+329,PRJ-0329,Telematics Analytics #329,DMS API Gateway,Hybrid,Completed
+330,PRJ-0330,SmartDealer Modernization #330,Legacy DMS Replacement,Hybrid,Completed - Escalated
+331,PRJ-0331,FinanceAPI Sync #331,DMS API Gateway,Hybrid,Completed
+332,PRJ-0332,EVCharging Sync #332,Portal Enhancement,Hybrid,Completed
+333,PRJ-0333,Telematics Phase II #333,DMS API Gateway,Agile Scrum,Completed
+334,PRJ-0334,ServiceBay Integration #334,BI & Analytics,Kanban,Completed
+335,PRJ-0335,SmartDealer Gateway #335,CRM Integration,Hybrid,Completed
+336,PRJ-0336,SmartDealer Connector #336,Cloud Security,Kanban,Completed
+337,PRJ-0337,FleetPortal Integration #337,Enterprise Data Platform,Waterfall,Completed
+338,PRJ-0338,SmartDealer Analytics #338,Mobile App Feature,Agile Scrum,Completed
+339,PRJ-0339,EDW Automation #339,CRM Integration,Waterfall,Completed
+340,PRJ-0340,FleetPortal Upgrade #340,DMS API Gateway,Waterfall,Completed
+341,PRJ-0341,Showroom Sync #341,Mobile App Feature,Agile Scrum,Completed
+342,PRJ-0342,EDW Rollout #342,DMS API Gateway,Hybrid,Completed
+343,PRJ-0343,ServiceBay Gateway #343,Showroom Kiosk,Agile Scrum,Completed
+344,PRJ-0344,FinanceAPI Automation #344,Mobile App Feature,Hybrid,Completed
+345,PRJ-0345,SmartDealer Phase II #345,DMS API Gateway,Agile Scrum,Completed
+346,PRJ-0346,Customer360 Sync #346,Connected Car IoT,Agile Scrum,Completed
+347,PRJ-0347,Telematics Upgrade #347,CRM Integration,Agile Scrum,Completed
+348,PRJ-0348,Showroom Phase II #348,Connected Car IoT,Hybrid,Completed
+349,PRJ-0349,ServiceBay Analytics #349,BI & Analytics,Agile Scrum,Completed
+350,PRJ-0350,OmniChannel Gateway #350,Cloud Security,Agile Scrum,Completed
+351,PRJ-0351,ServiceBay Sync #351,Legacy DMS Replacement,Waterfall,Completed
+352,PRJ-0352,SmartDealer Modernization #352,Cloud Security,Kanban,Completed
+353,PRJ-0353,OmniChannel Gateway #353,BI & Analytics,Kanban,Completed
+354,PRJ-0354,PartsSupply Gateway #354,Cloud Security,Hybrid,Completed
+355,PRJ-0355,FleetPortal Sync #355,Warehouse Automation,Hybrid,Completed
+356,PRJ-0356,Customer360 Modernization #356,Enterprise Data Platform,Hybrid,Completed
+357,PRJ-0357,OmniChannel Gateway #357,Cloud Security,Agile Scrum,Completed
+358,PRJ-0358,WarrantyHub Gateway #358,Warehouse Automation,Waterfall,Completed
+359,PRJ-0359,WarrantyHub Integration #359,Enterprise Data Platform,Waterfall,Completed
+360,PRJ-0360,SmartDealer Connector #360,Cloud Security,Kanban,Completed
+361,PRJ-0361,EDW Phase II #361,Showroom Kiosk,Agile Scrum,Completed
+362,PRJ-0362,FinanceAPI Integration #362,Mobile App Feature,Agile Scrum,Completed
+363,PRJ-0363,ServiceBay Analytics #363,DMS API Gateway,Agile Scrum,Completed
+364,PRJ-0364,FinanceAPI Modernization #364,DMS API Gateway,Hybrid,Completed
+365,PRJ-0365,EDW Connector #365,BI & Analytics,Agile Scrum,Completed
+366,PRJ-0366,FleetPortal Connector #366,Showroom Kiosk,Agile Scrum,Completed
+367,PRJ-0367,SmartDealer Modernization #367,Mobile App Feature,Agile Scrum,Completed
+368,PRJ-0368,EDW Automation #368,CRM Integration,Agile Scrum,Completed
+369,PRJ-0369,EVCharging Automation #369,Portal Enhancement,Agile Scrum,Completed
+370,PRJ-0370,EDW Phase II #370,CRM Integration,Agile Scrum,Completed
+371,PRJ-0371,EDW Upgrade #371,Portal Enhancement,Hybrid,Completed
+372,PRJ-0372,Telematics Rollout #372,CRM Integration,Waterfall,Completed
+373,PRJ-0373,FleetPortal Gateway #373,ERP Core Migration,Hybrid,Completed
+374,PRJ-0374,WarrantyHub Analytics #374,BI & Analytics,Hybrid,Completed
+375,PRJ-0375,FinanceAPI Gateway #375,ERP Core Migration,Waterfall,Completed
+376,PRJ-0376,Telematics Modernization #376,Warehouse Automation,Waterfall,Completed
+377,PRJ-0377,ServiceBay Automation #377,Portal Enhancement,Hybrid,Completed
+378,PRJ-0378,FinanceAPI Connector #378,Legacy DMS Replacement,Waterfall,Completed - Escalated
+379,PRJ-0379,ServiceBay Phase II #379,Showroom Kiosk,Agile Scrum,Completed
+380,PRJ-0380,OmniChannel Sync #380,Showroom Kiosk,Agile Scrum,Completed
+381,PRJ-0381,Telematics Automation #381,Warehouse Automation,Agile Scrum,Completed
+382,PRJ-0382,FinanceAPI Sync #382,Portal Enhancement,Waterfall,Completed
+383,PRJ-0383,ServiceBay Connector #383,ERP Core Migration,Hybrid,Completed
+384,PRJ-0384,PartsSupply Analytics #384,Showroom Kiosk,Hybrid,Completed
+385,PRJ-0385,FinanceAPI Connector #385,BI & Analytics,Hybrid,Completed
+386,PRJ-0386,SmartDealer Upgrade #386,Showroom Kiosk,Agile Scrum,Completed
+387,PRJ-0387,OmniChannel Sync #387,Portal Enhancement,Agile Scrum,Completed
+388,PRJ-0388,PartsSupply Sync #388,Mobile App Feature,Agile Scrum,Completed
+389,PRJ-0389,Customer360 Connector #389,ERP Core Migration,Hybrid,Completed
+390,PRJ-0390,WarrantyHub Automation #390,Cloud Security,Agile Scrum,Completed
+391,PRJ-0391,Customer360 Upgrade #391,Connected Car IoT,Waterfall,Completed
+392,PRJ-0392,SmartDealer Phase II #392,BI & Analytics,Agile Scrum,Completed
+393,PRJ-0393,EDW Rollout #393,Showroom Kiosk,Kanban,Completed
+394,PRJ-0394,SmartDealer Upgrade #394,Enterprise Data Platform,Hybrid,Completed
+395,PRJ-0395,WarrantyHub Gateway #395,Mobile App Feature,Kanban,Completed
+396,PRJ-0396,Showroom Sync #396,Connected Car IoT,Hybrid,Completed
+397,PRJ-0397,PartsSupply Gateway #397,Portal Enhancement,Hybrid,Completed
+398,PRJ-0398,FinanceAPI Automation #398,BI & Analytics,Kanban,Completed
+399,PRJ-0399,Showroom Phase II #399,CRM Integration,Hybrid,Completed
+400,PRJ-0400,FinanceAPI Rollout #400,BI & Analytics,Hybrid,Completed
+401,PRJ-0401,WarrantyHub Integration #401,Portal Enhancement,Agile Scrum,Completed
+402,PRJ-0402,Telematics Analytics #402,Connected Car IoT,Hybrid,Completed
+403,PRJ-0403,PartsSupply Gateway #403,Cloud Security,Agile Scrum,Completed
+404,PRJ-0404,FinanceAPI Upgrade #404,Cloud Security,Agile Scrum,Completed
+405,PRJ-0405,EDW Gateway #405,Showroom Kiosk,Agile Scrum,Completed
+406,PRJ-0406,Telematics Sync #406,Mobile App Feature,Agile Scrum,Completed
+407,PRJ-0407,Showroom Analytics #407,Showroom Kiosk,Agile Scrum,Completed
+408,PRJ-0408,FleetPortal Connector #408,Mobile App Feature,Agile Scrum,Completed
+409,PRJ-0409,Telematics Modernization #409,Connected Car IoT,Waterfall,Completed
+410,PRJ-0410,OmniChannel Connector #410,CRM Integration,Hybrid,Completed
+411,PRJ-0411,SmartDealer Connector #411,Mobile App Feature,Agile Scrum,Completed
+412,PRJ-0412,OmniChannel Sync #412,Cloud Security,Hybrid,Completed
+413,PRJ-0413,EDW Integration #413,Portal Enhancement,Hybrid,Completed
+414,PRJ-0414,FleetPortal Rollout #414,Mobile App Feature,Agile Scrum,Completed
+415,PRJ-0415,OmniChannel Connector #415,ERP Core Migration,Waterfall,Completed
+416,PRJ-0416,FinanceAPI Rollout #416,Portal Enhancement,Hybrid,Completed
+417,PRJ-0417,Telematics Integration #417,Connected Car IoT,Hybrid,Completed
+418,PRJ-0418,Customer360 Sync #418,Legacy DMS Replacement,Waterfall,Completed
+419,PRJ-0419,EDW Analytics #419,Showroom Kiosk,Kanban,Completed
+420,PRJ-0420,Showroom Modernization #420,Warehouse Automation,Hybrid,Completed
+421,PRJ-0421,Customer360 Upgrade #421,Connected Car IoT,Hybrid,Completed
+422,PRJ-0422,SmartDealer Connector #422,ERP Core Migration,Waterfall,Completed
+423,PRJ-0423,OmniChannel Connector #423,Showroom Kiosk,Hybrid,Completed
+424,PRJ-0424,EVCharging Phase II #424,Showroom Kiosk,Agile Scrum,Completed
+425,PRJ-0425,FinanceAPI Analytics #425,Connected Car IoT,Hybrid,Completed
+426,PRJ-0426,Customer360 Analytics #426,BI & Analytics,Kanban,Completed
+427,PRJ-0427,PartsSupply Gateway #427,ERP Core Migration,Waterfall,Completed
+428,PRJ-0428,Telematics Analytics #428,Cloud Security,Agile Scrum,Completed
+429,PRJ-0429,FleetPortal Analytics #429,CRM Integration,Waterfall,Completed
+430,PRJ-0430,Customer360 Connector #430,Legacy DMS Replacement,Waterfall,Completed
+431,PRJ-0431,WarrantyHub Analytics #431,Cloud Security,Agile Scrum,Completed
+432,PRJ-0432,OmniChannel Automation #432,Mobile App Feature,Agile Scrum,Completed
+433,PRJ-0433,OmniChannel Connector #433,CRM Integration,Hybrid,Completed
+434,PRJ-0434,EVCharging Integration #434,Warehouse Automation,Hybrid,Completed
+435,PRJ-0435,FleetPortal Connector #435,CRM Integration,Hybrid,Completed
+436,PRJ-0436,Customer360 Modernization #436,CRM Integration,Hybrid,Completed
+437,PRJ-0437,EVCharging Integration #437,Mobile App Feature,Hybrid,Completed
+438,PRJ-0438,FinanceAPI Gateway #438,Cloud Security,Hybrid,Completed
+439,PRJ-0439,EVCharging Upgrade #439,BI & Analytics,Agile Scrum,Completed
+440,PRJ-0440,Showroom Automation #440,Connected Car IoT,Hybrid,Completed
+441,PRJ-0441,FleetPortal Gateway #441,Cloud Security,Hybrid,Completed
+442,PRJ-0442,FinanceAPI Automation #442,Legacy DMS Replacement,Hybrid,Completed
+443,PRJ-0443,Telematics Automation #443,BI & Analytics,Kanban,Completed
+444,PRJ-0444,EDW Modernization #444,Portal Enhancement,Hybrid,Completed
+445,PRJ-0445,Customer360 Connector #445,Cloud Security,Agile Scrum,Completed
+446,PRJ-0446,Customer360 Rollout #446,Portal Enhancement,Agile Scrum,Completed
+447,PRJ-0447,WarrantyHub Connector #447,DMS API Gateway,Hybrid,Completed
+448,PRJ-0448,PartsSupply Connector #448,Enterprise Data Platform,Waterfall,Completed - Escalated
+449,PRJ-0449,Showroom Upgrade #449,DMS API Gateway,Hybrid,Completed
+450,PRJ-0450,SmartDealer Gateway #450,Legacy DMS Replacement,Waterfall,Completed
+451,PRJ-0451,FleetPortal Integration #451,CRM Integration,Waterfall,Completed
+452,PRJ-0452,WarrantyHub Modernization #452,Portal Enhancement,Hybrid,Completed
+453,PRJ-0453,FinanceAPI Automation #453,Portal Enhancement,Hybrid,Completed
+454,PRJ-0454,EVCharging Sync #454,BI & Analytics,Hybrid,Completed
+455,PRJ-0455,PartsSupply Modernization #455,Enterprise Data Platform,Hybrid,Completed
+456,PRJ-0456,OmniChannel Analytics #456,Showroom Kiosk,Kanban,Completed
+457,PRJ-0457,OmniChannel Integration #457,Cloud Security,Agile Scrum,Completed
+458,PRJ-0458,WarrantyHub Modernization #458,Portal Enhancement,Agile Scrum,Completed
+459,PRJ-0459,EVCharging Rollout #459,Showroom Kiosk,Kanban,Completed
+460,PRJ-0460,Telematics Upgrade #460,CRM Integration,Hybrid,Completed
+461,PRJ-0461,Customer360 Sync #461,CRM Integration,Agile Scrum,Completed
+462,PRJ-0462,Telematics Rollout #462,Showroom Kiosk,Agile Scrum,Completed
+463,PRJ-0463,PartsSupply Modernization #463,Warehouse Automation,Waterfall,Completed
+464,PRJ-0464,PartsSupply Phase II #464,Legacy DMS Replacement,Waterfall,Completed
+465,PRJ-0465,Customer360 Modernization #465,Legacy DMS Replacement,Waterfall,Completed - Escalated
+466,PRJ-0466,OmniChannel Gateway #466,Mobile App Feature,Hybrid,Completed
+467,PRJ-0467,Telematics Analytics #467,Legacy DMS Replacement,Waterfall,Completed
+468,PRJ-0468,Telematics Rollout #468,Showroom Kiosk,Agile Scrum,Completed
+469,PRJ-0469,Showroom Automation #469,DMS API Gateway,Hybrid,Completed
+470,PRJ-0470,SmartDealer Gateway #470,Cloud Security,Agile Scrum,Completed
+471,PRJ-0471,WarrantyHub Analytics #471,Legacy DMS Replacement,Waterfall,Completed
+472,PRJ-0472,PartsSupply Phase II #472,Cloud Security,Kanban,Completed
+473,PRJ-0473,Showroom Analytics #473,Cloud Security,Kanban,Completed
+474,PRJ-0474,FinanceAPI Upgrade #474,Cloud Security,Agile Scrum,Completed
+475,PRJ-0475,OmniChannel Rollout #475,Warehouse Automation,Waterfall,Completed - Escalated
+476,PRJ-0476,ServiceBay Upgrade #476,Cloud Security,Agile Scrum,Completed
+477,PRJ-0477,PartsSupply Automation #477,Enterprise Data Platform,Hybrid,Completed
+478,PRJ-0478,WarrantyHub Rollout #478,Showroom Kiosk,Agile Scrum,Completed
+479,PRJ-0479,Customer360 Gateway #479,DMS API Gateway,Agile Scrum,Completed
+480,PRJ-0480,WarrantyHub Automation #480,CRM Integration,Hybrid,Completed
+481,PRJ-0481,EVCharging Automation #481,BI & Analytics,Hybrid,Completed
+482,PRJ-0482,SmartDealer Analytics #482,Cloud Security,Hybrid,Completed
+483,PRJ-0483,FleetPortal Upgrade #483,DMS API Gateway,Hybrid,Completed
+484,PRJ-0484,PartsSupply Integration #484,Cloud Security,Agile Scrum,Completed
+485,PRJ-0485,Telematics Rollout #485,Connected Car IoT,Hybrid,Completed
+486,PRJ-0486,Customer360 Modernization #486,Enterprise Data Platform,Waterfall,Completed - Escalated
+487,PRJ-0487,Telematics Phase II #487,ERP Core Migration,Waterfall,Completed
+488,PRJ-0488,SmartDealer Analytics #488,BI & Analytics,Agile Scrum,Completed
+489,PRJ-0489,FinanceAPI Sync #489,Mobile App Feature,Hybrid,Completed
+490,PRJ-0490,ServiceBay Sync #490,Showroom Kiosk,Agile Scrum,Completed
+491,PRJ-0491,EDW Rollout #491,Mobile App Feature,Agile Scrum,Completed
+492,PRJ-0492,PartsSupply Connector #492,Portal Enhancement,Hybrid,Completed
+493,PRJ-0493,EDW Analytics #493,Cloud Security,Kanban,Completed
+494,PRJ-0494,FleetPortal Phase II #494,Connected Car IoT,Agile Scrum,Completed
+495,PRJ-0495,ServiceBay Upgrade #495,Warehouse Automation,Agile Scrum,In Progress
+496,PRJ-0496,PartsSupply Upgrade #496,DMS API Gateway,Hybrid,In Progress
+497,PRJ-0497,Customer360 Connector #497,Showroom Kiosk,Kanban,In Progress
+498,PRJ-0498,Telematics Upgrade #498,Mobile App Feature,Kanban,In Progress
+499,PRJ-0499,OmniChannel Integration #499,Mobile App Feature,Kanban,In Progress
+500,PRJ-0500,FinanceAPI Sync #500,Enterprise Data Platform,Waterfall,In Progress
+501,PRJ-0501,PartsSupply Rollout #501,Connected Car IoT,Hybrid,In Progress
+502,PRJ-0502,SmartDealer Rollout #502,Cloud Security,Agile Scrum,In Progress
+503,PRJ-0503,Customer360 Phase II #503,Warehouse Automation,Hybrid,In Progress
+504,PRJ-0504,FleetPortal Gateway #504,BI & Analytics,Agile Scrum,In Progress
+505,PRJ-0505,Showroom Gateway #505,Connected Car IoT,Hybrid,In Progress
+506,PRJ-0506,WarrantyHub Phase II #506,DMS API Gateway,Agile Scrum,In Progress
+507,PRJ-0507,FinanceAPI Automation #507,CRM Integration,Hybrid,In Progress
+508,PRJ-0508,Showroom Phase II #508,Cloud Security,Agile Scrum,In Progress
+509,PRJ-0509,EDW Gateway #509,CRM Integration,Hybrid,In Progress
+510,PRJ-0510,Showroom Gateway #510,Mobile App Feature,Agile Scrum,In Progress
+511,PRJ-0511,SmartDealer Upgrade #511,Showroom Kiosk,Kanban,In Progress
+512,PRJ-0512,FleetPortal Automation #512,Connected Car IoT,Agile Scrum,In Progress
+513,PRJ-0513,PartsSupply Integration #513,Showroom Kiosk,Kanban,In Progress
+514,PRJ-0514,Telematics Modernization #514,Warehouse Automation,Waterfall,In Progress
+515,PRJ-0515,EVCharging Modernization #515,DMS API Gateway,Waterfall,In Progress
+516,PRJ-0516,WarrantyHub Integration #516,Connected Car IoT,Hybrid,In Progress
+517,PRJ-0517,Customer360 Phase II #517,Portal Enhancement,Hybrid,In Progress
+518,PRJ-0518,PartsSupply Gateway #518,CRM Integration,Agile Scrum,In Progress
+519,PRJ-0519,EDW Connector #519,Showroom Kiosk,Agile Scrum,In Progress
+520,PRJ-0520,FinanceAPI Modernization #520,Warehouse Automation,Waterfall,In Progress

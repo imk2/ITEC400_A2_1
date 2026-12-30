@@ -1,0 +1,7 @@
+channel_sk,channel_bk,sub_channel,channel_type
+-1,UNKNOWN,Unknown,Unknown
+1,CH-SHOWROOM,Physical Branch Showroom,Offline Direct
+2,CH-WEB-PORTAL,Emirates Drive Web Portal,Digital Direct
+3,CH-MOBILE-APP,Emirates Drive Mobile App,Digital Direct
+4,CH-FLEET-B2B,Corporate & Fleet Account,B2B Direct
+5,CH-PARTNER,Bank & Insurance Partner,Indirect Partner

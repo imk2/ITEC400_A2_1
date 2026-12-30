@@ -1,0 +1,41 @@
+flowchart LR
+    subgraph SRC["1. Heterogeneous Raw Sources (data/raw/)"]
+        S1["oltp_vehicle_sales.csv<br/>(~1,200 OLTP Sales Rows)"]
+        S2["branch_records.xlsx<br/>(3 Regional Sheets: Dubai, Abu Dhabi, N. Emirates)"]
+        S3["customers_vehicles_api.json<br/>(~620 Nested Customer & Vehicle Objects)"]
+        S4["web_clickstream.log<br/>(~2,050 Apache Portal Log Lines)"]
+        S5["it_project_log.csv<br/>(~520 PMO Project Records)"]
+    end
+
+    subgraph STG["2. R / PostgreSQL Staging & Cleansing (02_etl_pipeline.R)"]
+        E1["Extract & Parse<br/>readr / readxl / jsonlite flatten / regex"]
+        C1["Data Quality & Reject Routing<br/>Blank discount -> 0 AED<br/>Missing invoice_no or price <= 0 -> staging.etl_reject_log"]
+        C2["Deduplication<br/>Intra-sheet & cross-source (invoice_no, vin)<br/>Webhook retries & <=1s duplicate web hits"]
+        T1["Standardization & Conversions<br/>Mixed dates -> YYYY-MM-DD<br/>USD -> AED (* 3.6725) | Miles -> km (* 1.60934)<br/>Engine CC -> Liters (/ 1000)<br/>Alias lookup via staging.map_dealer_codes"]
+        T2["Derived Metrics<br/>net_revenue_aed, gross_profit_aed, vat_5pct_aed<br/>cost_variance_aed, schedule_slip_days<br/>session_abandoned_flag"]
+        REJ[("staging.etl_reject_log<br/>Quarantined Payloads")]
+    end
+
+    subgraph DW["3. PostgreSQL 19.0 Fact Constellation (dw schema)"]
+        D1[("SCD-1 Dimensions (-1 Seeded)<br/>dim_date, dim_dealer, dim_vehicle,<br/>dim_channel, dim_project")]
+        D2[("SCD-2 Dimension (-1 Seeded)<br/>dim_customer<br/>effective_from, effective_to, is_current")]
+        F1[("dw.fact_vehicle_sales<br/>Temporal BETWEEN SCD-2 Join")]
+        F2[("dw.fact_it_projects<br/>Active End Date -> SK -1")]
+        MV[("dw.mv_sales_cube<br/>GROUP BY CUBE + 5 OLAP Queries")]
+    end
+
+    subgraph BI["4. BI & PMO Data Mining Layer"]
+        PBI["Power BI Desktop (.pbix)<br/>Import Mode + DAX + 5 OLAP Visuals"]
+        MIN["04_pmo_mining.R<br/>K-Means (k=3) & Ward.D2 Clustering<br/>Apriori Funnel Abandonment Rules"]
+    end
+
+    S1 & S2 & S3 & S4 & S5 --> E1 --> C1
+    C1 -- "Invalid Keys / Prices" --> REJ
+    C1 -- "Valid Records" --> C2 --> T1 --> T2
+    T2 --> D1 & D2
+    D1 & D2 --> F1
+    D1 --> F2
+    F1 --> MV --> PBI
+    F2 --> PBI
+    F2 --> MIN
+    T2 -- "clean_web_clickstream.csv" --> MIN

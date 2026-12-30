@@ -1,0 +1,26 @@
+vehicle_sk,vin_model_bk,make,model,trim,category,fuel_type,engine_liters,warranty_yrs
+-1,UNKNOWN,Unknown,Unknown,Unknown,Unknown,Unknown,0,0
+1,EDM-ALT-SV-P,Nissan,Altima,SV,Sedan,Petrol,2.49,5
+2,EDM-ARI-ENG-E,Nissan,Ariya,Engage EV,Crossover,Electric,0,7
+3,EDM-BYD-AT3-E,BYD,Atto 3,Extended,Crossover,Electric,0,6
+4,EDM-BYD-HAN-E,BYD,Han,Flagship,Sedan,Electric,0,6
+5,EDM-BYD-SNG-H,BYD,Song Plus,DM-i AWD,SUV,Hybrid,1.5,6
+6,EDM-CAM-GLE-H,Toyota,Camry,GLE Hybrid,Sedan,Hybrid,2.49,5
+7,EDM-CAM-SE-P,Toyota,Camry,SE,Sedan,Petrol,2.49,5
+8,EDM-F15-LAR-H,Ford,F-150,PowerBoost,Pickup,Hybrid,3.5,5
+9,EDM-HIL-ADV-D,Toyota,Hilux,GR Diesel,Pickup,Diesel,2.76,5
+10,EDM-HIL-GLX-P,Toyota,Hilux,GLX,Pickup,Petrol,2.69,5
+11,EDM-LC3-GR-H,Toyota,Land Cruiser,GR Hybrid,SUV,Hybrid,3.44,6
+12,EDM-LC3-VXR-P,Toyota,Land Cruiser,VXR,SUV,Petrol,3.44,5
+13,EDM-LEX-ES-H,Lexus,ES 300h,Premier,Sedan,Hybrid,2.49,5
+14,EDM-LEX-RX-H,Lexus,RX 500h,F-Sport,SUV,Hybrid,2.39,5
+15,EDM-MUS-GT-P,Ford,Mustang,GT V8,Coupe,Petrol,5.04,5
+16,EDM-NAV-PRO-D,Nissan,Navara,PRO-4X,Pickup,Diesel,2.49,5
+17,EDM-PAT-PLT-P,Nissan,Patrol,Platinum,SUV,Petrol,5.6,5
+18,EDM-PAT-SE-H,Nissan,Patrol,SE Hybrid,SUV,Hybrid,3.5,5
+19,EDM-RAV-ADV-H,Toyota,RAV4,Adventure,Crossover,Hybrid,2.49,5
+20,EDM-RAV-LE-P,Toyota,RAV4,LE,Crossover,Petrol,2.49,5
+21,EDM-SUP-GR-P,Toyota,GR Supra,3.0T,Coupe,Petrol,3,5
+22,EDM-TES-M3-E,Tesla,Model 3,Highland,Sedan,Electric,0,4
+23,EDM-TES-MY-E,Tesla,Model Y,Long Range,Crossover,Electric,0,4
+24,EDM-XTR-SL-H,Nissan,X-Trail,e-POWER SL,Crossover,Hybrid,1.5,5

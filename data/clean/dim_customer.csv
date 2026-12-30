@@ -1,0 +1,564 @@
+customer_sk,customer_bk,customer_name,city,age_band,segment,loyalty_tier,effective_from,effective_to,is_current
+-1,UNKNOWN,Unknown Customer,Unknown,Unknown,Unknown,Unknown,1900-01-01,9999-12-31,TRUE
+1,CUST-0001,Omar Al Shamsi,Sharjah,18-24,Retail,Gold,2024-01-01,9999-12-31,TRUE
+2,CUST-0002,Priya Haddad,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+3,CUST-0003,Daniel Al Mansoori,Dubai,45-54,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+4,CUST-0004,Daniel Ferguson,Sharjah,35-44,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+5,CUST-0005,Priya Al Falasi,Al Ain,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+6,CUST-0006,Layla Haddad,Dubai,35-44,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+7,CUST-0007,Rashid Nair,Dubai,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+8,CUST-0008,Layla Al Suwaidi,Dubai,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+9,CUST-0009,Khalid Khoury,Abu Dhabi,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+10,CUST-0010,Saeed Al Zaabi,Dubai,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+11,CUST-0011,Rashid Al Falasi,Dubai,35-44,VIP Executive,Gold,2024-01-01,2025-08-17,FALSE
+12,CUST-0011,Rashid Al Falasi,Abu Dhabi,35-44,VIP Executive,Platinum,2025-08-18,9999-12-31,TRUE
+13,CUST-0012,Noura Al Zaabi,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+14,CUST-0013,Aisha Al Mazrouei,Dubai,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+15,CUST-0014,Mariam Al Mazrouei,Al Ain,35-44,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+16,CUST-0015,Huda Ferguson,Dubai,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+17,CUST-0016,Rohan Khoury,Dubai,45-54,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+18,CUST-0017,Dana Haddad,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+19,CUST-0018,Rohan Haddad,Al Ain,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+20,CUST-0019,Zayed Al Ketbi,Dubai,25-34,Government,Silver,2024-01-01,9999-12-31,TRUE
+21,CUST-0020,Aisha Al Shamsi,Dubai,35-44,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+22,CUST-0021,Ahmad Khoury,Sharjah,55+,Government,Bronze,2024-01-01,9999-12-31,TRUE
+23,CUST-0022,Layla Al Shamsi,Abu Dhabi,35-44,Corporate Fleet,Gold,2024-01-01,2025-12-01,FALSE
+24,CUST-0022,Layla Al Shamsi,Dubai,35-44,Corporate Fleet,Platinum,2025-12-02,9999-12-31,TRUE
+25,CUST-0023,Omar Al Ketbi,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+26,CUST-0024,Mohammed Al Suwaidi,Fujairah,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+27,CUST-0025,Priya Al Kaabi,Dubai,55+,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+28,CUST-0026,Amna Haddad,Sharjah,25-34,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+29,CUST-0027,Priya Al Mazrouei,Dubai,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+30,CUST-0028,Rohan Khoury,Ras Al Khaimah,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+31,CUST-0029,Amna Nair,Sharjah,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+32,CUST-0030,Zayed Al Nuaimi,Abu Dhabi,35-44,VIP Executive,Silver,2024-01-01,2025-09-14,FALSE
+33,CUST-0030,Zayed Al Nuaimi,Dubai,35-44,VIP Executive,Gold,2025-09-15,9999-12-31,TRUE
+34,CUST-0031,Huda Al Muhairi,Abu Dhabi,35-44,Retail,Silver,2024-01-01,2026-01-21,FALSE
+35,CUST-0031,Huda Al Muhairi,Sharjah,35-44,Retail,Gold,2026-01-22,9999-12-31,TRUE
+36,CUST-0032,Layla Al Ketbi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+37,CUST-0033,Dana Ferguson,Abu Dhabi,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+38,CUST-0034,Daniel Nair,Abu Dhabi,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+39,CUST-0035,Aisha Khoury,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+40,CUST-0036,Mariam Al Muhairi,Dubai,55+,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+41,CUST-0037,Ahmad Haddad,Dubai,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+42,CUST-0038,Tariq Al Suwaidi,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+43,CUST-0039,Daniel Nair,Abu Dhabi,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+44,CUST-0040,Saeed Khoury,Al Ain,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+45,CUST-0041,Saeed Al Suwaidi,Dubai,55+,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+46,CUST-0042,Layla Al Falasi,Ras Al Khaimah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+47,CUST-0043,Salma Al Mazrouei,Abu Dhabi,25-34,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+48,CUST-0044,Elena Ferguson,Abu Dhabi,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+49,CUST-0045,Amna Ferguson,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+50,CUST-0046,Hassan Al Suwaidi,Dubai,25-34,Retail,Gold,2024-01-01,2025-07-27,FALSE
+51,CUST-0046,Hassan Al Suwaidi,Dubai,25-34,Retail,Platinum,2025-07-28,9999-12-31,TRUE
+52,CUST-0047,Priya Al Kaabi,Dubai,45-54,VIP Executive,Platinum,2024-01-01,9999-12-31,TRUE
+53,CUST-0048,Amna Al Suwaidi,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+54,CUST-0049,Noura Menon,Al Ain,55+,Retail,Silver,2024-01-01,2025-08-08,FALSE
+55,CUST-0049,Noura Menon,Dubai,55+,Retail,Gold,2025-08-09,9999-12-31,TRUE
+56,CUST-0050,Aisha Nair,Ras Al Khaimah,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+57,CUST-0051,Saeed Khoury,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+58,CUST-0052,Ahmad Al Suwaidi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+59,CUST-0053,Dana Al Ketbi,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+60,CUST-0054,Rashid Al Falasi,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+61,CUST-0055,Saeed Khoury,Ajman,25-34,Government,Gold,2024-01-01,9999-12-31,TRUE
+62,CUST-0056,Khalid Al Falasi,Abu Dhabi,18-24,Retail,Gold,2024-01-01,9999-12-31,TRUE
+63,CUST-0057,Mohammed Al Kaabi,Al Ain,25-34,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+64,CUST-0058,Daniel Al Falasi,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+65,CUST-0059,Hassan Al Ketbi,Abu Dhabi,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+66,CUST-0060,Salma Ferguson,Sharjah,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+67,CUST-0061,Khalid Al Zaabi,Abu Dhabi,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+68,CUST-0062,Hassan Al Mansoori,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+69,CUST-0063,Hassan Al Zaabi,Abu Dhabi,55+,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+70,CUST-0064,Daniel Haddad,Abu Dhabi,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+71,CUST-0065,Rashid Al Nuaimi,Dubai,35-44,VIP Executive,Platinum,2024-01-01,9999-12-31,TRUE
+72,CUST-0066,Amna Nair,Ajman,35-44,Retail,Bronze,2024-01-01,2025-05-11,FALSE
+73,CUST-0066,Amna Nair,Ajman,35-44,Retail,Silver,2025-05-12,9999-12-31,TRUE
+74,CUST-0067,Khalid Al Kaabi,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+75,CUST-0068,Fatima Al Kaabi,Dubai,55+,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+76,CUST-0069,Mohammed Al Ketbi,Ajman,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+77,CUST-0070,Rohan Nair,Abu Dhabi,35-44,Corporate Fleet,Silver,2024-01-01,2025-06-24,FALSE
+78,CUST-0070,Rohan Nair,Abu Dhabi,35-44,Corporate Fleet,Gold,2025-06-25,9999-12-31,TRUE
+79,CUST-0071,Fatima Menon,Dubai,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+80,CUST-0072,Salma Al Ketbi,Dubai,18-24,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+81,CUST-0073,Aisha Al Muhairi,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+82,CUST-0074,Saeed Ferguson,Abu Dhabi,45-54,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+83,CUST-0075,Salma Al Shamsi,Sharjah,35-44,Government,Silver,2024-01-01,9999-12-31,TRUE
+84,CUST-0076,Zayed Al Suwaidi,Dubai,25-34,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+85,CUST-0077,Khalid Al Nuaimi,Ras Al Khaimah,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+86,CUST-0078,Omar Haddad,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+87,CUST-0079,Rashid Al Falasi,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+88,CUST-0080,Noura Al Nuaimi,Abu Dhabi,25-34,VIP Executive,Bronze,2024-01-01,2026-01-21,FALSE
+89,CUST-0080,Noura Al Nuaimi,Sharjah,25-34,VIP Executive,Silver,2026-01-22,9999-12-31,TRUE
+90,CUST-0081,Khalid Khoury,Sharjah,45-54,Retail,Gold,2024-01-01,2025-06-30,FALSE
+91,CUST-0081,Khalid Khoury,Dubai,45-54,Retail,Gold,2025-07-01,9999-12-31,TRUE
+92,CUST-0082,Zayed Menon,Sharjah,25-34,Retail,Gold,2024-01-01,2025-07-04,FALSE
+93,CUST-0082,Zayed Menon,Abu Dhabi,25-34,Retail,Platinum,2025-07-05,9999-12-31,TRUE
+94,CUST-0083,Khalid Khoury,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+95,CUST-0084,Omar Al Suwaidi,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+96,CUST-0085,Aisha Al Mansoori,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+97,CUST-0086,Mariam Al Zaabi,Al Ain,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+98,CUST-0087,Salma Al Mansoori,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+99,CUST-0088,Zayed Nair,Ras Al Khaimah,55+,Retail,Gold,2024-01-01,9999-12-31,TRUE
+100,CUST-0089,Daniel Al Zaabi,Dubai,45-54,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+101,CUST-0090,Fatima Al Zaabi,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+102,CUST-0091,Hassan Al Shamsi,Sharjah,35-44,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+103,CUST-0092,Huda Menon,Abu Dhabi,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+104,CUST-0093,Yousef Khoury,Sharjah,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+105,CUST-0094,Tariq Menon,Dubai,55+,Government,Silver,2024-01-01,9999-12-31,TRUE
+106,CUST-0095,Elena Al Mazrouei,Abu Dhabi,25-34,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+107,CUST-0096,Rohan Menon,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+108,CUST-0097,Rohan Ferguson,Dubai,25-34,Government,Silver,2024-01-01,9999-12-31,TRUE
+109,CUST-0098,Priya Khan,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+110,CUST-0099,Mariam Khoury,Al Ain,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+111,CUST-0100,Elena Al Mazrouei,Dubai,35-44,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+112,CUST-0101,Saeed Khan,Dubai,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+113,CUST-0102,Mohammed Al Kaabi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+114,CUST-0103,Mariam Ferguson,Sharjah,18-24,Retail,Gold,2024-01-01,9999-12-31,TRUE
+115,CUST-0104,Hassan Al Suwaidi,Fujairah,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+116,CUST-0105,Huda Al Mazrouei,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+117,CUST-0106,Yousef Khan,Sharjah,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+118,CUST-0107,Huda Khoury,Abu Dhabi,25-34,Retail,Platinum,2024-01-01,2025-06-16,FALSE
+119,CUST-0107,Huda Khoury,Dubai,25-34,Retail,Platinum,2025-06-17,9999-12-31,TRUE
+120,CUST-0108,Noura Khoury,Dubai,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+121,CUST-0109,Mohammed Nair,Ras Al Khaimah,25-34,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+122,CUST-0110,Reem Al Suwaidi,Sharjah,25-34,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+123,CUST-0111,Aisha Menon,Dubai,45-54,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+124,CUST-0112,Dana Al Zaabi,Abu Dhabi,25-34,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+125,CUST-0113,Mariam Nair,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+126,CUST-0114,Aisha Khoury,Al Ain,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+127,CUST-0115,Priya Al Nuaimi,Dubai,35-44,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+128,CUST-0116,Omar Al Muhairi,Abu Dhabi,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+129,CUST-0117,Reem Ferguson,Dubai,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+130,CUST-0118,Daniel Al Falasi,Abu Dhabi,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+131,CUST-0119,Dana Haddad,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+132,CUST-0120,Fatima Al Muhairi,Fujairah,18-24,Retail,Silver,2024-01-01,9999-12-31,TRUE
+133,CUST-0121,Tariq Khan,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+134,CUST-0122,Tariq Al Muhairi,Dubai,35-44,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+135,CUST-0123,Dana Al Shamsi,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+136,CUST-0124,Noura Al Ketbi,Dubai,18-24,Retail,Platinum,2024-01-01,2025-12-24,FALSE
+137,CUST-0124,Noura Al Ketbi,Dubai,18-24,Retail,Gold,2025-12-25,9999-12-31,TRUE
+138,CUST-0125,Mohammed Khoury,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+139,CUST-0126,Noura Al Nuaimi,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+140,CUST-0127,Rashid Menon,Ras Al Khaimah,18-24,Retail,Silver,2024-01-01,9999-12-31,TRUE
+141,CUST-0128,Khalid Al Nuaimi,Al Ain,18-24,Retail,Silver,2024-01-01,9999-12-31,TRUE
+142,CUST-0129,Rashid Ferguson,Abu Dhabi,35-44,Corporate Fleet,Platinum,2024-01-01,2025-12-20,FALSE
+143,CUST-0129,Rashid Ferguson,Dubai,35-44,Corporate Fleet,Platinum,2025-12-21,9999-12-31,TRUE
+144,CUST-0130,Yousef Ferguson,Fujairah,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+145,CUST-0131,Daniel Nair,Ras Al Khaimah,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+146,CUST-0132,Amna Al Mansoori,Al Ain,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+147,CUST-0133,Priya Khoury,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+148,CUST-0134,Zayed Al Falasi,Dubai,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+149,CUST-0135,Noura Al Mazrouei,Abu Dhabi,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+150,CUST-0136,Rashid Haddad,Dubai,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+151,CUST-0137,Reem Ferguson,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+152,CUST-0138,Elena Khan,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+153,CUST-0139,Huda Al Mansoori,Dubai,25-34,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+154,CUST-0140,Reem Al Kaabi,Ras Al Khaimah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+155,CUST-0141,Aisha Ferguson,Dubai,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+156,CUST-0142,Salma Ferguson,Al Ain,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+157,CUST-0143,Layla Al Ketbi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,2026-01-19,FALSE
+158,CUST-0143,Layla Al Ketbi,Dubai,25-34,Retail,Silver,2026-01-20,9999-12-31,TRUE
+159,CUST-0144,Yousef Al Mansoori,Abu Dhabi,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+160,CUST-0145,Daniel Haddad,Sharjah,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+161,CUST-0146,Layla Khoury,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+162,CUST-0147,Salma Al Shamsi,Dubai,45-54,Government,Silver,2024-01-01,9999-12-31,TRUE
+163,CUST-0148,Reem Khan,Ras Al Khaimah,45-54,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+164,CUST-0149,Amna Al Mansoori,Abu Dhabi,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+165,CUST-0150,Omar Ferguson,Sharjah,35-44,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+166,CUST-0151,Tariq Al Mansoori,Dubai,18-24,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+167,CUST-0152,Elena Al Kaabi,Abu Dhabi,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+168,CUST-0153,Fatima Haddad,Sharjah,35-44,Government,Bronze,2024-01-01,9999-12-31,TRUE
+169,CUST-0154,Tariq Al Mansoori,Abu Dhabi,35-44,VIP Executive,Silver,2024-01-01,2025-06-07,FALSE
+170,CUST-0154,Tariq Al Mansoori,Dubai,35-44,VIP Executive,Gold,2025-06-08,9999-12-31,TRUE
+171,CUST-0155,Fatima Khoury,Sharjah,45-54,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+172,CUST-0156,Noura Al Mazrouei,Dubai,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+173,CUST-0157,Amna Al Mansoori,Dubai,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+174,CUST-0158,Yousef Al Nuaimi,Dubai,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+175,CUST-0159,Omar Ferguson,Dubai,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+176,CUST-0160,Mariam Khoury,Sharjah,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+177,CUST-0161,Fatima Al Kaabi,Abu Dhabi,45-54,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+178,CUST-0162,Huda Al Falasi,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+179,CUST-0163,Elena Al Kaabi,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+180,CUST-0164,Saeed Al Mansoori,Dubai,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+181,CUST-0165,Hassan Al Falasi,Ras Al Khaimah,45-54,Retail,Bronze,2024-01-01,2025-07-24,FALSE
+182,CUST-0165,Hassan Al Falasi,Dubai,45-54,Retail,Bronze,2025-07-25,9999-12-31,TRUE
+183,CUST-0166,Reem Al Muhairi,Dubai,25-34,Government,Silver,2024-01-01,9999-12-31,TRUE
+184,CUST-0167,Ahmad Khan,Dubai,35-44,Government,Bronze,2024-01-01,9999-12-31,TRUE
+185,CUST-0168,Yousef Haddad,Sharjah,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+186,CUST-0169,Rashid Al Zaabi,Abu Dhabi,25-34,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+187,CUST-0170,Reem Al Shamsi,Dubai,55+,Retail,Gold,2024-01-01,9999-12-31,TRUE
+188,CUST-0171,Priya Al Muhairi,Abu Dhabi,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+189,CUST-0172,Rohan Al Zaabi,Sharjah,35-44,Retail,Bronze,2024-01-01,2025-08-03,FALSE
+190,CUST-0172,Rohan Al Zaabi,Abu Dhabi,35-44,Retail,Silver,2025-08-04,9999-12-31,TRUE
+191,CUST-0173,Layla Al Suwaidi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,2025-09-23,FALSE
+192,CUST-0173,Layla Al Suwaidi,Sharjah,25-34,Retail,Silver,2025-09-24,9999-12-31,TRUE
+193,CUST-0174,Zayed Al Shamsi,Abu Dhabi,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+194,CUST-0175,Khalid Nair,Dubai,18-24,Retail,Gold,2024-01-01,9999-12-31,TRUE
+195,CUST-0176,Hassan Al Nuaimi,Abu Dhabi,45-54,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+196,CUST-0177,Daniel Al Mazrouei,Sharjah,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+197,CUST-0178,Zayed Al Ketbi,Abu Dhabi,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+198,CUST-0179,Zayed Haddad,Ajman,25-34,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+199,CUST-0180,Aisha Khan,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+200,CUST-0181,Priya Al Mansoori,Sharjah,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+201,CUST-0182,Salma Menon,Sharjah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+202,CUST-0183,Noura Al Shamsi,Dubai,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+203,CUST-0184,Hassan Ferguson,Dubai,25-34,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+204,CUST-0185,Khalid Menon,Dubai,35-44,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+205,CUST-0186,Saeed Menon,Abu Dhabi,45-54,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+206,CUST-0187,Ahmad Al Muhairi,Abu Dhabi,55+,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+207,CUST-0188,Hassan Ferguson,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+208,CUST-0189,Hassan Haddad,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+209,CUST-0190,Hassan Al Kaabi,Sharjah,25-34,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+210,CUST-0191,Rohan Al Ketbi,Dubai,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+211,CUST-0192,Mariam Al Kaabi,Dubai,35-44,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+212,CUST-0193,Amna Al Shamsi,Dubai,25-34,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+213,CUST-0194,Noura Al Suwaidi,Dubai,25-34,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+214,CUST-0195,Rashid Al Zaabi,Dubai,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+215,CUST-0196,Layla Al Falasi,Dubai,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+216,CUST-0197,Yousef Al Shamsi,Abu Dhabi,35-44,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+217,CUST-0198,Priya Khoury,Dubai,18-24,Retail,Gold,2024-01-01,9999-12-31,TRUE
+218,CUST-0199,Daniel Nair,Ras Al Khaimah,25-34,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+219,CUST-0200,Huda Al Muhairi,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+220,CUST-0201,Elena Haddad,Abu Dhabi,35-44,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+221,CUST-0202,Noura Nair,Sharjah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+222,CUST-0203,Elena Al Suwaidi,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+223,CUST-0204,Rashid Al Muhairi,Al Ain,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+224,CUST-0205,Reem Al Kaabi,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+225,CUST-0206,Layla Al Shamsi,Ras Al Khaimah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+226,CUST-0207,Noura Al Zaabi,Sharjah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+227,CUST-0208,Rashid Khoury,Sharjah,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+228,CUST-0209,Rashid Al Ketbi,Abu Dhabi,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+229,CUST-0210,Mohammed Al Zaabi,Abu Dhabi,45-54,Government,Platinum,2024-01-01,9999-12-31,TRUE
+230,CUST-0211,Yousef Ferguson,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+231,CUST-0212,Rashid Ferguson,Dubai,45-54,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+232,CUST-0213,Layla Nair,Abu Dhabi,35-44,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+233,CUST-0214,Layla Nair,Al Ain,45-54,Government,Bronze,2024-01-01,9999-12-31,TRUE
+234,CUST-0215,Rashid Ferguson,Abu Dhabi,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+235,CUST-0216,Dana Al Nuaimi,Al Ain,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+236,CUST-0217,Yousef Menon,Sharjah,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+237,CUST-0218,Fatima Al Muhairi,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+238,CUST-0219,Salma Menon,Ajman,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+239,CUST-0220,Amna Al Kaabi,Dubai,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+240,CUST-0221,Salma Al Mansoori,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+241,CUST-0222,Hassan Khan,Sharjah,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+242,CUST-0223,Dana Al Zaabi,Abu Dhabi,55+,Corporate Fleet,Platinum,2024-01-01,2026-01-24,FALSE
+243,CUST-0223,Dana Al Zaabi,Abu Dhabi,55+,Corporate Fleet,Gold,2026-01-25,9999-12-31,TRUE
+244,CUST-0224,Tariq Al Shamsi,Al Ain,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+245,CUST-0225,Noura Al Suwaidi,Ras Al Khaimah,18-24,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+246,CUST-0226,Hassan Ferguson,Sharjah,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+247,CUST-0227,Ahmad Al Muhairi,Dubai,55+,Retail,Gold,2024-01-01,9999-12-31,TRUE
+248,CUST-0228,Fatima Ferguson,Abu Dhabi,25-34,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+249,CUST-0229,Noura Khan,Abu Dhabi,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+250,CUST-0230,Rohan Al Ketbi,Abu Dhabi,25-34,Government,Silver,2024-01-01,9999-12-31,TRUE
+251,CUST-0231,Dana Al Muhairi,Ras Al Khaimah,18-24,Retail,Silver,2024-01-01,9999-12-31,TRUE
+252,CUST-0232,Hassan Khan,Abu Dhabi,55+,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+253,CUST-0233,Hassan Al Kaabi,Dubai,35-44,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+254,CUST-0234,Hassan Khoury,Dubai,25-34,Government,Gold,2024-01-01,9999-12-31,TRUE
+255,CUST-0235,Amna Khoury,Ras Al Khaimah,25-34,VIP Executive,Platinum,2024-01-01,9999-12-31,TRUE
+256,CUST-0236,Aisha Khoury,Sharjah,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+257,CUST-0237,Tariq Al Kaabi,Dubai,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+258,CUST-0238,Saeed Al Muhairi,Al Ain,35-44,Corporate Fleet,Silver,2024-01-01,2025-11-05,FALSE
+259,CUST-0238,Saeed Al Muhairi,Dubai,35-44,Corporate Fleet,Silver,2025-11-06,9999-12-31,TRUE
+260,CUST-0239,Noura Nair,Ras Al Khaimah,25-34,Retail,Gold,2024-01-01,2025-09-10,FALSE
+261,CUST-0239,Noura Nair,Abu Dhabi,25-34,Retail,Platinum,2025-09-11,9999-12-31,TRUE
+262,CUST-0240,Amna Haddad,Dubai,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+263,CUST-0241,Khalid Al Suwaidi,Abu Dhabi,25-34,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+264,CUST-0242,Daniel Al Falasi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+265,CUST-0243,Daniel Al Ketbi,Dubai,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+266,CUST-0244,Omar Khan,Dubai,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+267,CUST-0245,Reem Al Nuaimi,Al Ain,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+268,CUST-0246,Hassan Al Kaabi,Dubai,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+269,CUST-0247,Rohan Al Falasi,Ajman,25-34,Government,Bronze,2024-01-01,9999-12-31,TRUE
+270,CUST-0248,Noura Al Shamsi,Abu Dhabi,55+,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+271,CUST-0249,Mohammed Haddad,Dubai,18-24,Government,Bronze,2024-01-01,9999-12-31,TRUE
+272,CUST-0250,Rohan Haddad,Dubai,25-34,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+273,CUST-0251,Mohammed Al Shamsi,Fujairah,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+274,CUST-0252,Daniel Al Falasi,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+275,CUST-0253,Tariq Al Mansoori,Dubai,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+276,CUST-0254,Layla Ferguson,Ras Al Khaimah,18-24,Retail,Silver,2024-01-01,9999-12-31,TRUE
+277,CUST-0255,Hassan Al Shamsi,Al Ain,35-44,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+278,CUST-0256,Zayed Al Muhairi,Dubai,45-54,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+279,CUST-0257,Layla Menon,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+280,CUST-0258,Noura Menon,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+281,CUST-0259,Fatima Al Mazrouei,Al Ain,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+282,CUST-0260,Dana Khan,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+283,CUST-0261,Rohan Al Nuaimi,Fujairah,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+284,CUST-0262,Noura Al Mansoori,Abu Dhabi,18-24,Retail,Silver,2024-01-01,9999-12-31,TRUE
+285,CUST-0263,Hassan Al Mansoori,Fujairah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+286,CUST-0264,Hassan Al Nuaimi,Al Ain,35-44,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+287,CUST-0265,Reem Nair,Fujairah,35-44,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+288,CUST-0266,Aisha Khan,Abu Dhabi,55+,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+289,CUST-0267,Tariq Al Ketbi,Dubai,35-44,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+290,CUST-0268,Noura Menon,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+291,CUST-0269,Noura Al Mansoori,Ajman,55+,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+292,CUST-0270,Priya Al Shamsi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+293,CUST-0271,Omar Haddad,Dubai,55+,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+294,CUST-0272,Rashid Al Mansoori,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+295,CUST-0273,Fatima Al Falasi,Sharjah,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+296,CUST-0274,Huda Al Zaabi,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+297,CUST-0275,Amna Al Mazrouei,Ras Al Khaimah,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+298,CUST-0276,Zayed Haddad,Fujairah,35-44,Retail,Platinum,2024-01-01,2025-06-05,FALSE
+299,CUST-0276,Zayed Haddad,Al Ain,35-44,Retail,Platinum,2025-06-06,9999-12-31,TRUE
+300,CUST-0277,Mohammed Al Nuaimi,Al Ain,45-54,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+301,CUST-0278,Aisha Nair,Sharjah,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+302,CUST-0279,Aisha Al Ketbi,Sharjah,35-44,Retail,Bronze,2024-01-01,2025-08-23,FALSE
+303,CUST-0279,Aisha Al Ketbi,Dubai,35-44,Retail,Bronze,2025-08-24,9999-12-31,TRUE
+304,CUST-0280,Yousef Al Muhairi,Ajman,25-34,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+305,CUST-0281,Salma Haddad,Abu Dhabi,18-24,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+306,CUST-0282,Reem Al Shamsi,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+307,CUST-0283,Huda Khoury,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+308,CUST-0284,Rohan Al Ketbi,Abu Dhabi,25-34,Corporate Fleet,Bronze,2024-01-01,2025-11-26,FALSE
+309,CUST-0284,Rohan Al Ketbi,Dubai,25-34,Corporate Fleet,Silver,2025-11-27,9999-12-31,TRUE
+310,CUST-0285,Omar Al Mansoori,Dubai,55+,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+311,CUST-0286,Salma Khoury,Ajman,55+,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+312,CUST-0287,Elena Al Kaabi,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+313,CUST-0288,Mohammed Al Kaabi,Abu Dhabi,18-24,Retail,Gold,2024-01-01,9999-12-31,TRUE
+314,CUST-0289,Reem Al Falasi,Sharjah,45-54,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+315,CUST-0290,Tariq Haddad,Sharjah,45-54,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+316,CUST-0291,Daniel Al Shamsi,Sharjah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+317,CUST-0292,Yousef Al Falasi,Abu Dhabi,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+318,CUST-0293,Dana Al Muhairi,Al Ain,18-24,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+319,CUST-0294,Dana Al Mansoori,Al Ain,45-54,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+320,CUST-0295,Ahmad Al Zaabi,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+321,CUST-0296,Huda Al Falasi,Dubai,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+322,CUST-0297,Salma Al Suwaidi,Dubai,35-44,Corporate Fleet,Bronze,2024-01-01,2025-06-15,FALSE
+323,CUST-0297,Salma Al Suwaidi,Sharjah,35-44,Corporate Fleet,Silver,2025-06-16,9999-12-31,TRUE
+324,CUST-0298,Fatima Al Zaabi,Sharjah,35-44,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+325,CUST-0299,Priya Al Mazrouei,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+326,CUST-0300,Huda Menon,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+327,CUST-0301,Dana Al Falasi,Abu Dhabi,25-34,Government,Silver,2024-01-01,9999-12-31,TRUE
+328,CUST-0302,Noura Khan,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+329,CUST-0303,Reem Menon,Dubai,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+330,CUST-0304,Daniel Ferguson,Ajman,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+331,CUST-0305,Elena Al Kaabi,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+332,CUST-0306,Noura Al Mansoori,Dubai,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+333,CUST-0307,Ahmad Al Falasi,Dubai,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+334,CUST-0308,Elena Menon,Abu Dhabi,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+335,CUST-0309,Ahmad Al Shamsi,Ajman,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+336,CUST-0310,Omar Al Falasi,Fujairah,25-34,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+337,CUST-0311,Dana Khan,Dubai,35-44,VIP Executive,Platinum,2024-01-01,9999-12-31,TRUE
+338,CUST-0312,Fatima Khoury,Abu Dhabi,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+339,CUST-0313,Rohan Nair,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+340,CUST-0314,Daniel Al Mazrouei,Ras Al Khaimah,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+341,CUST-0315,Salma Haddad,Ras Al Khaimah,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+342,CUST-0316,Huda Khoury,Dubai,25-34,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+343,CUST-0317,Amna Al Shamsi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+344,CUST-0318,Saeed Al Ketbi,Dubai,35-44,Corporate Fleet,Gold,2024-01-01,2026-01-01,FALSE
+345,CUST-0318,Saeed Al Ketbi,Dubai,35-44,Corporate Fleet,Platinum,2026-01-02,9999-12-31,TRUE
+346,CUST-0319,Elena Al Mazrouei,Sharjah,55+,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+347,CUST-0320,Reem Al Muhairi,Al Ain,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+348,CUST-0321,Dana Al Muhairi,Abu Dhabi,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+349,CUST-0322,Tariq Al Kaabi,Sharjah,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+350,CUST-0323,Reem Al Ketbi,Al Ain,45-54,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+351,CUST-0324,Reem Al Zaabi,Al Ain,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+352,CUST-0325,Daniel Al Falasi,Al Ain,35-44,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+353,CUST-0326,Amna Al Ketbi,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+354,CUST-0327,Zayed Khan,Abu Dhabi,18-24,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+355,CUST-0328,Aisha Menon,Dubai,25-34,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+356,CUST-0329,Omar Khan,Abu Dhabi,25-34,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+357,CUST-0330,Daniel Menon,Sharjah,35-44,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+358,CUST-0331,Omar Al Muhairi,Dubai,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+359,CUST-0332,Elena Al Mazrouei,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+360,CUST-0333,Aisha Haddad,Al Ain,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+361,CUST-0334,Priya Nair,Abu Dhabi,45-54,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+362,CUST-0335,Rohan Al Nuaimi,Abu Dhabi,35-44,Government,Silver,2024-01-01,9999-12-31,TRUE
+363,CUST-0336,Yousef Al Falasi,Dubai,35-44,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+364,CUST-0337,Omar Khoury,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+365,CUST-0338,Priya Al Kaabi,Abu Dhabi,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+366,CUST-0339,Mariam Khoury,Ras Al Khaimah,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+367,CUST-0340,Rohan Haddad,Sharjah,18-24,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+368,CUST-0341,Saeed Al Nuaimi,Al Ain,25-34,VIP Executive,Platinum,2024-01-01,9999-12-31,TRUE
+369,CUST-0342,Layla Al Mazrouei,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+370,CUST-0343,Ahmad Al Kaabi,Dubai,55+,Corporate Fleet,Gold,2024-01-01,2025-12-30,FALSE
+371,CUST-0343,Ahmad Al Kaabi,Dubai,55+,Corporate Fleet,Platinum,2025-12-31,9999-12-31,TRUE
+372,CUST-0344,Aisha Al Ketbi,Dubai,55+,Retail,Silver,2024-01-01,2025-08-26,FALSE
+373,CUST-0344,Aisha Al Ketbi,Abu Dhabi,55+,Retail,Silver,2025-08-27,9999-12-31,TRUE
+374,CUST-0345,Tariq Al Muhairi,Sharjah,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+375,CUST-0346,Layla Al Muhairi,Dubai,35-44,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+376,CUST-0347,Priya Khan,Sharjah,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+377,CUST-0348,Huda Haddad,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+378,CUST-0349,Daniel Al Mansoori,Abu Dhabi,55+,Retail,Silver,2024-01-01,2025-10-11,FALSE
+379,CUST-0349,Daniel Al Mansoori,Abu Dhabi,55+,Retail,Gold,2025-10-12,9999-12-31,TRUE
+380,CUST-0350,Yousef Khan,Sharjah,25-34,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+381,CUST-0351,Aisha Al Mazrouei,Sharjah,55+,Retail,Gold,2024-01-01,9999-12-31,TRUE
+382,CUST-0352,Saeed Al Zaabi,Abu Dhabi,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+383,CUST-0353,Huda Menon,Abu Dhabi,25-34,Retail,Gold,2024-01-01,2025-10-26,FALSE
+384,CUST-0353,Huda Menon,Abu Dhabi,25-34,Retail,Platinum,2025-10-27,9999-12-31,TRUE
+385,CUST-0354,Noura Al Shamsi,Sharjah,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+386,CUST-0355,Reem Al Kaabi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+387,CUST-0356,Zayed Al Mansoori,Fujairah,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+388,CUST-0357,Huda Khoury,Al Ain,55+,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+389,CUST-0358,Tariq Khan,Dubai,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+390,CUST-0359,Omar Al Shamsi,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+391,CUST-0360,Rashid Haddad,Sharjah,35-44,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+392,CUST-0361,Fatima Al Mazrouei,Dubai,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+393,CUST-0362,Noura Al Kaabi,Abu Dhabi,45-54,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+394,CUST-0363,Daniel Al Muhairi,Dubai,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+395,CUST-0364,Reem Al Mazrouei,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+396,CUST-0365,Saeed Khan,Sharjah,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+397,CUST-0366,Rohan Al Nuaimi,Abu Dhabi,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+398,CUST-0367,Omar Ferguson,Abu Dhabi,25-34,Retail,Gold,2024-01-01,2025-06-25,FALSE
+399,CUST-0367,Omar Ferguson,Sharjah,25-34,Retail,Gold,2025-06-26,9999-12-31,TRUE
+400,CUST-0368,Daniel Al Mazrouei,Ras Al Khaimah,55+,Retail,Platinum,2024-01-01,2026-01-23,FALSE
+401,CUST-0368,Daniel Al Mazrouei,Ras Al Khaimah,55+,Retail,Gold,2026-01-24,9999-12-31,TRUE
+402,CUST-0369,Yousef Al Mazrouei,Al Ain,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+403,CUST-0370,Zayed Khan,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+404,CUST-0371,Daniel Al Kaabi,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+405,CUST-0372,Fatima Al Shamsi,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+406,CUST-0373,Salma Al Nuaimi,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+407,CUST-0374,Ahmad Nair,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+408,CUST-0375,Salma Al Ketbi,Dubai,35-44,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+409,CUST-0376,Saeed Al Shamsi,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+410,CUST-0377,Hassan Khan,Abu Dhabi,45-54,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+411,CUST-0378,Omar Al Shamsi,Abu Dhabi,35-44,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+412,CUST-0379,Daniel Nair,Abu Dhabi,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+413,CUST-0380,Zayed Al Mazrouei,Abu Dhabi,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+414,CUST-0381,Salma Al Kaabi,Sharjah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+415,CUST-0382,Hassan Menon,Ajman,25-34,Retail,Silver,2024-01-01,2025-10-04,FALSE
+416,CUST-0382,Hassan Menon,Ajman,25-34,Retail,Gold,2025-10-05,9999-12-31,TRUE
+417,CUST-0383,Elena Al Ketbi,Dubai,35-44,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+418,CUST-0384,Aisha Khoury,Sharjah,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+419,CUST-0385,Khalid Nair,Al Ain,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+420,CUST-0386,Zayed Al Ketbi,Ajman,55+,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+421,CUST-0387,Ahmad Menon,Dubai,35-44,Corporate Fleet,Platinum,2024-01-01,9999-12-31,TRUE
+422,CUST-0388,Amna Al Suwaidi,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+423,CUST-0389,Priya Ferguson,Dubai,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+424,CUST-0390,Priya Khoury,Dubai,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+425,CUST-0391,Reem Al Kaabi,Ras Al Khaimah,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+426,CUST-0392,Yousef Al Shamsi,Sharjah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+427,CUST-0393,Noura Al Kaabi,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+428,CUST-0394,Huda Al Ketbi,Abu Dhabi,55+,Retail,Silver,2024-01-01,2025-06-06,FALSE
+429,CUST-0394,Huda Al Ketbi,Sharjah,55+,Retail,Gold,2025-06-07,9999-12-31,TRUE
+430,CUST-0395,Salma Al Mansoori,Abu Dhabi,55+,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+431,CUST-0396,Aisha Nair,Sharjah,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+432,CUST-0397,Zayed Al Kaabi,Dubai,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+433,CUST-0398,Rashid Al Falasi,Sharjah,35-44,Government,Gold,2024-01-01,9999-12-31,TRUE
+434,CUST-0399,Layla Al Mansoori,Dubai,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+435,CUST-0400,Saeed Menon,Dubai,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+436,CUST-0401,Ahmad Al Mansoori,Ras Al Khaimah,45-54,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+437,CUST-0402,Omar Al Suwaidi,Abu Dhabi,35-44,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+438,CUST-0403,Daniel Menon,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+439,CUST-0404,Rashid Haddad,Abu Dhabi,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+440,CUST-0405,Omar Al Mazrouei,Abu Dhabi,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+441,CUST-0406,Priya Ferguson,Dubai,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+442,CUST-0407,Aisha Nair,Al Ain,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+443,CUST-0408,Mohammed Al Kaabi,Dubai,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+444,CUST-0409,Fatima Al Ketbi,Fujairah,25-34,Corporate Fleet,Platinum,2024-01-01,2025-10-03,FALSE
+445,CUST-0409,Fatima Al Ketbi,Fujairah,25-34,Corporate Fleet,Gold,2025-10-04,9999-12-31,TRUE
+446,CUST-0410,Saeed Al Nuaimi,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+447,CUST-0411,Saeed Al Nuaimi,Sharjah,45-54,Government,Bronze,2024-01-01,9999-12-31,TRUE
+448,CUST-0412,Noura Al Zaabi,Ajman,25-34,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+449,CUST-0413,Salma Al Muhairi,Abu Dhabi,45-54,Government,Silver,2024-01-01,9999-12-31,TRUE
+450,CUST-0414,Layla Al Muhairi,Sharjah,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+451,CUST-0415,Tariq Al Suwaidi,Ajman,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+452,CUST-0416,Rashid Al Falasi,Ras Al Khaimah,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+453,CUST-0417,Khalid Menon,Dubai,45-54,Government,Platinum,2024-01-01,9999-12-31,TRUE
+454,CUST-0418,Rohan Al Kaabi,Abu Dhabi,35-44,VIP Executive,Platinum,2024-01-01,9999-12-31,TRUE
+455,CUST-0419,Daniel Al Kaabi,Dubai,35-44,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+456,CUST-0420,Elena Khan,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+457,CUST-0421,Rohan Al Ketbi,Abu Dhabi,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+458,CUST-0422,Saeed Al Zaabi,Dubai,55+,Retail,Gold,2024-01-01,9999-12-31,TRUE
+459,CUST-0423,Saeed Menon,Al Ain,25-34,Corporate Fleet,Silver,2024-01-01,2025-07-11,FALSE
+460,CUST-0423,Saeed Menon,Sharjah,25-34,Corporate Fleet,Gold,2025-07-12,9999-12-31,TRUE
+461,CUST-0424,Dana Al Shamsi,Dubai,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+462,CUST-0425,Khalid Nair,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+463,CUST-0426,Daniel Ferguson,Dubai,45-54,Retail,Silver,2024-01-01,2025-07-08,FALSE
+464,CUST-0426,Daniel Ferguson,Dubai,45-54,Retail,Gold,2025-07-09,9999-12-31,TRUE
+465,CUST-0427,Fatima Khoury,Abu Dhabi,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+466,CUST-0428,Elena Al Zaabi,Dubai,25-34,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+467,CUST-0429,Huda Al Shamsi,Abu Dhabi,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+468,CUST-0430,Dana Khoury,Ras Al Khaimah,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+469,CUST-0431,Dana Al Mansoori,Abu Dhabi,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+470,CUST-0432,Amna Al Suwaidi,Sharjah,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+471,CUST-0433,Ahmad Al Shamsi,Abu Dhabi,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+472,CUST-0434,Layla Khan,Sharjah,35-44,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+473,CUST-0435,Mariam Al Suwaidi,Sharjah,25-34,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+474,CUST-0436,Rashid Al Shamsi,Sharjah,55+,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+475,CUST-0437,Rashid Khan,Abu Dhabi,25-34,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+476,CUST-0438,Tariq Nair,Sharjah,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+477,CUST-0439,Huda Al Suwaidi,Sharjah,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+478,CUST-0440,Yousef Al Ketbi,Abu Dhabi,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+479,CUST-0441,Amna Khoury,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+480,CUST-0442,Priya Al Mansoori,Abu Dhabi,35-44,Retail,Platinum,2024-01-01,2025-08-31,FALSE
+481,CUST-0442,Priya Al Mansoori,Dubai,35-44,Retail,Platinum,2025-09-01,9999-12-31,TRUE
+482,CUST-0443,Hassan Al Mansoori,Dubai,25-34,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+483,CUST-0444,Fatima Menon,Sharjah,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+484,CUST-0445,Priya Ferguson,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+485,CUST-0446,Khalid Khoury,Sharjah,35-44,Government,Platinum,2024-01-01,9999-12-31,TRUE
+486,CUST-0447,Mariam Al Muhairi,Dubai,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+487,CUST-0448,Aisha Al Ketbi,Abu Dhabi,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+488,CUST-0449,Omar Al Mansoori,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+489,CUST-0450,Amna Menon,Al Ain,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+490,CUST-0451,Reem Haddad,Abu Dhabi,25-34,Corporate Fleet,Silver,2024-01-01,2025-11-02,FALSE
+491,CUST-0451,Reem Haddad,Sharjah,25-34,Corporate Fleet,Silver,2025-11-03,9999-12-31,TRUE
+492,CUST-0452,Reem Khoury,Sharjah,35-44,Government,Bronze,2024-01-01,9999-12-31,TRUE
+493,CUST-0453,Fatima Al Nuaimi,Al Ain,55+,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+494,CUST-0454,Rohan Al Falasi,Ras Al Khaimah,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+495,CUST-0455,Omar Al Mazrouei,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+496,CUST-0456,Tariq Khan,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+497,CUST-0457,Tariq Haddad,Ajman,35-44,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+498,CUST-0458,Tariq Haddad,Dubai,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+499,CUST-0459,Ahmad Nair,Abu Dhabi,35-44,Government,Gold,2024-01-01,9999-12-31,TRUE
+500,CUST-0460,Layla Al Mazrouei,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+501,CUST-0461,Ahmad Al Shamsi,Ajman,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+502,CUST-0462,Khalid Al Nuaimi,Ras Al Khaimah,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+503,CUST-0463,Dana Nair,Abu Dhabi,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+504,CUST-0464,Layla Al Nuaimi,Dubai,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+505,CUST-0465,Priya Al Mazrouei,Dubai,18-24,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+506,CUST-0466,Mariam Al Ketbi,Abu Dhabi,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+507,CUST-0467,Saeed Haddad,Sharjah,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+508,CUST-0468,Dana Al Muhairi,Abu Dhabi,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+509,CUST-0469,Hassan Al Falasi,Dubai,35-44,VIP Executive,Bronze,2024-01-01,2025-10-22,FALSE
+510,CUST-0469,Hassan Al Falasi,Al Ain,35-44,VIP Executive,Bronze,2025-10-23,9999-12-31,TRUE
+511,CUST-0470,Aisha Menon,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+512,CUST-0471,Salma Al Mansoori,Sharjah,45-54,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+513,CUST-0472,Ahmad Al Mazrouei,Dubai,18-24,VIP Executive,Gold,2024-01-01,9999-12-31,TRUE
+514,CUST-0473,Tariq Khoury,Al Ain,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+515,CUST-0474,Dana Menon,Abu Dhabi,35-44,Government,Bronze,2024-01-01,9999-12-31,TRUE
+516,CUST-0475,Tariq Nair,Abu Dhabi,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+517,CUST-0476,Noura Nair,Ras Al Khaimah,45-54,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+518,CUST-0477,Zayed Al Ketbi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+519,CUST-0478,Reem Khoury,Abu Dhabi,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+520,CUST-0479,Hassan Al Mazrouei,Ras Al Khaimah,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+521,CUST-0480,Saeed Al Kaabi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+522,CUST-0481,Amna Al Shamsi,Abu Dhabi,35-44,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+523,CUST-0482,Mohammed Al Ketbi,Dubai,25-34,Government,Silver,2024-01-01,9999-12-31,TRUE
+524,CUST-0483,Ahmad Al Falasi,Abu Dhabi,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+525,CUST-0484,Noura Al Shamsi,Dubai,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+526,CUST-0485,Dana Ferguson,Abu Dhabi,18-24,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+527,CUST-0486,Hassan Nair,Sharjah,45-54,Retail,Gold,2024-01-01,2025-08-24,FALSE
+528,CUST-0486,Hassan Nair,Sharjah,45-54,Retail,Platinum,2025-08-25,9999-12-31,TRUE
+529,CUST-0487,Saeed Haddad,Abu Dhabi,35-44,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+530,CUST-0488,Fatima Al Falasi,Fujairah,35-44,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+531,CUST-0489,Mohammed Al Zaabi,Fujairah,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+532,CUST-0490,Amna Al Ketbi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+533,CUST-0491,Aisha Nair,Al Ain,35-44,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+534,CUST-0492,Tariq Al Nuaimi,Al Ain,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+535,CUST-0493,Fatima Khoury,Dubai,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+536,CUST-0494,Aisha Haddad,Dubai,45-54,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+537,CUST-0495,Tariq Menon,Sharjah,55+,Retail,Gold,2024-01-01,9999-12-31,TRUE
+538,CUST-0496,Tariq Al Suwaidi,Sharjah,25-34,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+539,CUST-0497,Daniel Al Ketbi,Dubai,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+540,CUST-0498,Aisha Al Kaabi,Al Ain,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
+541,CUST-0499,Fatima Al Mansoori,Ras Al Khaimah,35-44,VIP Executive,Silver,2024-01-01,9999-12-31,TRUE
+542,CUST-0500,Rohan Al Falasi,Abu Dhabi,55+,Retail,Silver,2024-01-01,9999-12-31,TRUE
+543,CUST-0501,Aisha Al Kaabi,Al Ain,18-24,Retail,Gold,2024-01-01,9999-12-31,TRUE
+544,CUST-0502,Huda Al Shamsi,Dubai,55+,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+545,CUST-0503,Mohammed Al Kaabi,Ras Al Khaimah,45-54,Retail,Gold,2024-01-01,9999-12-31,TRUE
+546,CUST-0504,Hassan Khoury,Sharjah,25-34,Government,Bronze,2024-01-01,9999-12-31,TRUE
+547,CUST-0505,Saeed Al Ketbi,Sharjah,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+548,CUST-0506,Saeed Al Ketbi,Dubai,25-34,VIP Executive,Bronze,2024-01-01,9999-12-31,TRUE
+549,CUST-0507,Huda Khan,Abu Dhabi,45-54,Retail,Silver,2024-01-01,9999-12-31,TRUE
+550,CUST-0508,Hassan Al Shamsi,Abu Dhabi,18-24,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+551,CUST-0509,Fatima Haddad,Al Ain,45-54,Corporate Fleet,Gold,2024-01-01,9999-12-31,TRUE
+552,CUST-0510,Elena Al Falasi,Dubai,55+,Retail,Platinum,2024-01-01,9999-12-31,TRUE
+553,CUST-0511,Yousef Al Muhairi,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+554,CUST-0512,Tariq Khan,Al Ain,18-24,Corporate Fleet,Silver,2024-01-01,9999-12-31,TRUE
+555,CUST-0513,Khalid Menon,Dubai,25-34,Retail,Gold,2024-01-01,9999-12-31,TRUE
+556,CUST-0514,Rohan Al Falasi,Abu Dhabi,25-34,Retail,Silver,2024-01-01,9999-12-31,TRUE
+557,CUST-0515,Priya Al Shamsi,Dubai,45-54,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+558,CUST-0516,Mariam Al Nuaimi,Ras Al Khaimah,45-54,Corporate Fleet,Bronze,2024-01-01,9999-12-31,TRUE
+559,CUST-0517,Layla Al Ketbi,Al Ain,25-34,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+560,CUST-0518,Huda Al Mazrouei,Dubai,35-44,Retail,Bronze,2024-01-01,9999-12-31,TRUE
+561,CUST-0519,Daniel Khan,Dubai,35-44,Retail,Gold,2024-01-01,9999-12-31,TRUE
+562,CUST-0520,Zayed Al Nuaimi,Sharjah,35-44,Retail,Silver,2024-01-01,9999-12-31,TRUE
