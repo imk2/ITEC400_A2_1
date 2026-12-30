@@ -1,0 +1,12 @@
+rule_rank,lhs,rhs,support,confidence,lift,count,coverage
+1,"{credit_upload,models/suv}",{booking_abandoned},0.1,0.9348,1.8271,43,0.107
+2,"{models/suv,otp_verify}",{booking_abandoned},0.1,0.9348,1.8271,43,0.107
+3,{credit_upload},{booking_abandoned},0.1767,0.9157,1.7897,76,0.193
+4,{otp_verify},{booking_abandoned},0.1767,0.9157,1.7897,76,0.193
+5,"{finance_calc,models/sedan}",{booking_abandoned},0.0767,0.8919,1.7432,33,0.086
+6,{finance_calc},{booking_abandoned},0.3419,0.8547,1.6705,147,0.4
+7,"{models/ev_hybrid,trade_in_form}",{booking_abandoned},0.0581,0.8333,1.6288,25,0.0698
+8,"{home,trade_in_form}",{booking_abandoned},0.1651,0.7978,1.5592,71,0.207
+9,{trade_in_form},{booking_abandoned},0.2628,0.7958,1.5554,113,0.3302
+10,"{configurator_3d,insurance_quote}",{booking_abandoned},0.0977,0.7925,1.5489,42,0.1233
+11,{insurance_quote},{booking_abandoned},0.1628,0.7865,1.5373000000000001,70,0.207

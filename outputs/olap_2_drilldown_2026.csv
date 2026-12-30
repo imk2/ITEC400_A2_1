@@ -1,0 +1,8 @@
+sale_year,region,city,branch_name,units_sold,net_revenue_aed,discount_aed,gross_profit_aed,margin_pct
+2026,Dubai,Dubai,Sheikh Zayed Road Flagship,182,38983449.96,1250250.02,7274322.27,18.66
+2026,Abu Dhabi,Abu Dhabi,Abu Dhabi Corniche Hub,139,28644199.96,818900.03,5449774.47,19.03
+2026,Dubai,Dubai,Deira City Showroom,112,23194449.97,744850.02,4305471.38,18.56
+2026,Abu Dhabi,Al Ain,Al Ain Oasis Motors,67,13753850.04,380049.99,2588132.39,18.82
+2026,Northern Emirates,Sharjah,Sharjah Industrial Auto Center,67,13521200.02,409699.99,2516488.83,18.61
+2026,Northern Emirates,Ras Al Khaimah,Ras Al Khaimah Coastal Motors,44,8466200.03,257800,1534572.72,18.13
+2026,Unknown,Unknown,Unknown Branch,1,211450,6550,40153.65,18.99
