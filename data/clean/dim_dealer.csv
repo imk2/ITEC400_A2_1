@@ -1,0 +1,8 @@
+dealer_sk,dealer_bk,branch_name,city,region,country
+-1,UNKNOWN,Unknown Branch,Unknown,Unknown,Unknown
+1,EDM-AUH-01,Abu Dhabi Corniche Hub,Abu Dhabi,Abu Dhabi,UAE
+2,EDM-AUH-02,Al Ain Oasis Motors,Al Ain,Abu Dhabi,UAE
+3,EDM-DXB-01,Sheikh Zayed Road Flagship,Dubai,Dubai,UAE
+4,EDM-DXB-02,Deira City Showroom,Dubai,Dubai,UAE
+5,EDM-NTH-01,Sharjah Industrial Auto Center,Sharjah,Northern Emirates,UAE
+6,EDM-NTH-02,Ras Al Khaimah Coastal Motors,Ras Al Khaimah,Northern Emirates,UAE

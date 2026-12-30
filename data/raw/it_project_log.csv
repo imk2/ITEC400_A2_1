@@ -1,0 +1,521 @@
+project_id,project_name,category,methodology,dealer_code,start_date,planned_end_date,actual_end_date,budget_aed,actual_cost_aed,team_size,change_requests,defects_count,status
+PRJ-0447,WarrantyHub Connector #447,DMS API Gateway,Hybrid,EDM-NTH-01,2024-01-19,2024-05-17,2024-06-08,517500,589184.3,10,11,19,Completed
+PRJ-0488,SmartDealer Analytics #488,BI & Analytics,Agile Scrum,EDM-DXB-01,2024-12-13,2025-01-28,2025-01-29,198700,209422.04,5,1,6,Completed
+PRJ-0514,Telematics Modernization #514,Warehouse Automation,Waterfall,EDM-NTH-02,2026-09-03,2027-05-18,,1153700,856757.24,17,24,46,In Progress
+PRJ-0495,ServiceBay Upgrade #495,Warehouse Automation,Agile Scrum,DXB-01,2026-09-17,2027-05-04,,1615800,1207788.03,17,26,55,In Progress
+PRJ-0162,Customer360 Phase II #162,Cloud Security,Kanban,EDM-AUH-01,2025-08-30,2025-11-21,2025-11-24,98300,101521.44,5,1,3,Completed
+PRJ-0288,SmartDealer Rollout #288,Warehouse Automation,Waterfall,EDM-NTH-01,2024-01-23,2024-08-31,2024-11-08,1109900,1669640.86,19,27,48,Completed
+PRJ-0280,EDW Integration #280,Enterprise Data Platform,Hybrid,SHJ-01,2025-12-20,2026-09-14,2026-11-18,1020300,1569778.53,20,23,44,Completed - Escalated
+PRJ-0185,WarrantyHub Rollout #185,DMS API Gateway,Hybrid,EDM-DXB-01,2024-12-15,2025-06-10,2025-07-07,640100,766807.94,13,10,11,Completed
+PRJ-0052,PartsSupply Sync #052,Enterprise Data Platform,Agile Scrum,EDM-DXB-01,2024-05-17,2025-03-10,2025-05-30,998300,1504223.42,20,24,51,Completed
+PRJ-0056,SmartDealer Upgrade #056,Showroom Kiosk,Agile Scrum,AUH-01,2024-07-23,2024-10-28,2024-10-31,104200,112409.05,6,2,3,Completed
+PRJ-0313,Telematics Gateway #313,Connected Car IoT,Hybrid,EDM-NTH-02,2025-10-12,2026-02-12,2026-03-10,534600,652250.12,13,16,18,Completed
+PRJ-0370,EDW Phase II #370,CRM Integration,Agile Scrum,EDM-NTH-02,2025-01-14,2025-07-18,2025-08-18,705100,808568.29,14,11,17,Completed
+PRJ-0369,EVCharging Automation #369,Portal Enhancement,Agile Scrum,DXB-01,2024-10-10,2025-04-01,2025-04-29,737900,853253.91,14,12,18,Completed
+PRJ-0314,Customer360 Upgrade #314,Enterprise Data Platform,Waterfall,EDM-AUH-01,2025-11-22,2026-09-13,2026-11-24,1112600,1546276.61,24,24,37,Completed
+PRJ-0344,FinanceAPI Automation #344,Mobile App Feature,Hybrid,EDM-DXB-01,2025-06-25,2025-09-02,2025-08-31,292400,294269.26,8,2,3,Completed
+PRJ-0297,EDW Analytics #297,CRM Integration,Waterfall,AUH-01,2024-12-31,2025-05-25,2025-06-30,471400,559944.08,12,6,20,Completed
+PRJ-0469,Showroom Automation #469,DMS API Gateway,Hybrid,EDM-NTH-01,2025-03-10,2025-08-31,2025-09-20,536900,604543.83,13,12,20,Completed
+PRJ-0091,EVCharging Phase II #091,Cloud Security,Kanban,EDM-NTH-01,2024-05-04,2024-08-02,2024-07-31,251800,243275.22,7,2,3,Completed
+PRJ-0025,Customer360 Upgrade #025,ERP Core Migration,Waterfall,DXB-01,2025-02-01,2025-10-12,2025-12-02,1430500,2009258.04,24,24,47,Completed
+PRJ-0400,FinanceAPI Rollout #400,BI & Analytics,Hybrid,EDM-AUH-02,2024-12-26,2025-03-31,2025-03-28,156500,163226.66,6,3,2,Completed
+PRJ-0062,EDW Automation #062,Enterprise Data Platform,Hybrid,RAK-01,2024-05-18,2025-01-02,2025-03-19,1755000,2596077.15,21,20,48,Completed
+PRJ-0128,EDW Automation #128,Showroom Kiosk,Agile Scrum,EDM-AUH-02,2025-11-01,2025-12-26,2026-01-02,234400,247421.57,7,2,2,Completed
+PRJ-0248,Customer360 Gateway #248,Legacy DMS Replacement,Waterfall,EDM-NTH-01,2025-07-09,2026-03-03,2026-05-11,1573000,2283027.59,20,33,61,Completed
+PRJ-0371,EDW Upgrade #371,Portal Enhancement,Hybrid,EDM-NTH-01,2024-03-21,2024-08-28,2024-09-16,438400,509527.29,12,10,15,Completed
+PRJ-0144,EVCharging Phase II #144,Showroom Kiosk,Agile Scrum,AUH-01,2024-03-15,2024-06-06,2024-06-09,123800,123126.72,4,1,8,Completed
+PRJ-0412,OmniChannel Sync #412,Cloud Security,Hybrid,DXB-01,2025-12-27,2026-04-01,2026-03-27,241100,240333.28,8,2,5,Completed
+PRJ-0164,Telematics Phase II #164,BI & Analytics,Agile Scrum,EDM-DXB-01,2025-04-18,2025-06-20,2025-06-17,194100,195415.7,8,2,2,Completed
+PRJ-0397,PartsSupply Gateway #397,Portal Enhancement,Hybrid,AUH-01,2025-10-02,2026-03-31,2026-05-01,489400,594300.95,14,9,17,Completed
+PRJ-0251,EDW Upgrade #251,Showroom Kiosk,Agile Scrum,EDM-NTH-01,2025-09-11,2025-10-26,2025-10-29,258100,263839.9,8,1,6,Completed
+PRJ-0122,OmniChannel Connector #122,DMS API Gateway,Hybrid,EDM-DXB-01,2024-11-03,2025-05-11,2025-06-09,591300,666244.86,12,13,16,Completed
+PRJ-0343,ServiceBay Gateway #343,Showroom Kiosk,Agile Scrum,EDM-NTH-02,2024-03-05,2024-05-22,2024-05-25,145000,145518.14,5,0,3,Completed
+PRJ-0333,Telematics Phase II #333,DMS API Gateway,Agile Scrum,AUH-01,2025-11-22,2026-05-21,2026-06-27,708400,880209.41,12,14,22,Completed
+PRJ-0501,PartsSupply Rollout #501,Connected Car IoT,Hybrid,EDM-DXB-01,2026-08-02,2026-12-27,,634400,520450.47,13,10,21,In Progress
+PRJ-0340,FleetPortal Upgrade #340,DMS API Gateway,Waterfall,SHJ-01,2024-12-29,2025-06-30,2025-07-18,801200,926253.91,11,15,20,Completed
+PRJ-0096,WarrantyHub Sync #096,CRM Integration,Agile Scrum,EDM-AUH-01,2024-02-28,2024-08-09,2024-09-05,440300,509909.37,10,11,20,Completed
+PRJ-0451,FleetPortal Integration #451,CRM Integration,Waterfall,RAK-01,2024-10-30,2025-03-28,2025-05-05,410700,499242.6,11,13,16,Completed
+PRJ-0072,FinanceAPI Analytics #072,Enterprise Data Platform,Waterfall,EDM-DXB-01,2024-05-18,2025-03-10,2025-06-02,1919700,2850885.5,20,28,47,Completed
+PRJ-0098,FleetPortal Gateway #098,Mobile App Feature,Kanban,EDM-DXB-01,2025-05-19,2025-07-23,2025-07-28,328200,348956.59,5,3,4,Completed
+PRJ-0224,ServiceBay Connector #224,Enterprise Data Platform,Waterfall,EDM-AUH-01,2025-07-13,2026-04-25,2026-06-29,1821300,2902469.32,17,26,42,Completed
+PRJ-0153,Telematics Rollout #153,Portal Enhancement,Hybrid,EDM-DXB-01,2025-11-11,2026-03-09,2026-04-13,404700,463208.92,14,12,21,Completed
+PRJ-0184,FinanceAPI Sync #184,Showroom Kiosk,Hybrid,EDM-DXB-02,2024-04-23,2024-07-11,2024-07-15,193600,196206.58,5,2,5,Completed
+PRJ-0148,Customer360 Upgrade #148,Showroom Kiosk,Agile Scrum,EDM-AUH-02,2025-08-03,2025-09-29,2025-09-27,284200,282668.42,5,0,5,Completed
+PRJ-0274,PartsSupply Integration #274,Showroom Kiosk,Hybrid,EDM-NTH-01,2025-07-26,2025-10-01,2025-09-29,139300,140204.77,8,2,2,Completed
+PRJ-0159,WarrantyHub Phase II #159,Portal Enhancement,Hybrid,EDM-AUH-02,2025-12-15,2026-05-25,2026-06-25,623100,748938.51,11,11,17,Completed
+PRJ-0221,PartsSupply Connector #221,BI & Analytics,Agile Scrum,EDM-AUH-02,2025-11-05,2025-12-29,2025-12-27,319200,319320.54,4,3,5,Completed
+PRJ-0019,PartsSupply Integration #019,Showroom Kiosk,Agile Scrum,EDM-DXB-02,2025-01-10,2025-04-06,2025-04-05,200400,199429.27,4,3,7,Completed
+PRJ-0135,OmniChannel Phase II #135,CRM Integration,Hybrid,DXB-01,2024-08-05,2025-01-28,2025-03-02,698200,789574.52,11,15,24,Completed
+PRJ-0329,Telematics Analytics #329,DMS API Gateway,Hybrid,EDM-NTH-01,2024-01-22,2024-07-29,2024-09-05,812400,981376.24,13,12,23,Completed
+PRJ-0027,SmartDealer Analytics #027,Showroom Kiosk,Hybrid,EDM-NTH-01,2024-02-18,2024-05-29,2024-06-02,218400,221951.26,6,3,4,Completed
+PRJ-0169,EVCharging Gateway #169,Portal Enhancement,Hybrid,RAK-01,2024-07-15,2024-12-24,2025-01-23,464500,561677.83,11,10,19,Completed
+PRJ-0127,FleetPortal Analytics #127,Connected Car IoT,Hybrid,DXB-01,2024-05-22,2024-10-24,2024-11-15,523600,602241.63,11,13,19,Completed
+PRJ-0272,FleetPortal Gateway #272,ERP Core Migration,Waterfall,EDM-NTH-02,2025-06-08,2026-01-17,2026-04-04,1535200,2328928.25,18,25,42,Completed
+PRJ-0327,SmartDealer Upgrade #327,CRM Integration,Waterfall,EDM-DXB-02,2024-05-25,2024-11-13,2024-12-18,707500,788082.34,13,10,23,Completed
+PRJ-0233,ServiceBay Integration #233,Mobile App Feature,Kanban,EDM-AUH-01,2024-12-13,2025-02-11,2025-02-07,207900,217925.81,5,2,6,Completed
+PRJ-0051,SmartDealer Phase II #051,Mobile App Feature,Kanban,EDM-DXB-01,2024-02-23,2024-04-15,2024-04-10,314300,319238.2,7,3,7,Completed
+PRJ-0404,FinanceAPI Upgrade #404,Cloud Security,Agile Scrum,SHJ-01,2024-06-05,2024-09-12,2024-09-12,258200,266810.48,4,2,5,Completed
+PRJ-0258,Customer360 Rollout #258,Mobile App Feature,Agile Scrum,SHJ-01,2024-10-13,2024-12-31,2025-01-01,128700,128603.9,8,1,3,Completed
+PRJ-0392,SmartDealer Phase II #392,BI & Analytics,Agile Scrum,EDM-NTH-01,2025-03-31,2025-06-15,2025-06-18,189200,197463.36,8,2,5,Completed
+PRJ-0356,Customer360 Modernization #356,Enterprise Data Platform,Hybrid,EDM-DXB-01,2024-08-03,2025-04-20,2025-06-29,1779400,2758504.9,17,29,50,Completed
+PRJ-0384,PartsSupply Analytics #384,Showroom Kiosk,Hybrid,EDM-DXB-01,2024-02-15,2024-05-01,2024-04-30,215200,223098.89,4,1,2,Completed
+PRJ-0143,Customer360 Automation #143,BI & Analytics,Hybrid,SHJ-01,2025-09-09,2025-12-12,2025-12-18,240000,230774.72,5,3,4,Completed
+PRJ-0389,Customer360 Connector #389,ERP Core Migration,Hybrid,EDM-DXB-02,2024-05-22,2025-02-25,2025-04-14,1283700,1951493.43,19,32,46,Completed
+PRJ-0399,Showroom Phase II #399,CRM Integration,Hybrid,EDM-DXB-02,2024-05-04,2024-10-25,2024-11-20,486000,571511.25,10,15,22,Completed
+PRJ-0002,PartsSupply Gateway #002,BI & Analytics,Kanban,SHJ-01,2025-02-12,2025-05-25,2025-05-22,140500,144058.75,6,2,7,Completed
+PRJ-0160,EVCharging Phase II #160,Legacy DMS Replacement,Waterfall,SHJ-01,2024-03-28,2024-12-22,2025-03-18,1838000,2772935.47,22,26,49,Completed
+PRJ-0084,EVCharging Sync #084,ERP Core Migration,Agile Scrum,EDM-DXB-02,2024-07-31,2025-05-22,2025-08-02,1467700,2167746.77,21,28,45,Completed
+PRJ-0157,FinanceAPI Connector #157,Enterprise Data Platform,Hybrid,EDM-AUH-02,2025-11-25,2026-07-05,2026-09-22,1429900,2029923.74,23,22,38,Completed
+PRJ-0198,SmartDealer Phase II #198,Showroom Kiosk,Agile Scrum,DXB-01,2024-09-27,2024-12-06,2024-12-11,161000,163180.85,5,2,3,Completed
+PRJ-0355,FleetPortal Sync #355,Warehouse Automation,Hybrid,EDM-DXB-02,2025-10-30,2026-08-09,2026-10-15,984300,1528517.27,23,29,45,Completed
+PRJ-0259,FleetPortal Analytics #259,DMS API Gateway,Hybrid,DXB-01,2025-05-23,2025-10-16,2025-11-21,626800,758673.95,13,8,18,Completed
+PRJ-0001,Telematics Sync #001,BI & Analytics,Agile Scrum,DXB-01,2025-03-31,2025-06-20,2025-06-20,191800,187783.83,4,2,4,Completed
+PRJ-0304,WarrantyHub Automation #304,CRM Integration,Waterfall,EDM-NTH-01,2024-10-20,2025-04-20,2025-05-15,594600,701109.83,10,12,25,Completed
+PRJ-0426,Customer360 Analytics #426,BI & Analytics,Kanban,EDM-DXB-02,2025-06-16,2025-08-09,2025-08-11,310900,323704.1,7,2,2,Completed
+PRJ-0183,Telematics Automation #183,Cloud Security,Kanban,EDM-DXB-02,2025-12-28,2026-02-14,2026-02-15,226900,223761.03,8,1,5,Completed
+PRJ-0270,OmniChannel Phase II #270,DMS API Gateway,Hybrid,EDM-AUH-02,2025-06-03,2025-12-10,2026-01-03,427300,503965.71,14,10,24,Completed
+PRJ-0462,Telematics Rollout #462,Showroom Kiosk,Agile Scrum,EDM-AUH-02,2025-07-19,2025-10-06,2025-10-08,158100,163073.2,8,3,6,Completed
+PRJ-0249,EVCharging Gateway #249,Portal Enhancement,Hybrid,EDM-NTH-01,2025-01-13,2025-05-30,2025-07-02,428700,503850.55,10,12,21,Completed
+PRJ-0393,EDW Rollout #393,Showroom Kiosk,Kanban,RAK-01,2025-07-11,2025-10-10,2025-10-08,161200,157945.09,5,1,6,Completed
+PRJ-0446,Customer360 Rollout #446,Portal Enhancement,Agile Scrum,EDM-DXB-01,2025-06-27,2025-12-24,2026-01-25,511600,600575.87,10,12,19,Completed
+PRJ-0152,PartsSupply Integration #152,Portal Enhancement,Agile Scrum,EDM-NTH-01,2024-12-21,2025-05-27,2025-06-20,424900,502759.41,10,12,24,Completed
+PRJ-0367,SmartDealer Modernization #367,Mobile App Feature,Agile Scrum,EDM-NTH-02,2024-12-05,2025-03-03,2025-02-27,169900,170480.34,6,1,6,Completed
+PRJ-0161,EDW Sync #161,Mobile App Feature,Agile Scrum,EDM-NTH-02,2025-07-14,2025-10-04,2025-10-03,325100,330207.38,8,4,3,Completed
+PRJ-0409,Telematics Modernization #409,Connected Car IoT,Waterfall,EDM-DXB-01,2025-06-01,2025-12-03,2026-01-03,656800,754623.93,14,12,21,Completed
+PRJ-0118,Telematics Analytics #118,Showroom Kiosk,Agile Scrum,EDM-AUH-02,2024-05-10,2024-07-11,2024-07-05,323600,320624.05,4,4,5,Completed
+PRJ-0196,EDW Phase II #196,BI & Analytics,Kanban,EDM-NTH-02,2025-11-07,2026-02-11,2026-02-10,130800,135301.7,6,3,7,Completed
+PRJ-0202,EDW Automation #202,Enterprise Data Platform,Hybrid,EDM-NTH-01,2024-06-26,2025-04-22,2025-07-15,1627700,2414404.87,24,27,48,Completed
+PRJ-0438,FinanceAPI Gateway #438,Cloud Security,Hybrid,EDM-NTH-02,2024-01-18,2024-04-20,2024-04-29,288300,289574.32,6,3,7,Completed
+PRJ-0334,ServiceBay Integration #334,BI & Analytics,Kanban,EDM-NTH-01,2025-07-15,2025-11-01,2025-11-07,303400,305081.91,5,1,5,Completed
+PRJ-0043,Telematics Rollout #043,Connected Car IoT,Waterfall,RAK-01,2025-08-20,2026-01-23,2026-02-22,754400,939876.18,10,10,19,Completed
+PRJ-0106,EDW Upgrade #106,Mobile App Feature,Kanban,EDM-AUH-01,2024-05-24,2024-07-22,2024-07-19,106300,106001.27,4,2,3,Completed
+PRJ-0228,EDW Connector #228,DMS API Gateway,Agile Scrum,EDM-NTH-02,2024-03-26,2024-08-25,2024-09-26,457400,533650.79,11,10,19,Completed
+PRJ-0172,FinanceAPI Integration #172,Legacy DMS Replacement,Waterfall,EDM-DXB-02,2025-05-01,2025-12-01,2026-02-24,1582300,2334622.5,21,26,45,Completed
+PRJ-0362,FinanceAPI Integration #362,Mobile App Feature,Agile Scrum,EDM-AUH-01,2025-11-03,2025-12-27,2025-12-25,227000,227477.11,4,1,3,Completed
+PRJ-0067,Telematics Integration #067,Warehouse Automation,Waterfall,SHJ-01,2025-09-17,2026-05-26,2026-08-07,947500,1491247.35,19,25,50,Completed
+PRJ-0303,Telematics Upgrade #303,DMS API Gateway,Hybrid,EDM-NTH-02,2024-12-23,2025-04-30,2025-05-27,799500,941656.17,13,11,13,Completed
+PRJ-0131,FleetPortal Integration #131,Showroom Kiosk,Kanban,AUH-01,2024-03-04,2024-05-31,2024-06-06,157800,166438.35,8,2,5,Completed
+PRJ-0291,SmartDealer Modernization #291,CRM Integration,Agile Scrum,EDM-AUH-01,2025-02-04,2025-08-03,2025-08-24,518500,594450.01,10,13,17,Completed
+PRJ-0311,PartsSupply Gateway #311,Portal Enhancement,Hybrid,RAK-01,2024-03-26,2024-08-08,2024-09-04,443200,509050.03,13,11,22,Completed
+PRJ-0368,EDW Automation #368,CRM Integration,Agile Scrum,RAK-01,2025-09-29,2026-03-11,2026-04-12,422400,503234.46,13,10,23,Completed
+PRJ-0357,OmniChannel Gateway #357,Cloud Security,Agile Scrum,EDM-AUH-02,2024-11-19,2025-01-06,2025-01-02,184200,188536.51,4,3,9,Completed
+PRJ-0112,FleetPortal Modernization #112,Mobile App Feature,Kanban,AUH-01,2025-07-13,2025-10-14,2025-10-12,310900,304593.84,5,3,3,Completed
+PRJ-0026,SmartDealer Gateway #026,Showroom Kiosk,Kanban,DXB-01,2024-07-29,2024-09-27,2024-09-20,279600,275833.34,5,3,5,Completed
+PRJ-0294,SmartDealer Rollout #294,Showroom Kiosk,Agile Scrum,AUH-01,2025-11-02,2025-12-26,2025-12-28,191400,187192.31,8,2,4,Completed
+PRJ-0086,OmniChannel Connector #086,Connected Car IoT,Hybrid,EDM-DXB-01,2025-07-23,2026-01-15,2026-02-07,501600,619040.95,10,11,19,Completed
+PRJ-0449,Showroom Upgrade #449,DMS API Gateway,Hybrid,EDM-AUH-01,2024-11-29,2025-04-18,2025-05-10,738200,861402.97,13,16,19,Completed
+PRJ-0005,EDW Upgrade #005,Mobile App Feature,Hybrid,RAK-01,2025-11-12,2026-02-12,2026-02-14,273500,268165.49,6,2,5,Completed
+PRJ-0475,OmniChannel Rollout #475,Warehouse Automation,Waterfall,EDM-AUH-02,2025-10-09,2026-06-23,2026-09-09,1508100,2125371.18,20,24,52,Completed - Escalated
+PRJ-0260,WarrantyHub Analytics #260,Portal Enhancement,Hybrid,EDM-NTH-01,2024-03-18,2024-09-14,2024-10-12,483700,575090.14,11,13,13,Completed
+PRJ-0130,FleetPortal Upgrade #130,BI & Analytics,Agile Scrum,EDM-DXB-01,2025-06-29,2025-09-11,2025-09-08,117600,119533.98,7,1,5,Completed
+PRJ-0038,PartsSupply Connector #038,Mobile App Feature,Agile Scrum,EDM-DXB-01,2025-09-27,2025-11-15,2025-11-16,203900,211884.85,7,1,5,Completed
+PRJ-0428,Telematics Analytics #428,Cloud Security,Agile Scrum,EDM-NTH-01,2025-11-01,2026-01-30,2026-01-24,194000,197556.7,8,2,8,Completed
+PRJ-0440,Showroom Automation #440,Connected Car IoT,Hybrid,RAK-01,2024-12-13,2025-05-17,2025-06-15,710000,827102.69,10,13,17,Completed
+PRJ-0347,Telematics Upgrade #347,CRM Integration,Agile Scrum,EDM-NTH-02,2024-12-14,2025-04-26,2025-05-26,500500,601759.19,13,13,23,Completed
+PRJ-0504,FleetPortal Gateway #504,BI & Analytics,Agile Scrum,AUH-01,2026-07-10,2026-10-04,,134700,102091.52,7,3,6,In Progress
+PRJ-0070,EVCharging Connector #070,Mobile App Feature,Hybrid,AUH-01,2024-08-09,2024-10-14,2024-10-14,238800,242326.67,7,2,4,Completed
+PRJ-0358,WarrantyHub Gateway #358,Warehouse Automation,Waterfall,EDM-DXB-01,2025-02-28,2025-09-23,2025-12-21,1644900,2466264.8,17,28,52,Completed
+PRJ-0150,EVCharging Gateway #150,Warehouse Automation,Hybrid,EDM-NTH-02,2024-09-11,2025-06-10,2025-09-07,1389900,1980227.99,24,23,52,Completed
+PRJ-0034,ServiceBay Modernization #034,Portal Enhancement,Waterfall,EDM-DXB-02,2025-04-04,2025-09-26,2025-10-20,791500,965311.08,12,16,19,Completed
+PRJ-0138,OmniChannel Sync #138,DMS API Gateway,Agile Scrum,AUH-01,2024-10-02,2025-01-30,2025-03-09,720400,804189.08,11,11,14,Completed
+PRJ-0391,Customer360 Upgrade #391,Connected Car IoT,Waterfall,DXB-01,2024-09-05,2025-01-22,2025-02-16,442200,536084.69,11,11,22,Completed
+PRJ-0489,FinanceAPI Sync #489,Mobile App Feature,Hybrid,DXB-01,2024-11-04,2025-02-01,2025-01-29,302800,306754.21,5,2,2,Completed
+PRJ-0407,Showroom Analytics #407,Showroom Kiosk,Agile Scrum,EDM-AUH-02,2024-06-22,2024-10-02,2024-10-05,325700,328716.52,4,0,4,Completed
+PRJ-0281,ServiceBay Rollout #281,BI & Analytics,Agile Scrum,DXB-01,2025-11-05,2026-02-10,2026-02-10,304300,303368.11,5,2,6,Completed
+PRJ-0476,ServiceBay Upgrade #476,Cloud Security,Agile Scrum,EDM-NTH-01,2025-08-04,2025-10-20,2025-10-22,193700,185212.42,8,1,6,Completed
+PRJ-0230,Customer360 Connector #230,Mobile App Feature,Hybrid,EDM-DXB-01,2025-01-12,2025-03-26,2025-03-26,273100,277597.5,7,0,5,Completed
+PRJ-0395,WarrantyHub Gateway #395,Mobile App Feature,Kanban,EDM-NTH-01,2025-06-18,2025-08-03,2025-08-07,299900,299553.17,7,4,8,Completed
+PRJ-0459,EVCharging Rollout #459,Showroom Kiosk,Kanban,EDM-DXB-02,2024-06-10,2024-07-25,2024-07-21,164700,165196.71,7,1,4,Completed
+PRJ-0093,EDW Gateway #093,Mobile App Feature,Hybrid,EDM-AUH-02,2024-03-22,2024-05-19,2024-05-18,264700,266412.62,6,2,5,Completed
+PRJ-0353,OmniChannel Gateway #353,BI & Analytics,Kanban,EDM-DXB-01,2024-12-21,2025-04-08,2025-04-10,172300,170158.67,8,4,5,Completed
+PRJ-0042,ServiceBay Automation #042,Showroom Kiosk,Agile Scrum,EDM-NTH-01,2025-11-22,2026-02-20,2026-02-23,255700,255459.55,6,2,6,Completed
+PRJ-0345,SmartDealer Phase II #345,DMS API Gateway,Agile Scrum,EDM-NTH-01,2025-09-11,2026-01-25,2026-02-23,390300,499036.27,14,14,14,Completed
+PRJ-0083,PartsSupply Gateway #083,Cloud Security,Agile Scrum,EDM-NTH-02,2024-09-16,2024-12-02,2024-11-28,101500,101989.01,6,4,7,Completed
+PRJ-0417,Telematics Integration #417,Connected Car IoT,Hybrid,EDM-DXB-02,2025-05-15,2025-10-19,2025-11-17,694000,786454.06,12,12,18,Completed
+PRJ-0499,OmniChannel Integration #499,Mobile App Feature,Kanban,AUH-01,2026-06-12,2026-08-18,,181500,139744.12,5,0,3,In Progress
+PRJ-0107,FleetPortal Modernization #107,ERP Core Migration,Waterfall,DXB-01,2024-04-10,2024-12-26,2025-03-12,1129300,1687509.96,19,25,45,Completed - Escalated
+PRJ-0156,FleetPortal Integration #156,BI & Analytics,Agile Scrum,EDM-DXB-01,2025-06-16,2025-09-11,2025-09-11,187200,201198.03,7,2,4,Completed
+PRJ-0423,OmniChannel Connector #423,Showroom Kiosk,Hybrid,AUH-01,2024-05-14,2024-08-08,2024-08-10,300300,298840.53,7,2,5,Completed
+PRJ-0457,OmniChannel Integration #457,Cloud Security,Agile Scrum,EDM-AUH-02,2024-07-22,2024-10-09,2024-10-12,217100,226307.1,7,4,1,Completed
+PRJ-0124,FinanceAPI Connector #124,Enterprise Data Platform,Waterfall,AUH-01,2025-09-29,2026-04-17,2026-07-04,1472900,2181250.52,20,22,46,Completed
+PRJ-0216,EDW Modernization #216,Showroom Kiosk,Kanban,EDM-DXB-01,2024-03-31,2024-06-15,2024-06-22,159000,158963.65,5,2,4,Completed
+PRJ-0110,WarrantyHub Automation #110,ERP Core Migration,Waterfall,SHJ-01,2024-03-23,2024-11-05,2025-01-16,1312000,2032834.25,20,23,54,Completed
+PRJ-0410,OmniChannel Connector #410,CRM Integration,Hybrid,EDM-DXB-02,2025-07-04,2025-11-16,2025-12-11,501000,594904.56,11,10,23,Completed
+PRJ-0430,Customer360 Connector #430,Legacy DMS Replacement,Waterfall,RAK-01,2024-06-06,2025-02-11,2025-04-23,1830200,2729683.53,21,25,41,Completed
+PRJ-0433,OmniChannel Connector #433,CRM Integration,Hybrid,DXB-01,2025-05-27,2025-11-21,2025-12-16,452000,515324.83,13,14,19,Completed
+PRJ-0436,Customer360 Modernization #436,CRM Integration,Hybrid,SHJ-01,2025-07-21,2026-01-23,2026-02-25,774300,944831.4,11,11,19,Completed
+PRJ-0479,Customer360 Gateway #479,DMS API Gateway,Agile Scrum,EDM-DXB-01,2024-09-20,2025-01-21,2025-02-12,653000,760985.6,11,13,22,Completed
+PRJ-0103,EDW Connector #103,Enterprise Data Platform,Waterfall,SHJ-01,2024-12-21,2025-07-11,2025-09-30,909200,1408247.8,17,30,38,Completed
+PRJ-0485,Telematics Rollout #485,Connected Car IoT,Hybrid,EDM-NTH-01,2025-09-03,2026-02-18,2026-03-20,375400,432335.31,11,16,24,Completed
+PRJ-0136,Telematics Upgrade #136,CRM Integration,Hybrid,EDM-AUH-01,2024-09-25,2025-01-25,2025-02-15,471200,575646.48,14,12,23,Completed
+PRJ-0111,FleetPortal Gateway #111,Mobile App Feature,Kanban,RAK-01,2024-11-14,2025-01-14,2025-01-19,290800,286343.94,5,2,4,Completed
+PRJ-0405,EDW Gateway #405,Showroom Kiosk,Agile Scrum,EDM-AUH-02,2025-03-27,2025-06-15,2025-06-11,159900,162773.75,4,2,3,Completed
+PRJ-0014,EVCharging Automation #014,Showroom Kiosk,Kanban,EDM-AUH-02,2024-11-30,2025-02-17,2025-02-27,105600,103788.88,4,2,2,Completed
+PRJ-0189,ServiceBay Automation #189,BI & Analytics,Agile Scrum,AUH-01,2024-10-16,2024-12-08,2024-12-12,305600,312446.25,6,2,2,Completed
+PRJ-0168,PartsSupply Sync #168,Mobile App Feature,Kanban,EDM-DXB-02,2025-11-08,2026-01-14,2026-01-16,295900,296265.51,5,2,5,Completed
+PRJ-0012,SmartDealer Analytics #012,BI & Analytics,Agile Scrum,SHJ-01,2024-09-01,2024-11-25,2024-11-29,118600,119143.64,4,1,4,Completed
+PRJ-0030,OmniChannel Phase II #030,Legacy DMS Replacement,Hybrid,EDM-NTH-02,2024-12-03,2025-08-16,2025-11-09,1579100,2379001.59,17,22,39,Completed
+PRJ-0223,SmartDealer Phase II #223,BI & Analytics,Agile Scrum,AUH-01,2024-07-20,2024-10-08,2024-10-10,335400,335787.23,7,2,3,Completed
+PRJ-0158,FleetPortal Gateway #158,Connected Car IoT,Waterfall,EDM-AUH-02,2024-12-03,2025-04-30,2025-05-27,663200,764801.67,13,10,23,Completed
+PRJ-0427,PartsSupply Gateway #427,ERP Core Migration,Waterfall,EDM-DXB-02,2024-12-01,2025-06-24,2025-09-11,1153000,1764139.75,18,30,38,Completed
+PRJ-0232,Telematics Analytics #232,Cloud Security,Kanban,EDM-DXB-01,2024-01-22,2024-05-03,2024-05-02,123200,123265.8,7,3,5,Completed
+PRJ-0201,FleetPortal Gateway #201,Showroom Kiosk,Agile Scrum,EDM-DXB-02,2025-01-22,2025-03-12,2025-03-12,129300,132455.19,4,0,1,Completed
+PRJ-0309,FleetPortal Sync #309,Legacy DMS Replacement,Hybrid,EDM-NTH-02,2025-12-27,2026-09-10,2026-11-21,993800,1518527.35,18,26,48,Completed
+PRJ-0085,OmniChannel Connector #085,BI & Analytics,Kanban,RAK-01,2025-02-12,2025-05-15,2025-05-18,270500,282720.57,6,0,6,Completed
+PRJ-0237,FleetPortal Gateway #237,Cloud Security,Agile Scrum,SHJ-01,2024-09-16,2024-12-20,2024-12-20,209100,206646.34,4,1,5,Completed
+PRJ-0266,Showroom Upgrade #266,Warehouse Automation,Waterfall,DXB-01,2024-02-19,2024-09-30,2024-12-09,1047200,1578850.55,19,29,53,Completed
+PRJ-0452,WarrantyHub Modernization #452,Portal Enhancement,Hybrid,EDM-NTH-01,2025-11-12,2026-05-07,2026-05-30,389600,446651.22,14,12,22,Completed
+PRJ-0375,FinanceAPI Gateway #375,ERP Core Migration,Waterfall,EDM-DXB-01,2025-08-13,2026-04-21,2026-06-29,884700,1383391.42,17,31,38,Completed
+PRJ-0008,Showroom Connector #008,Legacy DMS Replacement,Agile Scrum,EDM-NTH-02,2024-08-04,2025-03-11,2025-06-08,1285100,1875102.5,22,24,42,Completed
+PRJ-0444,EDW Modernization #444,Portal Enhancement,Hybrid,EDM-NTH-02,2024-08-26,2025-01-12,2025-02-04,543100,657895.23,14,12,23,Completed
+PRJ-0265,Showroom Integration #265,BI & Analytics,Agile Scrum,DXB-01,2024-10-06,2024-11-27,2024-11-26,119300,127916.2,6,3,4,Completed
+PRJ-0508,Showroom Phase II #508,Cloud Security,Agile Scrum,EDM-AUH-02,2026-06-18,2026-10-03,,230800,132815.63,6,1,6,In Progress
+PRJ-0497,Customer360 Connector #497,Showroom Kiosk,Kanban,EDM-NTH-02,2026-06-18,2026-09-23,,289300,161848.51,6,3,7,In Progress
+PRJ-0022,ServiceBay Rollout #022,BI & Analytics,Agile Scrum,EDM-DXB-01,2025-07-12,2025-10-04,2025-10-05,214800,215288.84,8,3,4,Completed
+PRJ-0241,Telematics Phase II #241,ERP Core Migration,Waterfall,DXB-01,2025-10-22,2026-05-13,2026-07-28,997900,1479708.94,20,31,37,Completed
+PRJ-0295,EDW Gateway #295,BI & Analytics,Agile Scrum,EDM-DXB-01,2025-02-16,2025-05-12,2025-05-07,259700,259732.51,5,3,2,Completed
+PRJ-0386,SmartDealer Upgrade #386,Showroom Kiosk,Agile Scrum,RAK-01,2025-07-25,2025-11-10,2025-11-09,270400,284071.99,4,4,3,Completed
+PRJ-0388,PartsSupply Sync #388,Mobile App Feature,Agile Scrum,EDM-DXB-01,2025-07-15,2025-09-05,2025-08-29,271000,274001.99,7,0,6,Completed
+PRJ-0394,SmartDealer Upgrade #394,Enterprise Data Platform,Hybrid,EDM-DXB-01,2024-04-08,2024-12-07,2025-02-21,1785600,2911315.47,23,27,45,Completed
+PRJ-0519,EDW Connector #519,Showroom Kiosk,Agile Scrum,DXB-01,2026-10-28,2027-01-09,,180200,149927.01,5,2,4,In Progress
+PRJ-0192,PartsSupply Sync #192,Portal Enhancement,Waterfall,DXB-01,2024-11-04,2025-04-14,2025-05-21,629300,712223.19,13,13,18,Completed
+PRJ-0487,Telematics Phase II #487,ERP Core Migration,Waterfall,EDM-NTH-02,2025-02-25,2025-11-12,2026-02-10,1123900,1676285.09,24,26,53,Completed
+PRJ-0220,Showroom Rollout #220,Connected Car IoT,Hybrid,SHJ-01,2024-11-11,2025-05-20,2025-06-15,578600,694294.86,12,10,18,Completed
+PRJ-0244,Customer360 Phase II #244,Cloud Security,Hybrid,EDM-NTH-02,2024-08-30,2024-12-10,2024-12-11,301200,296865.81,7,3,3,Completed
+PRJ-0195,OmniChannel Sync #195,Mobile App Feature,Kanban,EDM-DXB-01,2025-09-01,2025-10-26,2025-11-02,204100,207390.71,7,0,7,Completed
+PRJ-0439,EVCharging Upgrade #439,BI & Analytics,Agile Scrum,EDM-DXB-01,2025-11-10,2026-01-04,2026-01-02,164800,158184.72,7,3,2,Completed
+PRJ-0255,ServiceBay Connector #255,Mobile App Feature,Kanban,SHJ-01,2025-02-27,2025-04-15,2025-04-17,198100,201268.8,7,2,3,Completed
+PRJ-0252,Customer360 Integration #252,Mobile App Feature,Hybrid,EDM-AUH-01,2025-07-12,2025-10-19,2025-10-22,139900,138668.78,6,0,6,Completed
+PRJ-0021,FinanceAPI Phase II #021,Portal Enhancement,Agile Scrum,EDM-AUH-02,2024-07-06,2024-12-27,2025-01-21,433100,512845.56,13,11,22,Completed
+PRJ-0045,Telematics Analytics #045,Cloud Security,Agile Scrum,EDM-NTH-01,2024-05-31,2024-08-06,2024-08-06,314700,307760.04,4,2,6,Completed
+PRJ-0133,FinanceAPI Automation #133,Mobile App Feature,Kanban,EDM-NTH-02,2025-09-11,2025-10-31,2025-10-31,276800,292753.51,8,2,2,Completed
+PRJ-0074,Customer360 Analytics #074,Warehouse Automation,Agile Scrum,DXB-01,2025-04-06,2025-10-22,2026-01-03,1565100,2575219.11,17,24,39,Completed
+PRJ-0211,WarrantyHub Automation #211,Connected Car IoT,Hybrid,DXB-01,2024-09-18,2025-01-13,2025-02-16,798700,977917.12,14,11,20,Completed
+PRJ-0075,EVCharging Connector #075,CRM Integration,Hybrid,EDM-DXB-02,2024-02-27,2024-06-25,2024-07-27,817900,947444.82,12,13,23,Completed
+PRJ-0023,PartsSupply Sync #023,Legacy DMS Replacement,Agile Scrum,EDM-NTH-01,2025-05-28,2025-12-09,2026-02-06,1197800,1842460.38,18,24,55,Completed - Escalated
+PRJ-0167,FleetPortal Rollout #167,Enterprise Data Platform,Waterfall,EDM-NTH-02,2025-09-28,2026-06-06,2026-08-24,1053200,1612063.26,24,25,52,Completed
+PRJ-0088,Telematics Automation #088,Portal Enhancement,Hybrid,EDM-NTH-01,2025-08-06,2025-12-22,2026-01-19,712000,890972.08,11,11,20,Completed
+PRJ-0351,ServiceBay Sync #351,Legacy DMS Replacement,Waterfall,SHJ-01,2025-02-15,2025-09-08,2025-11-18,1458700,2144932.1,19,17,43,Completed
+PRJ-0286,ServiceBay Integration #286,Enterprise Data Platform,Waterfall,EDM-AUH-02,2024-10-26,2025-05-27,2025-08-01,1340400,2110236.3,19,28,46,Completed
+PRJ-0063,Telematics Automation #063,CRM Integration,Agile Scrum,EDM-AUH-02,2025-05-09,2025-09-15,2025-10-16,747400,892553.54,12,12,23,Completed
+PRJ-0492,PartsSupply Connector #492,Portal Enhancement,Hybrid,EDM-AUH-01,2025-06-12,2025-12-08,2025-12-31,642500,735232.87,13,14,22,Completed
+PRJ-0253,Customer360 Gateway #253,Cloud Security,Kanban,AUH-01,2025-05-20,2025-07-13,2025-07-17,276400,279860.76,5,3,8,Completed
+PRJ-0037,Showroom Integration #037,Connected Car IoT,Agile Scrum,EDM-DXB-01,2024-08-31,2025-02-09,2025-03-07,437000,541436.65,13,12,16,Completed
+PRJ-0507,FinanceAPI Automation #507,CRM Integration,Hybrid,EDM-NTH-02,2026-07-22,2026-11-26,,670400,397498.3,10,10,25,In Progress
+PRJ-0059,Showroom Sync #059,DMS API Gateway,Hybrid,DXB-01,2024-10-25,2025-04-07,2025-05-12,517800,589979.83,12,12,26,Completed
+PRJ-0050,WarrantyHub Modernization #050,Showroom Kiosk,Agile Scrum,EDM-DXB-02,2025-04-29,2025-07-22,2025-07-24,230700,230930.44,7,2,6,Completed
+PRJ-0382,FinanceAPI Sync #382,Portal Enhancement,Waterfall,AUH-01,2025-10-20,2026-03-06,2026-03-30,749600,868116.21,12,14,17,Completed
+PRJ-0036,FleetPortal Phase II #036,Cloud Security,Kanban,EDM-DXB-02,2024-05-12,2024-07-20,2024-07-19,168000,167275.18,5,2,7,Completed
+PRJ-0401,WarrantyHub Integration #401,Portal Enhancement,Agile Scrum,AUH-01,2025-12-12,2026-04-13,2026-05-06,714100,855426.52,12,11,18,Completed
+PRJ-0166,EDW Phase II #166,Cloud Security,Agile Scrum,EDM-DXB-01,2024-02-03,2024-04-08,2024-04-10,161900,156962.86,7,4,4,Completed
+PRJ-0366,FleetPortal Connector #366,Showroom Kiosk,Agile Scrum,EDM-DXB-02,2025-02-04,2025-03-21,2025-03-22,210200,210191.06,4,3,8,Completed
+PRJ-0509,EDW Gateway #509,CRM Integration,Hybrid,EDM-NTH-01,2026-09-24,2027-01-29,,492600,357668.97,10,16,20,In Progress
+PRJ-0245,EVCharging Automation #245,CRM Integration,Waterfall,EDM-AUH-01,2025-07-08,2025-11-16,2025-12-25,735800,899558.89,13,12,16,Completed
+PRJ-0279,Telematics Sync #279,CRM Integration,Agile Scrum,DXB-01,2025-02-23,2025-07-21,2025-08-13,661700,792510.4,11,16,16,Completed
+PRJ-0017,EDW Integration #017,Showroom Kiosk,Agile Scrum,EDM-DXB-01,2025-05-20,2025-08-14,2025-08-11,308200,314717.56,7,2,5,Completed
+PRJ-0461,Customer360 Sync #461,CRM Integration,Agile Scrum,EDM-DXB-02,2025-12-06,2026-04-05,2026-05-03,607100,664129.13,11,9,20,Completed
+PRJ-0003,EVCharging Rollout #003,Legacy DMS Replacement,Waterfall,AUH-01,2024-10-29,2025-08-18,2025-10-26,1328000,1976672.49,20,23,50,Completed
+PRJ-0095,PartsSupply Gateway #095,Warehouse Automation,Waterfall,EDM-DXB-01,2025-07-20,2026-03-07,2026-05-31,985500,1407672.59,18,32,50,Completed
+PRJ-0318,EDW Connector #318,Mobile App Feature,Agile Scrum,EDM-NTH-01,2025-02-25,2025-05-24,2025-05-22,269200,278127.68,4,4,3,Completed
+PRJ-0094,Customer360 Phase II #094,CRM Integration,Agile Scrum,AUH-01,2024-04-23,2024-10-16,2024-11-07,687600,815435,13,10,22,Completed
+PRJ-0254,PartsSupply Gateway #254,DMS API Gateway,Hybrid,EDM-AUH-01,2025-04-13,2025-08-09,2025-09-05,434300,517075.84,14,10,14,Completed
+PRJ-0242,WarrantyHub Phase II #242,Connected Car IoT,Agile Scrum,SHJ-01,2024-12-10,2025-04-16,2025-05-12,424000,501370.95,12,12,16,Completed
+PRJ-0372,Telematics Rollout #372,CRM Integration,Waterfall,EDM-AUH-01,2025-12-17,2026-05-14,2026-06-10,376400,459220.26,10,11,21,Completed
+PRJ-0468,Telematics Rollout #468,Showroom Kiosk,Agile Scrum,EDM-AUH-01,2024-11-28,2025-01-22,2025-01-23,284500,280814.84,8,3,4,Completed
+PRJ-0079,PartsSupply Gateway #079,Enterprise Data Platform,Waterfall,EDM-DXB-01,2025-01-07,2025-07-30,2025-10-03,1694300,2402199.17,23,25,39,Completed
+PRJ-0477,PartsSupply Automation #477,Enterprise Data Platform,Hybrid,EDM-DXB-01,2025-09-10,2026-05-20,2026-08-01,1824200,2636008.4,18,25,47,Completed
+PRJ-0125,WarrantyHub Gateway #125,CRM Integration,Hybrid,EDM-AUH-01,2024-03-12,2024-07-05,2024-08-08,443700,527103.41,14,11,23,Completed
+PRJ-0199,WarrantyHub Integration #199,Legacy DMS Replacement,Waterfall,SHJ-01,2024-02-22,2024-12-18,2025-03-02,1229900,1807925.79,21,22,44,Completed
+PRJ-0398,FinanceAPI Automation #398,BI & Analytics,Kanban,EDM-AUH-02,2025-04-08,2025-06-27,2025-06-25,218800,219523.76,6,2,2,Completed
+PRJ-0378,FinanceAPI Connector #378,Legacy DMS Replacement,Waterfall,EDM-NTH-02,2024-05-16,2024-12-15,2025-02-22,1743200,2595844.01,22,28,46,Completed - Escalated
+PRJ-0060,FleetPortal Modernization #060,CRM Integration,Hybrid,EDM-DXB-02,2024-11-13,2025-04-05,2025-05-10,806500,1008085.6,11,14,21,Completed
+PRJ-0465,Customer360 Modernization #465,Legacy DMS Replacement,Waterfall,RAK-01,2025-01-30,2025-09-21,2025-12-15,1791900,2673077.12,17,25,47,Completed - Escalated
+PRJ-0292,WarrantyHub Connector #292,Portal Enhancement,Waterfall,EDM-AUH-02,2025-07-15,2025-12-20,2026-01-11,641500,752185.42,14,15,23,Completed
+PRJ-0441,FleetPortal Gateway #441,Cloud Security,Hybrid,SHJ-01,2024-10-11,2025-01-05,2025-01-07,206400,217153.94,5,1,6,Completed
+PRJ-0020,FinanceAPI Integration #020,Portal Enhancement,Agile Scrum,DXB-01,2025-04-19,2025-08-15,2025-08-31,815100,987012.03,12,14,24,Completed
+PRJ-0066,Showroom Analytics #066,Warehouse Automation,Hybrid,EDM-NTH-02,2024-09-04,2025-05-05,2025-07-06,1277700,1937508.54,24,27,57,Completed - Escalated
+PRJ-0082,EVCharging Connector #082,Portal Enhancement,Hybrid,EDM-NTH-01,2025-04-01,2025-09-18,2025-10-17,802800,900104.79,13,13,15,Completed
+PRJ-0190,Telematics Connector #190,BI & Analytics,Agile Scrum,EDM-NTH-02,2025-02-03,2025-03-23,2025-03-19,299100,298004.6,4,1,1,Completed
+PRJ-0134,ServiceBay Upgrade #134,Portal Enhancement,Hybrid,SHJ-01,2024-04-14,2024-09-21,2024-10-19,585900,690981.54,12,10,26,Completed
+PRJ-0517,Customer360 Phase II #517,Portal Enhancement,Hybrid,EDM-NTH-02,2026-09-22,2027-03-26,,710700,472409.3,11,12,15,In Progress
+PRJ-0455,PartsSupply Modernization #455,Enterprise Data Platform,Hybrid,EDM-AUH-02,2024-03-09,2024-12-16,2025-03-20,920800,1286935.14,22,21,54,Completed
+PRJ-0429,FleetPortal Analytics #429,CRM Integration,Waterfall,EDM-NTH-01,2024-10-12,2025-03-08,2025-04-06,732800,855142.12,14,13,22,Completed
+PRJ-0339,EDW Automation #339,CRM Integration,Waterfall,EDM-AUH-02,2025-10-08,2026-03-02,2026-03-25,366200,434421.2,11,11,14,Completed
+PRJ-0496,PartsSupply Upgrade #496,DMS API Gateway,Hybrid,EDM-AUH-02,2026-07-21,2026-12-01,,724600,526895.02,11,11,17,In Progress
+PRJ-0402,Telematics Analytics #402,Connected Car IoT,Hybrid,SHJ-01,2024-09-24,2025-01-28,2025-03-02,644400,751969.94,11,8,19,Completed
+PRJ-0163,EDW Integration #163,Portal Enhancement,Hybrid,EDM-AUH-02,2024-05-16,2024-09-25,2024-10-31,556900,662481.92,11,11,23,Completed
+PRJ-0390,WarrantyHub Automation #390,Cloud Security,Agile Scrum,EDM-NTH-02,2024-02-29,2024-05-08,2024-05-07,175400,176648.14,6,3,3,Completed
+PRJ-0197,FleetPortal Sync #197,CRM Integration,Hybrid,EDM-DXB-01,2025-04-24,2025-10-13,2025-11-08,661200,781704.27,11,12,19,Completed
+PRJ-0324,FinanceAPI Integration #324,Cloud Security,Agile Scrum,EDM-AUH-01,2025-08-06,2025-10-31,2025-11-01,109300,111154.02,6,1,2,Completed
+PRJ-0227,FleetPortal Automation #227,Enterprise Data Platform,Hybrid,EDM-DXB-01,2025-10-20,2026-07-14,2026-09-17,1528600,2282430.19,23,29,39,Completed
+PRJ-0243,WarrantyHub Integration #243,Cloud Security,Kanban,EDM-NTH-02,2025-08-08,2025-11-06,2025-11-08,174600,176364.73,8,2,5,Completed
+PRJ-0165,SmartDealer Connector #165,Mobile App Feature,Hybrid,EDM-NTH-01,2025-04-05,2025-06-16,2025-06-18,291200,279141.38,6,2,4,Completed
+PRJ-0187,Showroom Rollout #187,ERP Core Migration,Hybrid,EDM-DXB-02,2024-08-28,2025-06-21,2025-09-12,1839000,2643575.34,22,31,44,Completed
+PRJ-0513,PartsSupply Integration #513,Showroom Kiosk,Kanban,RAK-01,2026-06-29,2026-10-17,,104800,92629.21,6,2,2,In Progress
+PRJ-0155,FinanceAPI Automation #155,BI & Analytics,Agile Scrum,EDM-NTH-02,2024-08-24,2024-10-12,2024-10-09,189100,197052.35,8,0,4,Completed
+PRJ-0472,PartsSupply Phase II #472,Cloud Security,Kanban,EDM-DXB-01,2024-06-20,2024-10-06,2024-10-03,130400,131494.71,8,3,6,Completed
+PRJ-0236,OmniChannel Gateway #236,Legacy DMS Replacement,Waterfall,AUH-01,2024-01-19,2024-09-02,2024-11-21,1804800,2814714.06,21,27,46,Completed
+PRJ-0207,SmartDealer Gateway #207,Mobile App Feature,Hybrid,EDM-NTH-02,2025-04-09,2025-07-19,2025-07-18,209600,204344.71,4,1,5,Completed
+PRJ-0204,Telematics Connector #204,Cloud Security,Agile Scrum,EDM-DXB-01,2024-08-22,2024-11-14,2024-11-16,125400,126774.83,6,2,4,Completed
+PRJ-0191,Telematics Integration #191,Cloud Security,Hybrid,DXB-01,2024-04-29,2024-08-10,2024-08-08,115400,119354.3,7,2,5,Completed
+PRJ-0276,OmniChannel Integration #276,BI & Analytics,Agile Scrum,EDM-AUH-02,2024-04-08,2024-06-19,2024-06-25,202500,213079.2,4,1,5,Completed
+PRJ-0414,FleetPortal Rollout #414,Mobile App Feature,Agile Scrum,SHJ-01,2025-07-30,2025-10-03,2025-09-29,261900,261752.51,8,2,3,Completed
+PRJ-0424,EVCharging Phase II #424,Showroom Kiosk,Agile Scrum,RAK-01,2025-11-12,2026-02-19,2026-02-19,246400,249371.22,4,2,5,Completed
+PRJ-0418,Customer360 Sync #418,Legacy DMS Replacement,Waterfall,SHJ-01,2025-11-26,2026-06-22,2026-08-23,1250000,1829459.3,18,23,40,Completed
+PRJ-0246,WarrantyHub Phase II #246,ERP Core Migration,Waterfall,DXB-01,2024-10-14,2025-05-17,2025-07-24,1870600,2750476.17,18,27,37,Completed - Escalated
+PRJ-0203,SmartDealer Connector #203,CRM Integration,Hybrid,AUH-01,2024-09-27,2025-03-15,2025-04-08,448500,519497.05,14,11,23,Completed
+PRJ-0120,WarrantyHub Sync #120,Warehouse Automation,Hybrid,EDM-DXB-02,2024-08-26,2025-04-29,2025-08-03,1846200,2581418.93,22,26,50,Completed - Escalated
+PRJ-0302,Telematics Sync #302,Connected Car IoT,Hybrid,SHJ-01,2024-03-02,2024-08-29,2024-09-27,390200,455023.1,10,12,25,Completed
+PRJ-0273,EDW Phase II #273,Portal Enhancement,Waterfall,RAK-01,2025-02-04,2025-07-11,2025-08-06,795100,914811.82,14,7,18,Completed
+PRJ-0493,EDW Analytics #493,Cloud Security,Kanban,EDM-NTH-01,2025-10-18,2025-12-13,2025-12-12,297200,302345.14,7,2,3,Completed
+PRJ-0481,EVCharging Automation #481,BI & Analytics,Hybrid,DXB-01,2024-08-20,2024-10-30,2024-10-28,185300,181040.11,7,3,3,Completed
+PRJ-0188,FinanceAPI Upgrade #188,Cloud Security,Agile Scrum,EDM-NTH-02,2024-10-04,2024-11-29,2024-12-04,318900,312444.35,4,2,8,Completed
+PRJ-0193,WarrantyHub Integration #193,Connected Car IoT,Hybrid,AUH-01,2025-08-26,2025-12-22,2026-01-09,719800,862141.23,13,11,20,Completed
+PRJ-0349,ServiceBay Analytics #349,BI & Analytics,Agile Scrum,EDM-NTH-01,2025-05-06,2025-08-23,2025-08-23,280200,284897.7,7,2,4,Completed
+PRJ-0208,EVCharging Rollout #208,DMS API Gateway,Hybrid,EDM-DXB-02,2024-09-28,2025-03-20,2025-04-16,682300,808589.07,12,10,22,Completed
+PRJ-0285,FleetPortal Modernization #285,Showroom Kiosk,Kanban,EDM-NTH-01,2025-03-10,2025-05-13,2025-05-17,333800,333375.14,8,1,5,Completed
+PRJ-0141,WarrantyHub Gateway #141,CRM Integration,Agile Scrum,EDM-NTH-02,2024-10-21,2025-03-25,2025-04-27,607900,742838.23,11,12,23,Completed
+PRJ-0261,Customer360 Integration #261,Mobile App Feature,Agile Scrum,EDM-AUH-01,2025-07-06,2025-10-09,2025-10-06,270600,270544.99,4,1,4,Completed
+PRJ-0337,FleetPortal Integration #337,Enterprise Data Platform,Waterfall,RAK-01,2025-02-25,2025-10-03,2025-12-17,1571700,2213214.27,21,26,47,Completed
+PRJ-0142,FleetPortal Sync #142,Mobile App Feature,Hybrid,EDM-DXB-02,2024-10-14,2024-12-15,2024-12-14,161500,162587.21,4,1,5,Completed
+PRJ-0380,OmniChannel Sync #380,Showroom Kiosk,Agile Scrum,SHJ-01,2025-03-05,2025-04-30,2025-05-04,255300,262258.92,5,2,6,Completed
+PRJ-0239,WarrantyHub Connector #239,Legacy DMS Replacement,Waterfall,EDM-AUH-02,2024-02-21,2024-10-03,2024-12-04,1848400,2835469.51,21,22,50,Completed
+PRJ-0453,FinanceAPI Automation #453,Portal Enhancement,Hybrid,EDM-AUH-02,2024-12-11,2025-05-19,2025-06-20,460900,551189.87,11,14,15,Completed
+PRJ-0432,OmniChannel Automation #432,Mobile App Feature,Agile Scrum,EDM-NTH-01,2025-03-21,2025-06-07,2025-06-04,299900,293305.18,8,2,5,Completed
+PRJ-0011,FinanceAPI Gateway #011,CRM Integration,Waterfall,EDM-DXB-02,2025-02-10,2025-07-27,2025-08-16,524200,606822.42,13,11,22,Completed
+PRJ-0277,WarrantyHub Analytics #277,Connected Car IoT,Waterfall,EDM-NTH-01,2024-01-25,2024-07-28,2024-08-27,419200,478770.54,13,14,21,Completed
+PRJ-0467,Telematics Analytics #467,Legacy DMS Replacement,Waterfall,RAK-01,2025-09-06,2026-06-20,2026-09-09,1438200,2171857.93,22,27,45,Completed
+PRJ-0365,EDW Connector #365,BI & Analytics,Agile Scrum,EDM-NTH-02,2025-08-14,2025-09-30,2025-09-27,236900,228628.97,7,2,6,Completed
+PRJ-0218,FleetPortal Analytics #218,Showroom Kiosk,Kanban,EDM-NTH-01,2024-08-13,2024-11-29,2024-11-26,102400,104988.99,4,3,5,Completed
+PRJ-0181,EDW Automation #181,Mobile App Feature,Agile Scrum,EDM-AUH-02,2025-08-03,2025-10-03,2025-09-28,167400,164354.68,6,4,7,Completed
+PRJ-0456,OmniChannel Analytics #456,Showroom Kiosk,Kanban,EDM-NTH-02,2025-02-23,2025-06-10,2025-06-09,226200,230812.93,8,3,3,Completed
+PRJ-0326,EDW Automation #326,ERP Core Migration,Waterfall,RAK-01,2024-06-29,2025-04-22,2025-07-04,1256600,1849702.48,23,23,42,Completed
+PRJ-0494,FleetPortal Phase II #494,Connected Car IoT,Agile Scrum,EDM-AUH-01,2025-09-26,2026-01-28,2026-03-03,725700,846249.49,13,11,24,Completed
+PRJ-0282,FinanceAPI Analytics #282,Portal Enhancement,Agile Scrum,SHJ-01,2024-10-22,2025-03-05,2025-04-08,408900,471360.67,14,10,16,Completed
+PRJ-0450,SmartDealer Gateway #450,Legacy DMS Replacement,Waterfall,AUH-01,2025-03-05,2025-09-30,2025-12-24,1626400,2241302.73,20,28,54,Completed
+PRJ-0177,Showroom Rollout #177,BI & Analytics,Agile Scrum,EDM-DXB-02,2025-03-08,2025-06-09,2025-06-06,191400,191791.46,4,2,2,Completed
+PRJ-0520,FinanceAPI Modernization #520,Warehouse Automation,Waterfall,SHJ-01,2026-07-26,2027-05-06,,1249200,1024284.82,19,26,44,In Progress
+PRJ-0018,WarrantyHub Upgrade #018,ERP Core Migration,Waterfall,EDM-DXB-02,2024-08-12,2025-03-07,2025-05-22,1785700,2712926.47,22,29,52,Completed
+PRJ-0071,ServiceBay Upgrade #071,Mobile App Feature,Agile Scrum,SHJ-01,2025-04-10,2025-05-27,2025-05-25,231000,234723.87,5,3,5,Completed
+PRJ-0328,ServiceBay Connector #328,DMS API Gateway,Hybrid,SHJ-01,2025-05-25,2025-10-31,2025-12-05,472100,551511.66,14,14,17,Completed
+PRJ-0151,EDW Sync #151,Warehouse Automation,Hybrid,DXB-01,2024-04-25,2024-11-23,2025-01-28,949200,1406122.34,23,25,38,Completed
+PRJ-0271,FleetPortal Gateway #271,BI & Analytics,Agile Scrum,EDM-NTH-02,2024-05-02,2024-06-26,2024-07-02,307900,311457.61,4,0,6,Completed
+PRJ-0413,EDW Integration #413,Portal Enhancement,Hybrid,DXB-01,2024-06-07,2024-11-20,2024-12-10,648400,750691.42,13,12,19,Completed
+PRJ-0317,OmniChannel Upgrade #317,Portal Enhancement,Hybrid,AUH-01,2025-07-12,2025-12-18,2026-01-23,764500,923927.32,11,15,16,Completed
+PRJ-0352,SmartDealer Modernization #352,Cloud Security,Kanban,EDM-NTH-02,2025-10-02,2025-12-08,2025-12-14,319300,327386.09,8,2,7,Completed
+PRJ-0035,Showroom Upgrade #035,BI & Analytics,Kanban,EDM-NTH-01,2025-06-10,2025-09-23,2025-09-22,321000,340034.9,8,3,2,Completed
+PRJ-0298,Showroom Sync #298,Showroom Kiosk,Kanban,EDM-NTH-01,2024-04-19,2024-06-20,2024-06-21,320900,321254.28,6,3,5,Completed
+PRJ-0336,SmartDealer Connector #336,Cloud Security,Kanban,EDM-AUH-02,2025-11-11,2026-01-14,2026-01-17,175300,175586.11,7,3,7,Completed
+PRJ-0247,FleetPortal Integration #247,Enterprise Data Platform,Waterfall,AUH-01,2024-11-08,2025-08-26,2025-11-14,1476400,2301017.6,21,27,45,Completed
+PRJ-0225,WarrantyHub Upgrade #225,Legacy DMS Replacement,Waterfall,RAK-01,2024-03-31,2025-01-06,2025-03-24,1904500,2889915.64,24,21,39,Completed
+PRJ-0346,Customer360 Sync #346,Connected Car IoT,Agile Scrum,EDM-DXB-01,2024-02-18,2024-08-13,2024-09-16,369800,448464.7,11,13,21,Completed
+PRJ-0474,FinanceAPI Upgrade #474,Cloud Security,Agile Scrum,EDM-DXB-01,2024-09-24,2024-12-09,2024-12-04,165100,167869.9,6,2,7,Completed
+PRJ-0054,EDW Sync #054,BI & Analytics,Kanban,EDM-AUH-01,2025-08-12,2025-11-29,2025-11-26,104600,109246.3,4,3,3,Completed
+PRJ-0381,Telematics Automation #381,Warehouse Automation,Agile Scrum,EDM-DXB-02,2025-11-21,2026-08-20,2026-10-28,1596500,2345314.97,19,28,52,Completed
+PRJ-0209,Showroom Modernization #209,Cloud Security,Agile Scrum,DXB-01,2025-05-04,2025-07-09,2025-07-17,208500,209197.3,7,3,1,Completed
+PRJ-0425,FinanceAPI Analytics #425,Connected Car IoT,Hybrid,SHJ-01,2024-06-23,2024-11-29,2024-12-26,570000,667919.22,10,8,18,Completed
+PRJ-0041,PartsSupply Integration #041,Connected Car IoT,Waterfall,EDM-NTH-01,2025-03-05,2025-08-11,2025-09-09,452100,520973.54,12,13,17,Completed
+PRJ-0267,EVCharging Sync #267,Legacy DMS Replacement,Waterfall,EDM-DXB-02,2025-10-11,2026-05-31,2026-08-13,1255600,1892069.62,21,26,48,Completed - Escalated
+PRJ-0466,OmniChannel Gateway #466,Mobile App Feature,Hybrid,EDM-DXB-02,2024-06-01,2024-09-14,2024-09-14,255400,243327.14,8,2,2,Completed
+PRJ-0330,SmartDealer Modernization #330,Legacy DMS Replacement,Hybrid,EDM-NTH-01,2025-09-22,2026-04-06,2026-06-13,1836500,2699917.63,18,26,51,Completed - Escalated
+PRJ-0065,PartsSupply Upgrade #065,Portal Enhancement,Hybrid,SHJ-01,2024-03-22,2024-09-19,2024-10-16,493300,580053.64,12,14,18,Completed
+PRJ-0102,OmniChannel Sync #102,Legacy DMS Replacement,Waterfall,EDM-NTH-01,2025-03-10,2025-12-10,2026-02-15,977300,1326068.91,17,24,44,Completed - Escalated
+PRJ-0471,WarrantyHub Analytics #471,Legacy DMS Replacement,Waterfall,EDM-DXB-01,2024-12-15,2025-09-01,2025-11-01,1342800,2109649.82,21,25,49,Completed
+PRJ-0031,Customer360 Integration #031,Showroom Kiosk,Hybrid,EDM-NTH-01,2024-04-03,2024-05-27,2024-05-27,123500,122635.98,6,2,0,Completed
+PRJ-0194,Telematics Rollout #194,ERP Core Migration,Waterfall,EDM-AUH-01,2024-11-28,2025-07-30,2025-09-28,1208900,1805670.02,21,24,49,Completed
+PRJ-0284,SmartDealer Integration #284,BI & Analytics,Agile Scrum,EDM-NTH-02,2025-10-04,2026-01-20,2026-01-20,256800,261808.45,5,1,4,Completed
+PRJ-0121,PartsSupply Sync #121,Showroom Kiosk,Kanban,EDM-DXB-01,2025-03-01,2025-04-23,2025-05-03,198500,198855.5,8,2,6,Completed
+PRJ-0235,Showroom Modernization #235,BI & Analytics,Hybrid,EDM-AUH-02,2025-09-19,2026-01-06,2026-01-03,301500,295495.29,7,3,7,Completed
+PRJ-0421,Customer360 Upgrade #421,Connected Car IoT,Hybrid,DXB-01,2025-08-21,2026-02-02,2026-03-02,494800,572735.12,13,10,21,Completed
+PRJ-0374,WarrantyHub Analytics #374,BI & Analytics,Hybrid,AUH-01,2024-11-25,2025-02-11,2025-02-07,122900,124498.43,6,0,6,Completed
+PRJ-0321,EDW Rollout #321,Enterprise Data Platform,Waterfall,EDM-AUH-02,2024-05-15,2024-12-31,2025-03-14,1516000,2289438.68,18,22,46,Completed
+PRJ-0205,Customer360 Analytics #205,Connected Car IoT,Agile Scrum,EDM-AUH-01,2024-08-13,2024-12-29,2025-01-31,396800,455276.58,14,11,20,Completed
+PRJ-0322,EDW Gateway #322,Enterprise Data Platform,Hybrid,EDM-NTH-02,2024-11-06,2025-05-20,2025-08-01,1469700,2301838.49,21,27,49,Completed
+PRJ-0403,PartsSupply Gateway #403,Cloud Security,Agile Scrum,AUH-01,2024-12-17,2025-02-26,2025-02-23,113900,111787.15,5,1,4,Completed
+PRJ-0117,Showroom Automation #117,Cloud Security,Agile Scrum,EDM-NTH-02,2024-09-21,2024-12-15,2024-12-18,317600,323548.04,4,2,3,Completed
+PRJ-0053,PartsSupply Phase II #053,Legacy DMS Replacement,Waterfall,DXB-01,2024-12-03,2025-08-31,2025-11-28,1883700,2798835.17,20,25,40,Completed
+PRJ-0186,EDW Gateway #186,Mobile App Feature,Agile Scrum,EDM-DXB-01,2024-05-14,2024-06-29,2024-07-02,120200,118941.1,4,1,2,Completed
+PRJ-0047,OmniChannel Integration #047,BI & Analytics,Kanban,EDM-DXB-02,2025-03-17,2025-06-21,2025-06-26,132900,136008.02,8,2,2,Completed
+PRJ-0315,EVCharging Modernization #315,CRM Integration,Agile Scrum,DXB-01,2025-04-19,2025-10-15,2025-11-10,679900,791506.72,11,12,20,Completed
+PRJ-0320,Showroom Integration #320,Connected Car IoT,Hybrid,DXB-01,2024-07-29,2025-02-01,2025-03-07,626800,737378.4,13,10,13,Completed
+PRJ-0114,FleetPortal Connector #114,Warehouse Automation,Waterfall,EDM-AUH-02,2025-01-01,2025-08-07,2025-10-17,1745600,2623399.98,20,23,54,Completed
+PRJ-0316,Telematics Integration #316,Warehouse Automation,Waterfall,EDM-NTH-01,2024-08-11,2025-03-16,2025-06-02,1825000,2697797.99,20,28,49,Completed
+PRJ-0250,PartsSupply Gateway #250,DMS API Gateway,Agile Scrum,EDM-AUH-01,2025-02-21,2025-08-29,2025-09-24,401100,480366.09,11,13,23,Completed
+PRJ-0296,OmniChannel Sync #296,Enterprise Data Platform,Hybrid,SHJ-01,2025-09-02,2026-03-21,2026-05-24,999100,1528032.74,19,29,48,Completed - Escalated
+PRJ-0342,EDW Rollout #342,DMS API Gateway,Hybrid,SHJ-01,2024-07-17,2024-12-04,2024-12-27,401300,477239.29,10,9,23,Completed
+PRJ-0350,OmniChannel Gateway #350,Cloud Security,Agile Scrum,EDM-AUH-01,2024-01-17,2024-04-09,2024-04-10,255900,261701.04,8,1,4,Completed
+PRJ-0341,Showroom Sync #341,Mobile App Feature,Agile Scrum,SHJ-01,2025-06-22,2025-10-02,2025-09-30,149300,153085.72,6,3,3,Completed
+PRJ-0319,SmartDealer Modernization #319,Portal Enhancement,Agile Scrum,SHJ-01,2024-11-04,2025-05-01,2025-05-28,462000,536669.2,12,13,18,Completed
+PRJ-0006,SmartDealer Automation #006,Mobile App Feature,Agile Scrum,EDM-NTH-02,2024-03-16,2024-06-08,2024-06-13,101700,102345.94,7,3,2,Completed
+PRJ-0268,Customer360 Analytics #268,Mobile App Feature,Agile Scrum,EDM-DXB-01,2024-09-11,2024-11-23,2024-11-20,163900,170014.8,4,4,4,Completed
+PRJ-0147,FinanceAPI Automation #147,BI & Analytics,Kanban,EDM-AUH-02,2025-02-06,2025-05-09,2025-05-11,288600,295668.2,7,2,5,Completed
+PRJ-0049,WarrantyHub Rollout #049,Cloud Security,Kanban,EDM-NTH-02,2024-03-10,2024-06-07,2024-06-09,291800,294089.03,7,2,5,Completed
+PRJ-0154,SmartDealer Modernization #154,Cloud Security,Agile Scrum,RAK-01,2025-02-18,2025-05-18,2025-05-25,118200,121076.16,7,3,3,Completed
+PRJ-0498,Telematics Upgrade #498,Mobile App Feature,Kanban,EDM-NTH-01,2026-06-26,2026-09-02,,275700,211640.99,4,4,1,In Progress
+PRJ-0264,FinanceAPI Gateway #264,DMS API Gateway,Hybrid,EDM-AUH-01,2024-10-31,2025-04-22,2025-05-21,477600,570430.38,12,11,19,Completed
+PRJ-0301,Customer360 Phase II #301,Warehouse Automation,Waterfall,EDM-NTH-01,2025-10-05,2026-07-17,2026-09-24,1916600,3017202.13,19,27,43,Completed
+PRJ-0364,FinanceAPI Modernization #364,DMS API Gateway,Hybrid,SHJ-01,2025-07-31,2025-11-26,2025-12-21,812500,936161.32,11,14,18,Completed
+PRJ-0219,ServiceBay Connector #219,Portal Enhancement,Agile Scrum,EDM-AUH-01,2025-07-21,2026-01-16,2026-02-09,429300,523877.19,14,10,19,Completed
+PRJ-0175,WarrantyHub Modernization #175,Cloud Security,Kanban,EDM-NTH-01,2024-08-17,2024-11-02,2024-11-01,222800,219607.77,6,1,5,Completed
+PRJ-0299,EDW Sync #299,Mobile App Feature,Hybrid,EDM-AUH-01,2025-11-14,2026-01-22,2026-01-24,310400,313995.15,8,1,5,Completed
+PRJ-0283,Customer360 Rollout #283,Mobile App Feature,Agile Scrum,SHJ-01,2024-10-22,2025-02-09,2025-02-15,109200,112593.18,4,1,6,Completed
+PRJ-0385,FinanceAPI Connector #385,BI & Analytics,Hybrid,RAK-01,2024-07-08,2024-10-17,2024-10-17,338500,345312.32,8,2,4,Completed
+PRJ-0411,SmartDealer Connector #411,Mobile App Feature,Agile Scrum,EDM-AUH-02,2024-02-19,2024-04-26,2024-04-29,330800,341332.4,4,4,3,Completed
+PRJ-0305,EDW Integration #305,ERP Core Migration,Waterfall,DXB-01,2025-03-25,2025-10-21,2026-01-18,1533700,2324140.3,20,26,40,Completed
+PRJ-0289,Telematics Rollout #289,DMS API Gateway,Hybrid,EDM-AUH-01,2024-02-27,2024-08-11,2024-09-23,745100,880221.61,12,13,22,Completed
+PRJ-0105,FinanceAPI Integration #105,Portal Enhancement,Agile Scrum,AUH-01,2025-10-04,2026-03-03,2026-03-27,502300,615793.02,11,9,22,Completed
+PRJ-0108,Customer360 Upgrade #108,Connected Car IoT,Waterfall,EDM-DXB-02,2024-09-29,2025-03-16,2025-04-22,372500,428943.17,13,12,19,Completed
+PRJ-0061,PartsSupply Sync #061,Warehouse Automation,Waterfall,RAK-01,2025-06-13,2026-02-15,2026-05-09,1406600,2015598.27,24,24,39,Completed
+PRJ-0015,EVCharging Automation #015,DMS API Gateway,Agile Scrum,DXB-01,2024-07-13,2024-11-11,2024-12-14,449000,543811.98,12,10,15,Completed
+PRJ-0200,SmartDealer Connector #200,Cloud Security,Agile Scrum,EDM-NTH-02,2024-02-06,2024-05-16,2024-05-22,177200,183535,7,2,7,Completed
+PRJ-0132,PartsSupply Automation #132,CRM Integration,Hybrid,EDM-AUH-01,2025-06-04,2025-11-05,2025-11-30,771100,913737.62,14,7,21,Completed
+PRJ-0486,Customer360 Modernization #486,Enterprise Data Platform,Waterfall,DXB-01,2024-02-14,2024-08-29,2024-11-01,970900,1469870.59,22,27,49,Completed - Escalated
+PRJ-0039,FinanceAPI Upgrade #039,Mobile App Feature,Agile Scrum,EDM-AUH-02,2025-07-22,2025-10-20,2025-10-19,242500,250937.62,4,2,6,Completed
+PRJ-0113,PartsSupply Rollout #113,Warehouse Automation,Waterfall,EDM-AUH-02,2024-04-11,2024-11-08,2025-01-20,1334600,2064306.5,20,25,54,Completed
+PRJ-0503,Customer360 Phase II #503,Warehouse Automation,Hybrid,EDM-DXB-02,2026-10-07,2027-07-21,,1627300,1391975.8,17,27,39,In Progress
+PRJ-0335,SmartDealer Gateway #335,CRM Integration,Hybrid,AUH-01,2024-06-04,2024-10-01,2024-10-23,590100,715297.85,11,9,22,Completed
+PRJ-0416,FinanceAPI Rollout #416,Portal Enhancement,Hybrid,RAK-01,2024-05-25,2024-11-30,2024-12-26,463300,558077.44,13,13,23,Completed
+PRJ-0101,OmniChannel Gateway #101,DMS API Gateway,Hybrid,AUH-01,2025-05-06,2025-09-20,2025-10-18,766500,955412.95,11,12,16,Completed
+PRJ-0057,FleetPortal Modernization #057,Warehouse Automation,Waterfall,EDM-DXB-01,2024-05-18,2024-12-14,2025-02-21,1656700,2438328.7,17,32,44,Completed
+PRJ-0502,SmartDealer Rollout #502,Cloud Security,Agile Scrum,SHJ-01,2026-08-21,2026-10-23,,263700,206883.67,5,0,8,In Progress
+PRJ-0510,Showroom Gateway #510,Mobile App Feature,Agile Scrum,EDM-AUH-01,2026-07-08,2026-10-10,,261600,169064.35,4,1,2,In Progress
+PRJ-0420,Showroom Modernization #420,Warehouse Automation,Hybrid,EDM-AUH-02,2025-06-28,2026-04-09,2026-06-25,1118900,1677333.27,24,19,46,Completed
+PRJ-0263,Showroom Connector #263,CRM Integration,Hybrid,EDM-AUH-01,2025-04-08,2025-08-06,2025-09-05,710400,862546.9,11,13,21,Completed
+PRJ-0119,Showroom Automation #119,Portal Enhancement,Waterfall,EDM-DXB-01,2024-11-16,2025-05-19,2025-06-15,504000,621749.74,14,15,19,Completed
+PRJ-0448,PartsSupply Connector #448,Enterprise Data Platform,Waterfall,EDM-AUH-02,2025-07-23,2026-04-01,2026-06-22,1525600,2411836.89,17,27,50,Completed - Escalated
+PRJ-0512,FleetPortal Automation #512,Connected Car IoT,Agile Scrum,EDM-AUH-02,2026-07-11,2026-12-29,,654300,419666.46,11,7,20,In Progress
+PRJ-0434,EVCharging Integration #434,Warehouse Automation,Hybrid,EDM-NTH-01,2024-08-18,2025-03-05,2025-05-14,1542800,2370147.89,20,23,49,Completed
+PRJ-0173,Telematics Sync #173,Warehouse Automation,Hybrid,EDM-AUH-02,2025-08-12,2026-04-18,2026-06-25,1051900,1506083.46,23,22,43,Completed
+PRJ-0387,OmniChannel Sync #387,Portal Enhancement,Agile Scrum,EDM-AUH-02,2025-12-21,2026-05-31,2026-07-01,516800,613755.79,13,12,19,Completed
+PRJ-0213,FinanceAPI Analytics #213,Connected Car IoT,Hybrid,DXB-01,2024-06-07,2024-11-01,2024-12-04,437700,536167.38,13,13,18,Completed
+PRJ-0116,FinanceAPI Analytics #116,Connected Car IoT,Waterfall,SHJ-01,2025-06-04,2025-11-01,2025-11-25,398900,486165.05,13,10,20,Completed
+PRJ-0373,FleetPortal Gateway #373,ERP Core Migration,Hybrid,EDM-NTH-02,2024-11-29,2025-06-17,2025-09-06,1880500,2932796.66,20,18,40,Completed
+PRJ-0090,PartsSupply Sync #090,BI & Analytics,Hybrid,EDM-AUH-01,2025-09-25,2025-11-19,2025-11-20,326900,336025.91,8,4,2,Completed
+PRJ-0046,EVCharging Analytics #046,CRM Integration,Hybrid,EDM-DXB-01,2024-07-02,2024-12-20,2025-01-08,674700,788542.73,13,14,21,Completed
+PRJ-0179,OmniChannel Connector #179,DMS API Gateway,Agile Scrum,AUH-01,2025-03-14,2025-07-24,2025-08-23,758000,926136.34,14,10,22,Completed
+PRJ-0115,ServiceBay Rollout #115,Connected Car IoT,Agile Scrum,EDM-NTH-02,2025-10-24,2026-03-20,2026-04-02,812900,944365.81,13,10,13,Completed
+PRJ-0240,Showroom Analytics #240,Connected Car IoT,Hybrid,EDM-DXB-01,2024-03-29,2024-10-01,2024-10-30,739500,844874.05,13,11,17,Completed
+PRJ-0077,ServiceBay Connector #077,Mobile App Feature,Agile Scrum,EDM-DXB-01,2024-05-27,2024-09-02,2024-09-08,277100,280058.32,5,2,3,Completed
+PRJ-0460,Telematics Upgrade #460,CRM Integration,Hybrid,EDM-NTH-01,2025-09-04,2026-03-06,2026-03-30,511800,619365.79,11,14,17,Completed
+PRJ-0217,ServiceBay Phase II #217,Cloud Security,Kanban,EDM-NTH-01,2024-07-29,2024-10-06,2024-09-30,279900,286525.53,7,1,5,Completed
+PRJ-0435,FleetPortal Connector #435,CRM Integration,Hybrid,DXB-01,2025-02-25,2025-07-18,2025-08-20,607300,735368.49,13,11,18,Completed
+PRJ-0443,Telematics Automation #443,BI & Analytics,Kanban,EDM-AUH-02,2024-03-26,2024-05-16,2024-05-19,132400,133566.8,4,0,5,Completed
+PRJ-0331,FinanceAPI Sync #331,DMS API Gateway,Hybrid,SHJ-01,2025-03-11,2025-07-17,2025-08-20,440800,516909.6,12,13,17,Completed
+PRJ-0234,ServiceBay Phase II #234,Portal Enhancement,Agile Scrum,SHJ-01,2024-05-06,2024-09-19,2024-10-20,624600,768461.47,11,11,21,Completed
+PRJ-0226,EDW Connector #226,Showroom Kiosk,Agile Scrum,EDM-DXB-01,2024-08-01,2024-11-15,2024-11-15,240000,239542.37,7,2,5,Completed
+PRJ-0180,Showroom Upgrade #180,Cloud Security,Agile Scrum,AUH-01,2025-11-07,2026-02-20,2026-02-17,290900,287805.96,8,2,3,Completed
+PRJ-0287,FleetPortal Modernization #287,ERP Core Migration,Waterfall,EDM-DXB-01,2024-11-14,2025-07-09,2025-09-14,1625700,2427702.87,18,25,44,Completed
+PRJ-0176,Customer360 Sync #176,DMS API Gateway,Hybrid,EDM-AUH-01,2025-06-04,2025-11-21,2025-12-17,677600,814878.75,10,12,14,Completed
+PRJ-0516,WarrantyHub Integration #516,Connected Car IoT,Hybrid,SHJ-01,2026-07-13,2026-12-14,,609200,372095.63,13,8,15,In Progress
+PRJ-0312,PartsSupply Connector #312,DMS API Gateway,Agile Scrum,EDM-DXB-01,2025-09-01,2026-02-15,2026-03-19,767600,912274.99,10,16,20,Completed
+PRJ-0145,ServiceBay Modernization #145,BI & Analytics,Agile Scrum,EDM-DXB-01,2024-05-10,2024-08-08,2024-08-07,298200,301857.24,5,2,4,Completed
+PRJ-0032,PartsSupply Connector #032,Showroom Kiosk,Agile Scrum,AUH-01,2025-09-17,2025-11-13,2025-11-16,158700,163530.7,8,3,6,Completed
+PRJ-0256,OmniChannel Upgrade #256,Mobile App Feature,Agile Scrum,RAK-01,2025-01-22,2025-03-29,2025-04-02,290400,289769.25,6,2,4,Completed
+PRJ-0257,OmniChannel Upgrade #257,Cloud Security,Agile Scrum,EDM-DXB-02,2025-11-25,2026-02-14,2026-02-14,200700,203835.43,7,1,4,Completed
+PRJ-0100,EDW Connector #100,Cloud Security,Kanban,RAK-01,2025-04-05,2025-05-21,2025-05-25,318100,303181.82,5,2,5,Completed
+PRJ-0478,WarrantyHub Rollout #478,Showroom Kiosk,Agile Scrum,EDM-AUH-01,2024-04-09,2024-07-21,2024-07-14,123200,124332.97,4,2,1,Completed
+PRJ-0490,ServiceBay Sync #490,Showroom Kiosk,Agile Scrum,SHJ-01,2024-07-05,2024-09-13,2024-09-13,252100,251483.87,5,2,4,Completed
+PRJ-0099,Customer360 Upgrade #099,BI & Analytics,Agile Scrum,RAK-01,2025-12-22,2026-03-25,2026-03-27,122500,126210.86,5,2,6,Completed
+PRJ-0482,SmartDealer Analytics #482,Cloud Security,Hybrid,EDM-NTH-01,2024-08-08,2024-10-12,2024-10-08,154700,155477.96,6,1,6,Completed
+PRJ-0338,SmartDealer Analytics #338,Mobile App Feature,Agile Scrum,EDM-NTH-01,2025-07-08,2025-09-11,2025-09-09,202500,197299.32,8,4,6,Completed
+PRJ-0040,FinanceAPI Modernization #040,Showroom Kiosk,Kanban,EDM-AUH-02,2025-07-30,2025-10-06,2025-10-04,262300,276712.74,7,3,3,Completed
+PRJ-0028,PartsSupply Connector #028,Cloud Security,Kanban,EDM-NTH-02,2024-03-06,2024-06-16,2024-06-17,301800,312028.83,7,2,4,Completed
+PRJ-0212,EVCharging Upgrade #212,Portal Enhancement,Hybrid,EDM-DXB-01,2024-02-16,2024-06-21,2024-07-22,729200,886559.31,10,16,25,Completed
+PRJ-0080,FinanceAPI Rollout #080,ERP Core Migration,Waterfall,EDM-AUH-02,2025-04-15,2025-11-24,2026-02-11,1917000,2773227.76,24,25,43,Completed
+PRJ-0206,WarrantyHub Analytics #206,DMS API Gateway,Agile Scrum,EDM-AUH-02,2024-01-29,2024-07-23,2024-08-07,563100,671637.15,12,13,18,Completed
+PRJ-0214,Customer360 Phase II #214,Legacy DMS Replacement,Waterfall,EDM-DXB-01,2025-08-14,2026-05-22,2026-08-02,939300,1330983,18,30,53,Completed
+PRJ-0137,WarrantyHub Modernization #137,Mobile App Feature,Hybrid,RAK-01,2024-06-11,2024-09-18,2024-09-17,106100,108485.1,4,2,5,Completed
+PRJ-0013,OmniChannel Sync #013,Cloud Security,Agile Scrum,EDM-DXB-02,2025-01-04,2025-04-18,2025-04-15,174100,179023.33,8,2,5,Completed
+PRJ-0149,Showroom Upgrade #149,Portal Enhancement,Hybrid,EDM-AUH-01,2024-12-12,2025-06-06,2025-07-07,577400,720537.1,12,13,20,Completed
+PRJ-0055,Showroom Automation #055,Cloud Security,Hybrid,EDM-DXB-02,2025-02-10,2025-05-02,2025-05-03,154300,150745.08,4,3,5,Completed
+PRJ-0174,FleetPortal Connector #174,Portal Enhancement,Hybrid,RAK-01,2024-04-16,2024-08-11,2024-09-01,411300,453696.87,13,12,18,Completed
+PRJ-0415,OmniChannel Connector #415,ERP Core Migration,Waterfall,SHJ-01,2024-11-12,2025-07-16,2025-09-25,1698300,2461527.01,20,26,46,Completed
+PRJ-0171,PartsSupply Automation #171,Showroom Kiosk,Kanban,EDM-DXB-02,2025-12-29,2026-02-21,2026-02-23,282600,291802.05,6,3,3,Completed
+PRJ-0262,WarrantyHub Sync #262,Showroom Kiosk,Agile Scrum,SHJ-01,2025-09-26,2025-12-21,2025-12-25,312300,310044.35,7,3,0,Completed
+PRJ-0275,FinanceAPI Rollout #275,ERP Core Migration,Hybrid,DXB-01,2024-06-14,2024-12-31,2025-03-22,988800,1543430.6,21,21,44,Completed
+PRJ-0004,SmartDealer Analytics #004,Connected Car IoT,Hybrid,EDM-DXB-01,2025-11-30,2026-04-26,2026-05-15,810600,1013323.8,12,12,21,Completed
+PRJ-0408,FleetPortal Connector #408,Mobile App Feature,Agile Scrum,SHJ-01,2025-10-07,2025-11-25,2025-11-24,141800,145914.07,6,3,5,Completed
+PRJ-0473,Showroom Analytics #473,Cloud Security,Kanban,DXB-01,2025-05-11,2025-08-21,2025-08-24,209500,212154.95,4,1,6,Completed
+PRJ-0310,Telematics Phase II #310,Warehouse Automation,Waterfall,EDM-AUH-02,2024-08-18,2025-04-04,2025-06-25,999200,1538237.19,20,25,48,Completed
+PRJ-0069,OmniChannel Rollout #069,ERP Core Migration,Waterfall,RAK-01,2024-11-14,2025-06-01,2025-08-07,1358000,2023650.25,22,24,50,Completed - Escalated
+PRJ-0182,PartsSupply Analytics #182,Cloud Security,Agile Scrum,EDM-NTH-01,2025-05-02,2025-07-15,2025-07-15,258900,281425.78,5,4,6,Completed
+PRJ-0359,WarrantyHub Integration #359,Enterprise Data Platform,Waterfall,EDM-NTH-02,2024-07-06,2025-03-27,2025-06-23,948100,1450660.02,18,27,46,Completed
+PRJ-0422,SmartDealer Connector #422,ERP Core Migration,Waterfall,DXB-01,2024-04-11,2024-11-23,2025-02-10,948900,1494783.37,22,27,49,Completed
+PRJ-0081,ServiceBay Modernization #081,Showroom Kiosk,Agile Scrum,EDM-AUH-01,2024-03-05,2024-06-17,2024-06-15,156800,153857.2,4,3,7,Completed
+PRJ-0016,Showroom Upgrade #016,Portal Enhancement,Agile Scrum,EDM-DXB-02,2025-09-02,2026-02-28,2026-03-31,805300,959827.24,11,12,16,Completed
+PRJ-0464,PartsSupply Phase II #464,Legacy DMS Replacement,Waterfall,EDM-DXB-02,2024-06-14,2025-02-11,2025-04-27,1731900,2575674.62,20,25,38,Completed
+PRJ-0505,Showroom Gateway #505,Connected Car IoT,Hybrid,EDM-AUH-02,2026-08-10,2026-12-29,,596900,484569.85,11,13,21,In Progress
+PRJ-0104,WarrantyHub Integration #104,BI & Analytics,Hybrid,AUH-01,2024-01-28,2024-04-14,2024-04-16,202000,203245.24,7,2,2,Completed
+PRJ-0325,OmniChannel Automation #325,Warehouse Automation,Waterfall,EDM-AUH-01,2024-04-25,2024-11-10,2025-01-22,1213200,1797480.65,23,28,41,Completed
+PRJ-0480,WarrantyHub Automation #480,CRM Integration,Hybrid,EDM-AUH-02,2024-05-05,2024-10-20,2024-11-18,804800,999491.05,11,10,19,Completed
+PRJ-0511,SmartDealer Upgrade #511,Showroom Kiosk,Kanban,EDM-AUH-01,2026-08-28,2026-12-07,,278900,208700.26,4,2,3,In Progress
+PRJ-0238,FleetPortal Upgrade #238,BI & Analytics,Agile Scrum,EDM-NTH-02,2025-08-27,2025-11-24,2025-11-27,128300,131634.91,4,4,7,Completed
+PRJ-0126,FleetPortal Automation #126,Portal Enhancement,Hybrid,EDM-AUH-01,2025-05-19,2025-11-17,2025-12-17,501200,606130.18,12,10,18,Completed
+PRJ-0396,Showroom Sync #396,Connected Car IoT,Hybrid,DXB-01,2024-07-10,2024-11-28,2024-12-28,455200,542560.47,13,9,20,Completed
+PRJ-0463,PartsSupply Modernization #463,Warehouse Automation,Waterfall,DXB-01,2025-12-30,2026-08-15,2026-10-23,1266000,1991456.76,17,24,40,Completed
+PRJ-0058,EDW Rollout #058,DMS API Gateway,Hybrid,EDM-AUH-01,2025-08-19,2026-01-23,2026-02-19,492700,573672.91,11,10,22,Completed
+PRJ-0293,SmartDealer Automation #293,Mobile App Feature,Agile Scrum,EDM-AUH-02,2024-04-30,2024-07-20,2024-07-16,324900,346099.49,4,2,7,Completed
+PRJ-0323,SmartDealer Sync #323,ERP Core Migration,Hybrid,EDM-AUH-01,2024-09-28,2025-06-25,2025-09-22,995200,1445785.56,17,28,48,Completed
+PRJ-0140,FinanceAPI Modernization #140,Cloud Security,Kanban,EDM-AUH-01,2025-09-29,2026-01-05,2026-01-05,127100,131229.87,7,1,9,Completed
+PRJ-0068,Customer360 Rollout #068,Showroom Kiosk,Agile Scrum,SHJ-01,2025-02-07,2025-04-11,2025-04-11,260900,265028.64,4,0,7,Completed
+PRJ-0009,WarrantyHub Integration #009,BI & Analytics,Kanban,EDM-AUH-01,2025-12-18,2026-03-31,2026-04-02,268300,273462.88,8,2,5,Completed
+PRJ-0029,Customer360 Connector #029,Showroom Kiosk,Hybrid,DXB-01,2024-06-09,2024-09-14,2024-09-13,111700,110965.59,5,2,8,Completed
+PRJ-0064,Customer360 Upgrade #064,ERP Core Migration,Waterfall,DXB-01,2025-07-29,2026-02-24,2026-04-28,1667000,2548102.34,24,22,51,Completed
+PRJ-0431,WarrantyHub Analytics #431,Cloud Security,Agile Scrum,RAK-01,2024-12-13,2025-03-01,2025-03-05,174700,170578.82,8,2,5,Completed
+PRJ-0089,WarrantyHub Sync #089,Legacy DMS Replacement,Hybrid,RAK-01,2024-11-13,2025-08-16,2025-10-10,1786500,2553899.72,22,24,37,Completed - Escalated
+PRJ-0231,EVCharging Analytics #231,Mobile App Feature,Hybrid,EDM-DXB-02,2025-06-26,2025-09-26,2025-10-02,263700,252825.97,5,4,6,Completed
+PRJ-0170,ServiceBay Gateway #170,Cloud Security,Agile Scrum,EDM-AUH-01,2025-05-24,2025-08-10,2025-08-10,113000,113842.8,5,1,3,Completed
+PRJ-0332,EVCharging Sync #332,Portal Enhancement,Hybrid,EDM-AUH-01,2024-07-09,2025-01-14,2025-02-13,779600,942251.15,14,14,21,Completed
+PRJ-0007,FleetPortal Upgrade #007,BI & Analytics,Agile Scrum,AUH-01,2025-08-31,2025-12-13,2025-12-09,330000,345012.41,5,1,4,Completed
+PRJ-0458,WarrantyHub Modernization #458,Portal Enhancement,Agile Scrum,EDM-DXB-01,2024-03-20,2024-08-12,2024-09-15,702200,822046.45,11,12,20,Completed
+PRJ-0073,EDW Connector #073,Portal Enhancement,Agile Scrum,EDM-AUH-01,2025-11-16,2026-05-04,2026-05-26,430200,512537.65,11,12,19,Completed
+PRJ-0506,WarrantyHub Phase II #506,DMS API Gateway,Agile Scrum,AUH-01,2026-06-23,2026-11-11,,397400,265096.43,13,9,20,In Progress
+PRJ-0109,EDW Sync #109,Portal Enhancement,Hybrid,EDM-DXB-01,2024-11-21,2025-04-18,2025-05-21,688300,837850.91,13,11,17,Completed
+PRJ-0483,FleetPortal Upgrade #483,DMS API Gateway,Hybrid,EDM-DXB-02,2024-09-12,2025-02-20,2025-03-21,524600,626002.29,11,10,20,Completed
+PRJ-0419,EDW Analytics #419,Showroom Kiosk,Kanban,EDM-AUH-02,2024-08-20,2024-11-19,2024-11-22,224800,213874.61,8,3,3,Completed
+PRJ-0518,PartsSupply Gateway #518,CRM Integration,Agile Scrum,EDM-AUH-01,2026-10-22,2027-02-17,,721400,561753.25,11,12,17,In Progress
+PRJ-0360,SmartDealer Connector #360,Cloud Security,Kanban,DXB-01,2025-07-13,2025-09-23,2025-09-24,114900,119746.02,6,2,3,Completed
+PRJ-0210,Telematics Analytics #210,Warehouse Automation,Agile Scrum,EDM-AUH-02,2024-07-02,2025-01-29,2025-04-16,887000,1300483.9,23,29,58,Completed
+PRJ-0078,FinanceAPI Sync #078,Portal Enhancement,Waterfall,EDM-AUH-02,2025-12-11,2026-04-12,2026-05-10,522500,643939.41,13,11,17,Completed
+PRJ-0363,ServiceBay Analytics #363,DMS API Gateway,Agile Scrum,EDM-NTH-02,2024-02-14,2024-07-28,2024-08-28,387800,460850.47,10,13,20,Completed
+PRJ-0215,EVCharging Integration #215,BI & Analytics,Agile Scrum,EDM-DXB-01,2025-01-02,2025-04-08,2025-04-08,222700,223460.36,6,1,4,Completed
+PRJ-0044,OmniChannel Phase II #044,CRM Integration,Hybrid,EDM-AUH-01,2024-01-31,2024-07-23,2024-08-29,448400,524216.48,12,11,23,Completed
+PRJ-0470,SmartDealer Gateway #470,Cloud Security,Agile Scrum,RAK-01,2024-12-04,2025-03-19,2025-03-14,105700,108729.49,8,3,9,Completed
+PRJ-0379,ServiceBay Phase II #379,Showroom Kiosk,Agile Scrum,EDM-DXB-02,2024-01-18,2024-04-18,2024-04-17,184100,182661.33,7,2,7,Completed
+PRJ-0454,EVCharging Sync #454,BI & Analytics,Hybrid,EDM-DXB-01,2024-05-09,2024-08-01,2024-08-03,226200,227212.55,8,1,3,Completed
+PRJ-0307,EDW Integration #307,Portal Enhancement,Hybrid,EDM-AUH-01,2024-04-07,2024-09-20,2024-10-21,564000,646287.1,13,9,20,Completed
+PRJ-0146,EDW Analytics #146,Portal Enhancement,Agile Scrum,EDM-AUH-02,2024-02-17,2024-07-23,2024-08-14,807100,960409.66,13,12,19,Completed
+PRJ-0308,Telematics Modernization #308,Cloud Security,Kanban,RAK-01,2025-10-21,2025-12-19,2025-12-27,143700,156239.67,4,2,3,Completed
+PRJ-0048,WarrantyHub Upgrade #048,Showroom Kiosk,Agile Scrum,EDM-DXB-01,2024-11-16,2025-02-07,2025-02-07,246700,250898.81,8,3,2,Completed
+PRJ-0515,EVCharging Modernization #515,DMS API Gateway,Waterfall,RAK-01,2026-08-13,2027-01-23,,680100,604977.48,11,9,19,In Progress
+PRJ-0222,Telematics Sync #222,Portal Enhancement,Waterfall,RAK-01,2024-11-11,2025-03-22,2025-04-12,370200,428838.36,13,9,20,Completed
+PRJ-0076,Showroom Automation #076,DMS API Gateway,Hybrid,AUH-01,2024-09-20,2025-02-14,2025-03-15,680000,834350.51,11,13,24,Completed
+PRJ-0087,EVCharging Rollout #087,Mobile App Feature,Kanban,RAK-01,2024-01-13,2024-05-02,2024-05-02,327400,340845.55,7,1,3,Completed
+PRJ-0010,ServiceBay Rollout #010,Portal Enhancement,Waterfall,SHJ-01,2025-10-24,2026-04-21,2026-05-21,497100,612592.9,14,10,9,Completed
+PRJ-0139,Customer360 Gateway #139,Cloud Security,Agile Scrum,DXB-01,2024-11-13,2025-01-29,2025-02-05,266000,263168.93,6,2,5,Completed
+PRJ-0406,Telematics Sync #406,Mobile App Feature,Agile Scrum,EDM-AUH-02,2024-03-31,2024-05-26,2024-05-24,298400,296162.4,6,2,1,Completed
+PRJ-0306,Customer360 Gateway #306,BI & Analytics,Agile Scrum,EDM-DXB-02,2025-02-23,2025-05-21,2025-05-19,269800,285129.9,5,2,4,Completed
+PRJ-0092,EVCharging Integration #092,Mobile App Feature,Agile Scrum,EDM-DXB-02,2024-12-04,2025-01-19,2025-01-24,172600,168567.37,5,0,5,Completed
+PRJ-0123,FleetPortal Integration #123,Enterprise Data Platform,Waterfall,EDM-AUH-02,2024-05-25,2024-12-16,2025-03-05,931500,1339314.4,22,29,47,Completed
+PRJ-0129,EDW Sync #129,Mobile App Feature,Agile Scrum,EDM-DXB-02,2024-11-05,2024-12-31,2024-12-29,113100,111869.88,4,2,4,Completed
+PRJ-0178,PartsSupply Automation #178,Showroom Kiosk,Agile Scrum,EDM-AUH-01,2025-08-21,2025-12-01,2025-11-27,201700,204059.42,8,2,3,Completed
+PRJ-0361,EDW Phase II #361,Showroom Kiosk,Agile Scrum,AUH-01,2024-07-22,2024-10-31,2024-11-03,164300,169281.2,6,3,4,Completed
+PRJ-0491,EDW Rollout #491,Mobile App Feature,Agile Scrum,EDM-DXB-02,2024-08-24,2024-11-16,2024-11-19,330600,343647.17,4,3,3,Completed
+PRJ-0300,ServiceBay Automation #300,Portal Enhancement,Waterfall,EDM-AUH-02,2025-07-28,2025-12-31,2026-01-25,715500,869347.3,14,11,14,Completed
+PRJ-0290,WarrantyHub Integration #290,Warehouse Automation,Waterfall,EDM-AUH-01,2025-12-21,2026-07-05,2026-09-24,1924300,2819513.01,24,24,52,Completed
+PRJ-0500,FinanceAPI Sync #500,Enterprise Data Platform,Waterfall,EDM-NTH-02,2026-06-29,2027-04-20,,1594000,1337076.8,18,31,48,In Progress
+PRJ-0354,PartsSupply Gateway #354,Cloud Security,Hybrid,EDM-NTH-01,2025-08-14,2025-11-24,2025-11-23,124000,127269.33,6,3,2,Completed
+PRJ-0437,EVCharging Integration #437,Mobile App Feature,Hybrid,RAK-01,2024-08-07,2024-11-25,2024-11-23,139700,141935.93,5,2,4,Completed
+PRJ-0383,ServiceBay Connector #383,ERP Core Migration,Hybrid,EDM-AUH-02,2025-08-05,2026-03-25,2026-05-20,926700,1392059.49,22,26,54,Completed
+PRJ-0376,Telematics Modernization #376,Warehouse Automation,Waterfall,EDM-AUH-01,2024-08-27,2025-05-01,2025-07-08,1293800,2052698.53,22,19,37,Completed
+PRJ-0445,Customer360 Connector #445,Cloud Security,Agile Scrum,AUH-01,2025-10-24,2026-01-28,2026-01-27,134000,137208.1,5,1,0,Completed
+PRJ-0033,WarrantyHub Upgrade #033,Connected Car IoT,Agile Scrum,AUH-01,2024-03-11,2024-07-28,2024-08-23,786900,952275.53,12,14,17,Completed
+PRJ-0348,Showroom Phase II #348,Connected Car IoT,Hybrid,AUH-01,2024-04-18,2024-08-16,2024-09-21,378000,434043,10,11,18,Completed
+PRJ-0024,ServiceBay Gateway #024,Showroom Kiosk,Agile Scrum,EDM-AUH-02,2024-10-13,2024-11-28,2024-11-27,252900,250386.07,4,2,7,Completed
+PRJ-0377,ServiceBay Automation #377,Portal Enhancement,Hybrid,RAK-01,2024-03-21,2024-07-31,2024-08-27,765200,895754.18,10,12,18,Completed
+PRJ-0097,FinanceAPI Sync #097,Showroom Kiosk,Agile Scrum,DXB-01,2024-02-12,2024-03-28,2024-04-02,179900,172424.72,7,1,7,Completed
+PRJ-0484,PartsSupply Integration #484,Cloud Security,Agile Scrum,EDM-NTH-02,2025-02-05,2025-04-04,2025-04-05,171400,170708.17,4,2,5,Completed
+PRJ-0229,WarrantyHub Phase II #229,Enterprise Data Platform,Waterfall,AUH-01,2025-11-21,2026-08-05,2026-10-16,1945900,2842681.61,24,25,42,Completed
+PRJ-0269,FinanceAPI Phase II #269,Portal Enhancement,Agile Scrum,DXB-01,2025-08-31,2026-01-21,2026-02-17,637300,749770.88,12,10,24,Completed
+PRJ-0442,FinanceAPI Automation #442,Legacy DMS Replacement,Hybrid,DXB-01,2024-10-17,2025-05-29,2025-08-16,953400,1332302.68,24,24,44,Completed
+PRJ-0278,SmartDealer Gateway #278,CRM Integration,Agile Scrum,EDM-DXB-02,2024-03-15,2024-08-03,2024-08-27,771500,860524.4,10,12,20,Completed
