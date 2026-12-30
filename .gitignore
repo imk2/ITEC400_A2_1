@@ -1,0 +1,27 @@
+# Environment & Secrets (never commit credentials)
+.env
+.env.*
+.pgpass
+
+# R & RStudio files
+.Rproj.user/
+*.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rcheck/
+
+# Temporary, cache, and OS files
+.cache/
+__pycache__/
+*.pyc
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Submission archive
+ITEC400_A2_1.zip
