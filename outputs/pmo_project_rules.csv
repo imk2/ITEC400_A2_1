@@ -1,0 +1,9 @@
+rule_rank,lhs,rhs,support,confidence,lift,count
+1,{team=large_team},{schedule=severe_slip},0.2227,1,4.4909,110
+2,{defects=high_defects},{schedule=severe_slip},0.2227,1,4.4909,110
+3,"{changes=high_changes,method=Waterfall}",{schedule=severe_slip},0.1478,0.9865,4.4302,73
+4,{team=large_team},{budget=severe_cost_overrun},0.2227,1,4.3333,110
+5,{defects=high_defects},{budget=severe_cost_overrun},0.2227,1,4.3333,110
+6,"{changes=high_changes,method=Waterfall}",{budget=severe_cost_overrun},0.1478,0.9865,4.2748,73
+7,{changes=high_changes},{schedule=severe_slip},0.2227,0.9402,4.2222,110
+8,{changes=high_changes},{budget=severe_cost_overrun},0.2227,0.9402,4.0741,110

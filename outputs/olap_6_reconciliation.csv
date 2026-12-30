@@ -1,0 +1,4 @@
+layer_name,row_count,total_net_revenue_aed,total_gross_profit_aed
+1_staging.stg_sales_clean,1767,364228750.04,67461102.37
+2_dw.fact_vehicle_sales,1767,364228750.04,67461102.37
+3_dw.mv_sales_cube (Grand Total: grouping_id=7),1767,364228750.04,67461102.37

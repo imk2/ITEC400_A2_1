@@ -1,0 +1,4 @@
+cluster_id,risk_profile,project_count,share_pct,avg_budget_aed,avg_actual_cost_aed,avg_cost_variance_pct,avg_schedule_slip_days,avg_change_requests,avg_defects_count,avg_team_size,avg_silhouette_width,dominant_methodology,ward_d2_concordance_pct
+1,Cluster 1: Low-Risk (On-Track),220,44.5,217498.18,219766.16,1.09,0.5,2,4.4,6,0.7941,Agile Scrum,100
+2,Cluster 2: Medium-Risk (Scope-Drift),164,33.2,585067.68,693224.21,18.44,28.1,11.8,19.5,12.1,0.7322,Hybrid,100
+3,Cluster 3: High-Risk (Critical Overrun),110,22.3,1411011.82,2110012.41,49.55,74.2,25.6,46.2,20.5,0.7206,Waterfall,100

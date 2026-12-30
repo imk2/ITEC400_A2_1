@@ -1,0 +1,7 @@
+pipeline_dataset,raw_rows,duplicates_removed,rejected_rows,clean_loaded_rows,reconciled_net_revenue_aed,audit_notes
+oltp_vehicle_sales.csv,1200,0,12,1188,252552950,36 blank discounts imputed to 0 AED; missing keys/prices routed to etl_reject_log
+branch_records.xlsx,615,30,6,579,111675800.04,3 sheets merged; 18 intra-sheet + 12 cross-source duplicates removed; USD->AED & miles->km applied
+dw.fact_vehicle_sales,1815,30,18,1767,364228750.04,Reconciliation diff vs stg_sales_clean = 0.00 AED (zero SCD-2 fan-out)
+customers_vehicles_api.json,620,58,0,562,,Loaded 562 SCD-2 customer version rows (42 customers with historical changes) & 24 SCD-1 vehicle models
+web_clickstream.log,2301,47,0,2254,,Deduplicated <=1s hits; aggregated into 430 sessions (220 abandoned)
+it_project_log.csv,520,0,0,520,,Loaded 520 projects into dw.fact_it_projects (26 active with end_date_sk = -1)
